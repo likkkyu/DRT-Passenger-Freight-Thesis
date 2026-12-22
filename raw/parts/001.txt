@@ -1,0 +1,4 @@
+artifacts　1–1 / 1
+
+artifacts/cloud_audit_20261029/n50_short_train_candidate_v3_rw0_cleanrepair_plus8_lr1e5/pomo_n50_optimized/model_best_service.pt
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/artifacts/cloud_audit_20261029/n50_short_train_candidate_v3_rw0_cleanrepair_plus8_lr1e5/pomo_n50_optimized/model_best_service.pt

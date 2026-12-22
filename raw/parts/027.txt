@@ -1,0 +1,10 @@
+outputs　1–4 / 4
+
+outputs/normalization_profiles/normalization_n100.json
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/outputs/normalization_profiles/normalization_n100.json
+outputs/normalization_profiles/normalization_n200.json
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/outputs/normalization_profiles/normalization_n200.json
+outputs/normalization_profiles/normalization_n25.json
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/outputs/normalization_profiles/normalization_n25.json
+outputs/normalization_profiles/normalization_n50.json
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/outputs/normalization_profiles/normalization_n50.json

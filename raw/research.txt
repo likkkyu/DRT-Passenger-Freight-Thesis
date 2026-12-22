@@ -1,4 +1,9 @@
 面向客运服务保障的需求响应式公交客货运力共享与动态调度研究
+
+全库逐文件 Raw 链接
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/index.txt
+按目录选择分组
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/catalog.txt
 2026年12月22日科研交接资料｜单链接检索版
 本文件合并八份文字资料。01 导师要求和 02 七章论文的文字见 09。03 至 06 按表号提供表格及实验记录。核对 07 时请区分原稿与后续核查。插图和公式排版请查 Word。00 为作者给 AI 的工作说明，引用研究证据时请定位到对应章节和数据。原文所述附件编号均可在本文按分节标题检索。
 

@@ -1,0 +1,111 @@
+学位论文科研资料｜GitHub Raw 文件索引
+每个网址单独占一行。索引只列地址，读取正文需另外打开目标文件。DOCX、PT 和 GZ 为二进制文件。两个分支的同名路径分别列出。
+
+全量逐文件索引
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/index.txt
+
+优先阅读
+交接资料全文
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/research.txt
+导师要求与七章正文
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/thesis.txt
+静态调度代码选读
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/drl.txt
+训练核查与复评
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/audit.txt
+
+分组导航（主分支每页至多 300 个文件）
+artifacts　1–1 / 1
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/001.txt
+deliverables　1–44 / 44
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/002.txt
+experiments / 其他对照　1–300 / 4589
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/003.txt
+experiments / 其他对照　301–600 / 4589
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/004.txt
+experiments / 其他对照　601–900 / 4589
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/005.txt
+experiments / 其他对照　901–1200 / 4589
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/006.txt
+experiments / 其他对照　1201–1500 / 4589
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/007.txt
+experiments / 其他对照　1501–1800 / 4589
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/008.txt
+experiments / 其他对照　1801–2100 / 4589
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/009.txt
+experiments / 其他对照　2101–2400 / 4589
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/010.txt
+experiments / 其他对照　2401–2700 / 4589
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/011.txt
+experiments / 其他对照　2701–3000 / 4589
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/012.txt
+experiments / 其他对照　3001–3300 / 4589
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/013.txt
+experiments / 其他对照　3301–3600 / 4589
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/014.txt
+experiments / 其他对照　3601–3900 / 4589
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/015.txt
+experiments / 其他对照　3901–4200 / 4589
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/016.txt
+experiments / 其他对照　4201–4500 / 4589
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/017.txt
+experiments / 其他对照　4501–4589 / 4589
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/018.txt
+experiments / 分章与车队　1–300 / 521
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/019.txt
+experiments / 分章与车队　301–521 / 521
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/020.txt
+experiments / 配对、训练与奖励　1–151 / 151
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/021.txt
+experiments / 静态核查　1–300 / 1029
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/022.txt
+experiments / 静态核查　301–600 / 1029
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/023.txt
+experiments / 静态核查　601–900 / 1029
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/024.txt
+experiments / 静态核查　901–1029 / 1029
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/025.txt
+history　1–158 / 158
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/026.txt
+outputs　1–4 / 4
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/027.txt
+outputs_cloud　1–1 / 1
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/028.txt
+outputs_cmp　1–2 / 2
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/029.txt
+outputs_n200_phaseC_rw1_e10　1–2 / 2
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/030.txt
+review　1–300 / 2123
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/031.txt
+review　301–600 / 2123
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/032.txt
+review　601–900 / 2123
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/033.txt
+review　901–1200 / 2123
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/034.txt
+review　1201–1500 / 2123
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/035.txt
+review　1501–1800 / 2123
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/036.txt
+review　1801–2100 / 2123
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/037.txt
+review　2101–2123 / 2123
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/038.txt
+thesis　1–10 / 10
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/039.txt
+thesis_research_20261107　1–300 / 1586
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/040.txt
+thesis_research_20261107　301–600 / 1586
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/041.txt
+thesis_research_20261107　601–900 / 1586
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/042.txt
+thesis_research_20261107　901–1200 / 1586
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/043.txt
+thesis_research_20261107　1201–1500 / 1586
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/044.txt
+thesis_research_20261107　1501–1586 / 1586
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/045.txt
+wtc2027_zh　1–20 / 20
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/046.txt
+核心代码及项目说明　1–58 / 58
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/gemini/raw/parts/047.txt

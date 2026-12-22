@@ -1,0 +1,22 @@
+thesis　1–10 / 10
+
+thesis/00_先读_Gemini详细提示词.txt
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/thesis/00_%E5%85%88%E8%AF%BB_Gemini%E8%AF%A6%E7%BB%86%E6%8F%90%E7%A4%BA%E8%AF%8D.txt
+thesis/01_导师要求_20261208_审阅副本.docx
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/thesis/01_%E5%AF%BC%E5%B8%88%E8%A6%81%E6%B1%82_20261208_%E5%AE%A1%E9%98%85%E5%89%AF%E6%9C%AC.docx
+thesis/02_学位论文七章初稿_20261220_审阅副本.docx
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/thesis/02_%E5%AD%A6%E4%BD%8D%E8%AE%BA%E6%96%87%E4%B8%83%E7%AB%A0%E5%88%9D%E7%A8%BF_20261220_%E5%AE%A1%E9%98%85%E5%89%AF%E6%9C%AC.docx
+thesis/03_第一至三章_模型参数与基础算法.txt
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/thesis/03_%E7%AC%AC%E4%B8%80%E8%87%B3%E4%B8%89%E7%AB%A0_%E6%A8%A1%E5%9E%8B%E5%8F%82%E6%95%B0%E4%B8%8E%E5%9F%BA%E7%A1%80%E7%AE%97%E6%B3%95.txt
+thesis/04_第四章_客运约束与可共享运力.txt
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/thesis/04_%E7%AC%AC%E5%9B%9B%E7%AB%A0_%E5%AE%A2%E8%BF%90%E7%BA%A6%E6%9D%9F%E4%B8%8E%E5%8F%AF%E5%85%B1%E4%BA%AB%E8%BF%90%E5%8A%9B.txt
+thesis/05_第五章_在途插单与动态重排.txt
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/thesis/05_%E7%AC%AC%E4%BA%94%E7%AB%A0_%E5%9C%A8%E9%80%94%E6%8F%92%E5%8D%95%E4%B8%8E%E5%8A%A8%E6%80%81%E9%87%8D%E6%8E%92.txt
+thesis/06_第六章_随机交通与车次补偿.txt
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/thesis/06_%E7%AC%AC%E5%85%AD%E7%AB%A0_%E9%9A%8F%E6%9C%BA%E4%BA%A4%E9%80%9A%E4%B8%8E%E8%BD%A6%E6%AC%A1%E8%A1%A5%E5%81%BF.txt
+thesis/07_近两日静态研究核查与模型复评.txt
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/thesis/07_%E8%BF%91%E4%B8%A4%E6%97%A5%E9%9D%99%E6%80%81%E7%A0%94%E7%A9%B6%E6%A0%B8%E6%9F%A5%E4%B8%8E%E6%A8%A1%E5%9E%8B%E5%A4%8D%E8%AF%84.txt
+thesis/08_项目导读_章节证据索引与交付节点.txt
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/thesis/08_%E9%A1%B9%E7%9B%AE%E5%AF%BC%E8%AF%BB_%E7%AB%A0%E8%8A%82%E8%AF%81%E6%8D%AE%E7%B4%A2%E5%BC%95%E4%B8%8E%E4%BA%A4%E4%BB%98%E8%8A%82%E7%82%B9.txt
+thesis/09_全文检索_导师原文与论文正文及参考文献.txt
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/thesis/09_%E5%85%A8%E6%96%87%E6%A3%80%E7%B4%A2_%E5%AF%BC%E5%B8%88%E5%8E%9F%E6%96%87%E4%B8%8E%E8%AE%BA%E6%96%87%E6%AD%A3%E6%96%87%E5%8F%8A%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE.txt

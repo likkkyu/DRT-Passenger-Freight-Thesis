@@ -1,0 +1,4 @@
+outputs_cloud　1–1 / 1
+
+outputs_cloud/n25_sr_s1_warmup0_20260724_201223/pomo_n25_optimized/model_best_service.pt
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/outputs_cloud/n25_sr_s1_warmup0_20260724_201223/pomo_n25_optimized/model_best_service.pt

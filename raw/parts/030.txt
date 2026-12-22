@@ -1,0 +1,6 @@
+outputs_n200_phaseC_rw1_e10　1–2 / 2
+
+outputs_n200_phaseC_rw1_e10/pomo_n200_optimized/model_best.pt
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/outputs_n200_phaseC_rw1_e10/pomo_n200_optimized/model_best.pt
+outputs_n200_phaseC_rw1_e10/pomo_n200_optimized/model_best_service.pt
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/outputs_n200_phaseC_rw1_e10/pomo_n200_optimized/model_best_service.pt

@@ -1,0 +1,6 @@
+outputs_cmp　1–2 / 2
+
+outputs_cmp/n100_ours_rw1_fixed/pomo_n100_optimized/model_best.pt
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/outputs_cmp/n100_ours_rw1_fixed/pomo_n100_optimized/model_best.pt
+outputs_cmp/n100_ours_rw1_fixed/pomo_n100_optimized/model_best_service.pt
+https://raw.githubusercontent.com/likkkyu/DRT-Passenger-Freight-Thesis/main/outputs_cmp/n100_ours_rw1_fixed/pomo_n100_optimized/model_best_service.pt
