@@ -1,0 +1,285 @@
+硕士学位论文科研交接说明
+版本 2026-12-22　仅供作者审阅与继续写作
+
+一、从这里开始
+
+作者是交通运输专业硕士研究生。题目已经选定为《面向客运服务保障的需求响应式公交客货运力共享与动态调度研究》。论文要回答的是平峰公交能在什么客运承诺下承货，出车以后还有多少机会，以及交通波动时这些承诺能兑现多少。减少班次可能使原本有需要的乘客失去服务；保留班次会发生运行支出，货运是否能补偿、能补偿多少须由证据回答。负结果同样值得保留。
+
+建议的阅读顺序
+• 00 是可复制的首轮提示词和后续分章指令。01 是导师12月8日的工作要求，研究范围与内部时间表以此为准。
+• 02 是12月20日《绪论综述扩充与模型衔接稿》的审阅副本，保留原来七章、扩充小节、文后引用与附录。作者的本地原稿是唯一可继续维护 Zotero 引文、书签和公式的母稿。本包不是新的论文修订版。
+• 03 至 06 是直接摘取的全部论文表格和分章实验数据。先按表号查论文，再按数据段查相应场景和对照。表体以制表符分列，配套明细以逗号分列。若软件不能读取文件内部链接，用 T 编号定位。
+• 07 汇集12月21日至22日的研究核查。原文与补查发生冲突时，先看是否属于同一模型、样本、约束、时间和预算。只在定义相同且证据充分时提出替换。
+• 08 是本说明，文末附表号索引和来源校验信息。09 提供含导师要求、论文段落、附录及67条参考文献的文字镜像。09 不是第二个独立来源。公式与图形只按 02 判读。
+
+可直接开始的三个任务
+1. 核对 01 第四部分四项必做工作，形成“已满足／部分满足／无法确认”清单。只列会影响结论和提交的缺口。
+2. 先修第四章与摘要、7.1.1之间的口径，再补第三章的方法和数据说明。每处输出可替换段落及对应表号。
+3. 将题名、开场动机和三项结论同步到中期报告和答辩材料。已知旧材料沿用过“低碳导向”或“有限车队与柔性后缀”等题名，为防误用不放入本包。中期答辩具体日期、题名变更手续与学院通知尚需作者核实。导师所列预答辩不是中期答辩。
+
+二、七章证据与修订顺序
+
+第一章　绪论
+从平峰班次与乘客出行机会的冲突出发。物理余量只有同时满足时间窗、乘客在途、取送衔接和车辆周转时才可转换为运输服务。第一章的三个问题、技术路线图、第四至六章小结与第七章要逐一对齐。现稿已扩充，避免再堆政策背景。
+
+第二章　国内外研究现状
+按运营场景、信息到达时点、乘客保护、可否重排、路时不确定性和评价指标比较研究。围绕2.5节识别真正缺口。引用依现有编号及作者本地 Zotero 资料。参考文献表不是全文核实记录。原稿有一条“待手动补引”的批注，其线索为 Yuan、Qu、Li 的循环甩挂研究，DOI 10.1080/0305215X.2026.2657412，未确认为正式条目。务必核查原文和适用范围，不要把它误作现编号[24]或自动加入正文。
+
+第三章　联合调度模型与基础方法
+重点看3.2至3.5、表3-2、3-3、3-7、3-8和附录A。用四单例说明先取后送、双舱、服务开始与结束、车次及车辆周转。指出硬约束、候选筛选、临时罚项和最终验收的不同作用。交代575的历史、750未决、超时200分/小时、计时原点。对照初解和终解，区分平面、道路、旧网络诊断与新微调。保留搜索遗漏的极端反例。不需要把四档WTC平面结果全塞进正文。
+
+第四章　静态共享运力
+主要任务是区分相同车辆数、相同发车次数和相同出返场条件。用04的4A至4I建立下述检查链。
+• 路网半合成场景的基准名单为958笔已排客单，不能称全部971笔都服务。表4-1的上车与在途是分开施限。表4-9里同时限制上车不推迟、乘时不增加且不得增配车辆，完成67笔、双窗达标56笔；再固定出场和返场不推迟时为14笔。不得写成单独某一限制的净效应，除非两组其他权限相同。
+• 表4-10重新选货后可达到17、25笔；锁原接货单后上限14、23笔。需要把“接单前的选择”写进4.5.7、4.6、7.1.1。固定条件下的枚举边界不外推为全市理论运力。
+• 表4-4里程节约5.99%、估算牵引用电节约5.94%，同时客单在途按场景等权平均增加0.858分钟。必须同时说明固定任务条件和客运代价。估算电量不直接推导碳排放或现金利润。
+• 允许增开时，542/584是增开车次承担份额。原客运车次承货量、正距离同行货量和原车货舱利用率另报。不能凭增开后的总量宣称原车利用率提高。
+
+第五章　动态调度
+对照整趟锁定、保序插入和有界重排。三个组的开场订单、车辆、动态请求和预算必须对应。5A中动态完成290、423、447笔，差值133与24为32场景合计；第五章前两个局部例的样本另计。把时间冻结点、可插位置、在车载荷和实际承运车辆讲清楚。导师文件中的3.375和0.63是早期参考值，不能套在固定开场方案上。展示在途增量、场站替代、全天净量以及订单履约。保序较锁定少派7趟但总里程多494.71公里。检查50毫秒候选时限与实际决策耗时。
+
+第六章　可靠性与经营后果
+保留现稿6.1至6.7结构，说明扩充的标定重编、通知到站、同车接续保护与平峰补偿如何回答第三问。不要新开随机优化课题。计划时硬上限180分钟，随机执行时对已接任务继续履约并记录违反。单趟超时、闭场晚归、乘客收到的首次通知及实际达标须分别统计。
+• 查表6-13和6A。固定接续，重排预留20分钟，后趟晚发126/300降到48/300，双窗达标货单从318降到236（960回放合计）。风险下降有代价，分母不同。
+• 查表6-15至6-18和6B、6C。固定车队上限，双方都承货并保护接续，维持供给相较每场景减一趟，原需求达标覆盖由70.83%升至83.50%。对应例示计价下维持多支出44.993元/次，净补偿0.310元/次，95%区间［−0.026，0.798］。不要把单边承货收支、净补偿和维持运营的支出混成一个数。净补偿未稳定为正，也不足以覆盖维持车次的增支。
+• 30个交通复制共用需求场景。区间应按试验的两层配对方式解释。不能把960次回放称为960种独立需求，不把时间裕度视为概率保证。
+
+第七章　结论、贡献及局限
+没有独立试验。依7.1.1至7.1.3回查04至06，先交代对照条件，再给变化、代价与限制。贡献可从共享运力的识别、在途调整净增量及不确定条件下的服务兑现展开。回查摘要、英文摘要及答辩页。负结果和跨零区间留在主结论附近。
+
+三、时间与交付
+导师内部计划以2026年12月8日为起点。12月11日的手续确认、12月18日的第一至三章及四单例是否正式提交，不能凭文件存在推断。12月25日优先交第四章主体图表和初步结论。2027年1月4日完善第四章并统一动态试验；1月11日第五章；1月18日第六章主要结果；1月25日锁定数据、程序、图表；1月31日交含中英文摘要、参考文献和附录的完整初稿；2月19日二稿；2月26日预答辩稿及PPT；3月按学院通知。若日期已过，请改列补交事项。每周提供日期版全稿、修改位置、配套数据图表和下周两三项任务。页码在作者本机Word排版确认后补齐。
+
+四、边界
+这是跨工具学术审阅包。两份Word移除姓名、学号、文档作者、批注和私有引用库元数据，保留机构、题名、校徽、研究数值、公式和可见引文。仍含未发表成果，并非完全匿名。没有打包真实原始轨迹、账户信息、整库文献、模型权重、云端配置和全部运行日志。表格摘录足以核对主要汇总、批次和部分场景差异，无法代替从代码开始的全量复现。需要具体原始证据时，请用下列相对路径指明所需字段，由作者从本地核查。
+
+
+五、资料索引
+
+Word表体顺序、原表号、附件号、物理行数、分表标记
+T001　表1-1　03　4　
+T002　表2-1　03　6　
+T003　表2-2　03　5　
+T004　表2-3　03　6　
+T005　表2-4　03　6　
+T006　表3-1　03　23　
+T007　表3-2　03　4　
+T008　表3-3　03　5　
+T009　表3-4　03　8　
+T010　表3-5　03　7　
+T011　表3-6　03　8　
+T012　表3-7　03　9　
+T013　表3-8　03　9　
+T014　表3-9　03　8　
+T015　表3-10　03　8　
+T016　表4-1　04　9　
+T017　表4-2　04　9　
+T018　表4-3　04　4　（a）按货运请求比例逐层增加需求
+T019　表4-3　04　4　（b）全量货单按单独插入的最小新增路距分组
+T020　表4-4　04　4　
+T021　表4-5　04　6　
+T022　表4-6　04　5　
+T023　表4-7　04　5　（a）客单时间增量正部的场景均值与场景内第 90 百分位数的均值（分钟）
+T024　表4-7　04　5　（b）完成与双窗达标货单、时间偏差超过给定限额的客单（32 例合计，笔）
+T025　表4-8　04　5　
+T026　表4-9　04　9　
+T027　表4-10　04　3　
+T028　表5-1　05　11　
+T029　表5-2　05　4　（a）从整趟锁定到保序插入的接纳方式变化
+T030　表5-2　05　5　（b）按订单类型匹配完成集合
+T031　表5-3　05　4　（a）按接纳方式和车次出场时点划分的交付量及达标量（笔）
+T032　表5-3　05　4　（b）按承运方式划分的动态货量与全天车辆里程
+T033　表5-4　05　5　
+T034　表5-5　05　4　
+T035　表5-6　05　5　
+T036　表5-7　05　5　
+T037　表5-8　05　3　
+T038　表5-9　05　5　
+T039　表5-10　05　9　
+T040　表5-11　05　7　
+T041　表6-1　06　8　
+T042　表6-2　06　7　
+T043　表6-3　06　5　
+T044　表6-4　06　5　（a）动态完成总量和全天双窗达标货量（笔／次回放）
+T045　表6-4　06　5　（b）高扰动下的服务、车辆和计算风险
+T046　表6-5　06　4　（a）按固定分钟数保留返场余量
+T047　表6-5　06　5　（b）按比例放大路时并检查全部约束
+T048　表6-6　06　5　（a）平均货量（笔／次回放）与实际超限比例
+T049　表6-6　06　5　（b）在途时间分布与计入首次上车承诺的客货综合履约
+T050　表6-7　06　6　
+T051　表6-8　06　6　（a）不追加返场筛选时各计划的表现
+T052　表6-8　06　11　（b）固定标定留裕度计划，改变承货筛选规则
+T053　表6-9　06　7　（a）货物交付、车辆周转与乘客风险
+T054　表6-9　06　7　（b）相对同计划纯客组的里程、时间与收支增量
+T055　表6-10　06　3　（a）原计划预留 10 分钟，重编同档结果见（b）
+T056　表6-10　06　11　（b）重编计划逐档比较
+T057　表6-11　06　10　
+T058　表6-12　06　7　（a）纯客组的车辆等候与超限比例（%）
+T059　表6-12　06　13　（b）重编计划的承货量与相对同一到站条件纯客组的收支增量
+T060　表6-13　06　6　（a）后趟发车与车次运行
+T061　表6-13　06　6　（b）全部车次的客货服务与相对纯客组的收支
+T062　表6-14　06　9　
+T063　表6-15　06　7　
+T064　表6-16　06　5　
+T065　表6-17　06　4　
+T066　表6-18　06　4　
+T067　表A-1　03　9　
+T068　表B-1　04　9　
+T069　表B-2　04　4　
+T070　表B-3　04　10　
+T071　表B-4　04　6　
+T072　表B-5　05　8　（a）场景 0，车辆 4 试插货单 29
+T073　表B-5　05　6　（b）场景 4，车辆 3 试插客单 18
+T074　表B-6　05　11　
+T075　表C-1　06　6　
+T076　表C-2　06　8　
+T077　表C-3　06　11　
+T078　表C-4　06　3　
+T079　表C-5　06　11　
+T080　表C-6　06　6　
+T081　表C-7　06　5　
+T082　表C-8　06　4　
+T083　表D-1　06　7　
+T084　表D-2　06　11　
+T085　表D-3　06　8　
+T086　表D-4　06　5　
+T087　表D-5　06　9　
+T088　表E-1　06　7　
+T089　表E-2　06　6　
+T090　表E-3　06　5　
+T091　表E-4　06　5　
+T092　表E-5　06　5　
+T093　表E-6　06　9　
+T094　表E-7　06　9　
+T095　表E-8　06　5　
+T096　表E-9　06　9　
+T097　表F-1　06　5　
+T098　表F-2　06　7　
+T099　表F-3　06　5　
+T100　表F-4　06　5　
+T101　表F-5　06　16　
+T102　表F-6　06　5　
+
+所用主要研究档案（相对路径）
+文件名供定位，不要求Gemini访问本机。下列是整理时读到的历史研究说明和数据来源。旧报告的进度和选模判断已由更新的同口径记录替代。
+
+源文件SHA-256与路径。对外包仅含摘录或复核结论，源文件哈希供本地回查，不是附件哈希。
+bc22f940c39b925f2ed8e254ee95b0bf62d91017face7e72c7870e9a63b6c23c  experiments/ch5_20261210/fixed0.json
+318259e0e3502f454a9cc162db8c1b80c63a4de9789c617a3058baa7da63133c  experiments/ch5_20261210/fixed1.json
+ff73b203ae48d1732d8bbdea069bfac6096a15adecbb0a8122ef3661b2d402c9  experiments/ch5_20261210/fixed10.json
+ea701d6a46f6b6ca2e3f87f32d606b9de433f94dc5a8c2f03d154000579651e6  experiments/ch5_20261210/fixed11.json
+05043d13886d5016b74586cf47a17c4eb4e9c2cc9fa0d0ee805fc35462ffce22  experiments/ch5_20261210/fixed12.json
+de237f47032c0fa9adb02f014c3dda7b8309d043d8b1549b2c71a9ad03423bc4  experiments/ch5_20261210/fixed13.json
+bb73b25595cd6a6dd285a866e0fef5b9d0508808e3b6541fc646fbe46fb8fbb8  experiments/ch5_20261210/fixed14.json
+844296c661f712b9c4406cd97fc35155643f56f8eece253f68cc81df32a62539  experiments/ch5_20261210/fixed15.json
+f9f1e1875e38d9696e044f9d8223882d1f6c94eddf576900db475aa383dda58e  experiments/ch5_20261210/fixed16.json
+f470a049916427aea6b0fef72059e92d6ea185686d5537a0b37d150e72448492  experiments/ch5_20261210/fixed17.json
+1e4eb44b38a1640b899ae0a0482d9ac67dc35a69e354846dbe6c64deb634cdee  experiments/ch5_20261210/fixed18.json
+67026fc4580764f8ebc2799845a9477134b4c635609909f751eab1b388a9065f  experiments/ch5_20261210/fixed19.json
+e0f624bf168eac6adbbe7afdf4a98ba1dd24c6e9c721bf880b41949579a49d43  experiments/ch5_20261210/fixed2.json
+761f669bbad6b70cd696a48d960dfea60eef55db648c2b6c62e3a881d7b99bf1  experiments/ch5_20261210/fixed20.json
+443c9fb9a6a873b31c778d42119e0a11e6c6948da1b4431f4e74483283685eb7  experiments/ch5_20261210/fixed21.json
+57a08272cd53df240df44eccf37802d2549bde924a1df9f95181575297cfeeef  experiments/ch5_20261210/fixed22.json
+c75250ac55d957e42eb37a197316257282cd94801b6e6e38634571299dd6143f  experiments/ch5_20261210/fixed23.json
+b4c9626cf892bd2eb5707a96425d794dd41431fcf3ac6ee25f762a44dec2acf7  experiments/ch5_20261210/fixed24.json
+1b9226a5c8b7e8fa9807528f869253e709a02513fef7aa9beea47f491253e60b  experiments/ch5_20261210/fixed25.json
+b336c913adcb6f762556d347d9c8f352d65a79a53ec955482672fa102a2de070  experiments/ch5_20261210/fixed26.json
+10d4c3b0a994b0d61338ffbdfde2ff9081128a3dc3a7b471063b5569e900b7d4  experiments/ch5_20261210/fixed27.json
+24af591228a13e988f5258938733bc67493399d292f25ab028ab262b342d40fc  experiments/ch5_20261210/fixed28.json
+45b52be7fddb5456aff87f1a14afab9b77850226cd6e428c8066c522d731ec81  experiments/ch5_20261210/fixed29.json
+bc4c989f6111e4dd6af878c391e815523c311430f8dc86d2eb3a5c66b9f2b950  experiments/ch5_20261210/fixed3.json
+0c906b7ae8bd914f38a2ec909c4dc3d7eb2d5ac35bfa85a2210cca7cd8545886  experiments/ch5_20261210/fixed30.json
+de57639f0bf4f770f61f75d7a9ca5ef2cbbfbb9a06b4ccd9e996e4a7b9c232a8  experiments/ch5_20261210/fixed31.json
+a0fb24bcf87e065198d5e8c3a401af5ceee3bfe8f4323c184ee4869d994c3b44  experiments/ch5_20261210/fixed4.json
+59cf28ecb9b82bf6814031e1b77375580b91f49a6a6a17820157756bfbd03d59  experiments/ch5_20261210/fixed5.json
+dbd005bea33bb6663b3c050807f83bd5b963d539579e522cfba8f4eac8d2f644  experiments/ch5_20261210/fixed6.json
+eabbb655838804f7df44fbd273c30ca21bdd7151dad2f332b57938784456a6a8  experiments/ch5_20261210/fixed7.json
+375115be7511b348a3aebec5f1e7216d59068cd336002557cee8f1a925011f49  experiments/ch5_20261210/fixed8.json
+0e3a8c0e00e4adbc311a8e5d15cf28d5e15a9e9b828d291233d181bb7f7fa64d  experiments/ch5_20261210/fixed9.json
+c828343fb313fce27ac770375831cf643e5ffb7f08fca9dc7a0539739fc950b6  experiments/ch5_stability_20261211/runs.csv
+441ff944ce07c4d731aa155082e34ee507240948cdd1d93aad61a1d497535a5e  experiments/ch6_budget_20261213/README.md
+d66206545da8f2f0e586e9176ac77076a84fc8c32cc8b2d2474773f7c8223a15  experiments/ch6_budget_20261213/levels.csv
+c67e4eba6e06c62af4655f0a0d18f969ab586505bacef8c0051fbd03c05269ea  experiments/ch6_budget_20261213/protocol.md
+66f12164121ce88a7b77d707e07ca6bad40054f25e7b492e03e92e12044ab944  experiments/degree_review_20261212/README.md
+d669eabe08b51831ac62d2e4907382505039ffddc740c7a55ada5d5719115460  experiments/degree_review_20261212/review.md
+27b224a3cff4a442143c21530e6cd31987944de17edbfb4ddb77f94d6824d1bd  experiments/drt_pickup_promise_20261203/RESULTS.md
+c66a517af20cbb0c560bce98ab5a061acd1b1307607162aa7340a38b7ce24710  experiments/fleet_chain_20261219/README.md
+89a903d5f9605c547e76e00d833d158204a2483a841c625a730a94a8d382c264  experiments/fleet_chain_20261219/paired_levels.csv
+7db759e8c4f7de19542c21803a11745fe14c9505788f9a79011d04c71b8ca8e0  experiments/fleet_chain_20261219/protocol.md
+e8d56315e3e2461c16c14d782df6fa2872cd2037849209a5ae61d0f47b4a7822  experiments/fleet_supply_20261219/README.md
+b854059f03697db79e4ca4caf647d0fca10410eb3bb2859c79c7ce3198753b56  experiments/fleet_supply_20261219/levels.csv
+2bdc6af7a03da6e0366bdf7bb9ae06c6e299ca876a846d691fe23fadbc16c011  experiments/fleet_supply_20261219/protocol.md
+03db2c1a35fb63a8319122f8543bc03090f67d625f0c04e6abe2caf1be4bc2a3  experiments/fleet_supply_20261219/scene_mean.csv
+89a2282dda61ef0f30f461bda504a5cea269bae0084420fcb741a6fd2d0a5822  experiments/static_lineage_audit_20261221/README.md
+2e6b3cf5736152a2f59dc93f282aea504263c31eb569b6690b00d70dde7c5cb1  experiments/thesis_pair_20261221/README.md
+34b5bb22b54232af39b07f865d3a74d9ac564f82fbacef0a340d87251460482d  experiments/thesis_pair_20261221/RESULTS.md
+a711533199f29a3ca937163c07b57fbb995876aa474c20339c084b940d6a905b  experiments/thesis_pair_20261221/final/routes.csv
+7b564b68b1ac55e1a1d8b15158520514166e0c30d0f1c58e2cccd487ddecf7c9  experiments/thesis_pair_20261221/final/sharing_totals.csv
+8d13c7620701325a7c948dd48becede28552dfdd18b571ba99871a32d4ac5a0e  experiments/thesis_pair_20261221/final/summary.csv
+f3ba6a45b3155b76c9974a1a69d5a5c3e84a9f44c8a4f32962d60b4c4909ab7c  experiments/thesis_reward_20261221/README.md
+33f255eca8171d69bb92d28f239776df785afa5d8a16febbdbed3977afc704e6  experiments/thesis_reward_20261221/protocol.md
+8f11f7c15b39e5f7addde364b5ebbe5e0463a64e8ee0b22bd0b2c53b07e433ee  experiments/thesis_reward_20261221/test.txt
+6fe8daba63a5dbe4b15a01fc3c96c4941f22dd6ac555afb21e96de22783106af  experiments/thesis_static_audit_20261221/README.md
+6e0e57651830c91e30937ee4649f73ccd0e8b3c6ed36a06aa34df4a5ba7c3de3  experiments/thesis_static_ch3_trace_20261222/README.md
+e62bf88e2b8df4e368fd8f155c6b544a1408b430064eb591413e553e888dff1f  experiments/thesis_static_ch3_trace_20261222/archived_a/cells.csv
+7ad7e1671e0df5f04c1245fd974f56aa90525633eb222ed227cdfe20cba6e648  experiments/thesis_static_ch3_trace_20261222/archived_a/means.csv
+22cbbca7cdf25dba5bd0faef61eb6e84a40bf2994234b96d58ff2f95c18c6c0d  experiments/thesis_static_ch3_trace_20261222/archived_a/routes.csv
+07d5efd69c668d16588db7567662ee648eb58554826bbe5f57202978c491dc7e  experiments/thesis_static_ch3_trace_20261222/audit_a/epochs.csv
+518dda48622b4493776ac105fc31be4f8bf7616d3ba643e66ccba5492a088148  experiments/thesis_static_ch3_trace_20261222/audit_a/training.csv
+70612455281fd254cbe97ad1986436806e0e7bc473a6dada9ee99cf7e52e1e26  experiments/thesis_static_ch4_trace_20261222/README.md
+91f9e04361dda5281b07d345f2003a0f9afa87bd090fd2afc2a838b0f068a19f  experiments/thesis_static_ch4_trace_20261222/check_a/comparison.csv
+75a937580503782969527d02bc2799c3f3392c8a65e424d598f4e275e172a735  experiments/thesis_static_ch4_trace_20261222/freight_a/scene.csv
+e47adee8be87ee002ee00d200dd09b2e41013a035e252814e0ca3f61a05b5bd3  experiments/thesis_static_ch4_trace_20261222/full_b/pairs.csv
+5eae573791edbf7b83cbb0ba736b7292d08f201022242f4cc304d1e9009c3200  experiments/thesis_static_ch4_trace_20261222/full_b/routes.csv
+85447df8e7d2003fbefb140b36f849b0c157c83bce922d15631505d6763a052b  experiments/thesis_static_ch4_trace_20261222/proof_a/strict.csv
+6cdb9e1ec6284c5799a749e1e9b5d655fb1324dbd892a0adb8015c1778350b78  experiments/thesis_static_ch4_trace_20261222/proof_a/upper.csv
+f05a2c3fc1a0554995d70f2b349d73dfded05c676bc1dfc7a1f36c606154411b  experiments/thesis_static_ch4_trace_20261222/tables_a/enum.csv
+e80c364608f964b8b548af52a5b4829fcc4155e15f5aeac58d5211d109be73c3  experiments/thesis_static_ch4_trace_20261222/tables_a/factorial.csv
+e03582d290504e7fe4fcf0061baad44b1388bc473449c818d219225bf0d43788  experiments/thesis_static_ch4_trace_20261222/tables_a/fixed.csv
+35256a545d8a42c26c25873a1331c9bf473a2ac0f3be4789677514acb5d5b8f8  experiments/thesis_static_ch4_trace_20261222/tables_a/flow.csv
+53c8c994dff7062e6584d58686314911f2a8013a8d14719b9d994b69c8171db0  experiments/thesis_static_ch4_trace_20261222/tables_a/reference.csv
+5d5458eac13f67863264e8ae29df01f488426d8f79c8db51375f3fa5bc43944f  experiments/thesis_static_departure_20261222/README.md
+fae513cdf5cf763a6f2d95dd66857570d420cd427e19248a4a20fb10afdbbd53  experiments/thesis_static_freight_flex_20261222/checked/budget.csv
+e82ee47688ba36d54ec7ffd58fed36889c46448f1f1df320323700689b00c1d2  experiments/thesis_static_freight_flex_20261222/checked/runs.csv
+932d1b8f836aa8ab2a7bb7cd9066e97bfcbd49bb8dc6ba6e22d7d0d28bd9982c  experiments/thesis_static_freight_flex_20261222/cloud/scip.csv
+0fe9e42066716acb6799a03c2229b7ed9bbdf17429b5f9c58250892d46447108  experiments/thesis_static_freight_flex_20261222/extension.md
+f8cd22b369b39ee0c37868c5e6df204db34c6f7646d0b0edd8300f2777bbe9ad  experiments/thesis_static_freight_flex_20261222/final/rerun.csv
+44d817f2e4523f2e1da812ab1daa30d723664c455ada29f9f26333df10ab07b6  experiments/thesis_static_freight_flex_20261222/protocol.md
+e340490f671bdd7221c835729c5d573ddb70f9d739b4f69318427e01bedb9bd3  experiments/thesis_static_freight_flex_20261222/tests/brute.csv
+c4a7f5151c9d283923e73b0ff6d3a7ba0adb764599eba077a94019f35aa74e36  experiments/thesis_static_gate_pairs_20261222/README.md
+83eb810146b7019b2f4461eea759a7cfc2025c1aeabcdc97854195a4c0bd3027  experiments/thesis_static_gate_pairs_20261222/analysis/routes.csv
+574f357ab92368dc5ff259c3574dcb9b30619f2fb1a9a6b85a4906652d73a67e  experiments/thesis_static_gate_pairs_20261222/analysis/totals.csv
+c033ef8da3a29289047d1bee777a135314d1194cdeadbd031bc0a700c2cf9adf  experiments/thesis_static_gate_pairs_20261222/check/epochs.csv
+179658b838cf1363aa2ffb87835fa9131d2ac89dc92359e3e34a221b5a9c0227  experiments/thesis_static_gate_pairs_20261222/check/exception.csv
+5f2735ae8e73974a97e76f06f871407538dd387bd7264238732abb79530f9d21  experiments/thesis_static_gradient_20261222/README.md
+86b39285950237f33c8a3259744cd0f66e1e8117a21b52e46db853002847199f  experiments/thesis_static_lab_20261221/README.md
+464fb62e3a4b10cfec97e2669b188ed56b8b618134837be60c6dcee10f852eb2  experiments/thesis_static_lab_20261221/bridge.txt
+ab62ab20a20d5ecf602777eee63073c4c72a71ed5f41ac55c1d1c2a6d32a1c3a  experiments/thesis_static_lab_20261221/protocol.md
+d87d124681102e9c5ef4810c0ddce6471d65bdd0fd17a5b5b5b7ed84aad47ed0  experiments/thesis_static_lab_20261221/test.txt
+03a2a53a17b6ca86c7d11198f84945694e0d73a210b3332a059155308c0d7a33  experiments/thesis_static_legacy_stop_20261222/README.md
+e304d84c4636768cf86a1e11ad9c43197a53b7b2d8805d18dc56fbd8d30eac3f  experiments/thesis_static_people_20261222/README.md
+d0a755a44a912faea596da88c3cb188f879261b8b9cbd7a225bac6ce2dbc6964  experiments/thesis_static_people_20261222/gains/contrast.csv
+d325ae2424707d64e9cbc5325f6134e18d58012d8c73f24ccff58250feb2087f  experiments/thesis_static_people_20261222/results/paired.csv
+50936ec1ddb9b0dbd7449cd43dbe5ee9e25c65e8e9fb0ac58e69db633b4f70c2  experiments/thesis_static_people_20261222/results/totals.csv
+9d794cc2004f5dc1affdb06ffe355aff83dbc64ed04789df8ee8a161f1511b14  experiments/thesis_static_reassign_20261222/README.md
+41423e478603d87f612c30c18fbdd233d566c3b6aec2650f641d1446b41fd6f6  experiments/thesis_static_reassign_20261222/stats_a/formal.csv
+20d82fc226dfe3b41d2517f5dc00c045a0286bd119c597623a20b34a4a7d1982  experiments/thesis_static_reassign_20261222/stats_a/formal_diff.csv
+0b96f59d6083aa7e3c409a2a6d893d4286b5b7d44798fac1d8c210d6f7f7cbca  experiments/thesis_static_reassign_20261222/stats_a/formal_scene.csv
+b0f41ecb562a23410bdc0fd6f0438e105a87bb1e8e967f4577baef0521a1ba1b  experiments/thesis_static_reassign_20261222/stats_a/time.csv
+52393df41772e341423bd3b731222b87cfe0798ce2c87953d1dc14ffe0db70bc  experiments/thesis_static_repack_20261222/README.md
+09543dbb13025bd362af4b622fa2af8429684e10c90b31800848063805a98c0e  experiments/thesis_static_reservations_20261222/README.md
+56e3d2c0ba7a1f16725a04102fd650046b955bb7973b0a4fb5cd8f4fa6a567c8  experiments/thesis_static_score_replay_20261222/README.md
+1ca83fa0982dc468d31c247d1e266957ccecff31eac8df0af60a738625aa1297  experiments/thesis_static_temperature_20261222/README.md
+f7a3cfcb9a96a2150feaf1639a3cc5c4954e07ecb930df9c6a37484aba683540  experiments/thesis_static_turnaround_20261222/README.md
+e099e0684e0675c6cad76787fc1c0229c8fa8cae0fd2ad332e4fd70f6e0bb545  experiments/thesis_static_windows_20261222/README.md
+
+本包其余9个附件的SHA-256（按未压缩字节）
+d9b7ad09a99fb0a7bb8320e0365ad3f56a358dc8a2d187f41d9b81a7b62ffed5  00_先读_Gemini详细提示词.txt
+c65f901190999d970e266fd76f9b5012fc465c859c06c936522c3f12b530a63d  01_导师要求_20261208_审阅副本.docx
+e308d6e710d8b7b0be7d1f3571b53102732b41f920ff7ba62b6076dd51a8c2a9  02_学位论文七章初稿_20261220_审阅副本.docx
+21d9ecea935cd7c2e2e199ec5a2b1b864e99dba9c556ef06f67d4268c91ec144  03_第一至三章_模型参数与基础算法.txt
+865735f01d62cd7ce11d11747d775ffc8ba2723ae570807de391eeca901d203b  04_第四章_客运约束与可共享运力.txt
+eec5afdf94a0c9d9984fb418ce8e0db6cac0a9db5f2fa8d7ef6f7b6d492543a0  05_第五章_在途插单与动态重排.txt
+f120ef98975682006d1eb6c956d0ffea845677f2b894e68aa063750452a6e6d8  06_第六章_随机交通与车次补偿.txt
+046d6c0290878ec3af9414adadb683d9f1360de281fa62b752fede3624447c7b  07_近两日静态研究核查与模型复评.txt
+bd4cfd738e9f7b60b38a323dc3816d0b41081f633258ddafd25ef0b9cf5a2611  09_全文检索_导师原文与论文正文及参考文献.txt
