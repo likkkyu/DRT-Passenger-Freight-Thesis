@@ -1,0 +1,7 @@
+﻿n,model,cases,batches,same_batches,july_opposite,july_zero,july_clear,july_same_clear,prefix_opposite,prefix_zero,prefix_clear,prefix_same_clear,rot_opposite,rot_zero,rot_clear,rot_same_clear
+100,DRL,200,1313400,9232,105746,113,94217,12503,29,210,0,0,0,113,0,0
+200,DRL,164,721764,27840,110687,44,94636,35332,54,92,0,0,0,43,0,0
+100,e9,32,4960,14,456,1,400,15,0,1,0,0,0,1,0,0
+100,e10,32,4960,15,346,0,322,17,0,1,0,0,0,0,0,0
+200,e6,32,4960,167,759,0,670,207,0,0,0,0,0,0,0,0
+200,e7,32,4960,223,630,0,558,206,0,0,0,0,0,0,0,0

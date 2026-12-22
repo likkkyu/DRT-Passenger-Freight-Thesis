@@ -1,0 +1,7 @@
+﻿n,first,second,cases,equal,score_july_flip,score_july_equal,score_prefix_flip,score_prefix_equal,clock_only_flip,clock_only_equal,ones_flip,ones_equal,unit_july_flip,unit_july_equal,alt_flip,alt_equal,july_J_flip,july_J_equal,ref_J_flip,ref_J_equal
+100,e10,NN,32,2,1,1,0,0,1,1,2,2,1,1,0,0,1,1,0,0
+100,e10,TW,32,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+100,e10,e9,32,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+200,e7,NN,32,5,4,4,0,0,4,4,3,0,4,2,0,0,4,4,0,0
+200,e7,TW,32,9,2,2,0,0,2,2,4,0,4,0,0,0,2,2,0,0
+200,e7,e6,32,3,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0

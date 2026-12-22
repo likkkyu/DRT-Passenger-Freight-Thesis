@@ -1,0 +1,12 @@
+﻿batch,n,i,m,j,pure,receivers,gaps,usable,goods
+formal,200,52,DRL,0,2,32,15,13,9
+formal,200,52,GA,0,0,34,17,16,0
+formal,200,52,GA,1,0,34,24,18,0
+formal,200,52,GA,2,1,33,15,13,4
+formal,200,52,GA,3,0,34,13,11,0
+formal,200,52,GA,4,1,33,16,13,4
+formal,200,52,SA,0,0,34,18,13,0
+formal,200,52,SA,1,1,33,15,14,4
+formal,200,52,SA,2,0,34,15,15,0
+formal,200,52,SA,3,1,33,19,16,4
+formal,200,52,SA,4,0,34,17,15,0

@@ -1,0 +1,9 @@
+﻿n,first,second,cases,equal,score_july_flip,score_july_equal,score_prefix_flip,score_prefix_equal,clock_only_flip,clock_only_equal,ones_flip,ones_equal,unit_july_flip,unit_july_equal,alt_flip,alt_equal,july_J_flip,july_J_equal,ref_J_flip,ref_J_equal
+25,DRL,GA,200,5,13,4,0,0,13,4,0,0,15,4,0,0,13,4,0,0
+25,DRL,SA,200,6,14,3,0,0,14,3,1,1,15,3,0,0,14,3,0,0
+50,DRL,GA,200,8,8,3,0,0,8,3,3,3,10,3,0,0,8,3,0,0
+50,DRL,SA,200,2,3,1,0,0,3,1,1,1,5,1,0,0,3,1,0,0
+100,DRL,GA,200,3,4,2,0,0,4,2,0,0,3,1,0,0,4,2,0,0
+100,DRL,SA,200,1,2,0,0,0,2,0,0,0,0,0,0,0,2,0,0,0
+200,DRL,GA,164,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+200,DRL,SA,164,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
