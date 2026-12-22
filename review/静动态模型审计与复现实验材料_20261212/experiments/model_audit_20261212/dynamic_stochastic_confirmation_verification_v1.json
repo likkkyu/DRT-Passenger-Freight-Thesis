@@ -1,0 +1,150 @@
+{
+  "B10_promise": {
+    "H": {
+      "delivery_services": 15224,
+      "instance_any_over_budget_share": 1.0,
+      "instances_with_any_over_budget": 16,
+      "maximum_excess": 21.25343196903654,
+      "over_budget": 1064,
+      "over_budget_share": 0.06988964792433,
+      "per_instance_run_over_budget_share": {
+        "0": 0.8333333333333334,
+        "1": 0.6333333333333333,
+        "10": 0.5,
+        "11": 0.7333333333333333,
+        "12": 0.8666666666666667,
+        "13": 0.6666666666666666,
+        "14": 0.8666666666666667,
+        "15": 0.6333333333333333,
+        "2": 0.4,
+        "3": 0.6,
+        "4": 0.5666666666666667,
+        "5": 0.7333333333333333,
+        "6": 0.5333333333333333,
+        "7": 0.5333333333333333,
+        "8": 0.6,
+        "9": 0.4
+      },
+      "positive_excess_p95": 9.872792679474374,
+      "run_over_budget_share": 0.63125,
+      "runs_with_over_budget": 303
+    },
+    "M": {
+      "delivery_services": 15191,
+      "instance_any_over_budget_share": 1.0,
+      "instances_with_any_over_budget": 16,
+      "maximum_excess": 7.668563035908392,
+      "over_budget": 385,
+      "over_budget_share": 0.025343953656770456,
+      "per_instance_run_over_budget_share": {
+        "0": 0.6666666666666666,
+        "1": 0.4666666666666667,
+        "10": 0.3,
+        "11": 0.6,
+        "12": 0.8333333333333334,
+        "13": 0.5333333333333333,
+        "14": 0.7,
+        "15": 0.23333333333333334,
+        "2": 0.26666666666666666,
+        "3": 0.23333333333333334,
+        "4": 0.26666666666666666,
+        "5": 0.5333333333333333,
+        "6": 0.3333333333333333,
+        "7": 0.3333333333333333,
+        "8": 0.3333333333333333,
+        "9": 0.3
+      },
+      "positive_excess_p95": 4.756952061544512,
+      "run_over_budget_share": 0.43333333333333335,
+      "runs_with_over_budget": 208
+    }
+  },
+  "analysis_sha256": "c6bc7230d762aba9db445abd1c09be8e08523350195ac502db7887df71eaaaeb",
+  "classification": "full_confirmation",
+  "control_rows_verified": 48,
+  "primary": {
+    "H": {
+      "active_trip_insertions": {
+        "mean_difference": 0.7458333333333333,
+        "two_level_bootstrap_95_interval": [
+          0.35208333333333336,
+          1.2208333333333332
+        ]
+      },
+      "dynamic_completed": {
+        "mean_difference": 0.7291666666666666,
+        "two_level_bootstrap_95_interval": [
+          0.3458333333333333,
+          1.1895833333333332
+        ]
+      }
+    },
+    "M": {
+      "active_trip_insertions": {
+        "mean_difference": 0.73125,
+        "two_level_bootstrap_95_interval": [
+          0.25416666666666665,
+          1.2916666666666667
+        ]
+      },
+      "dynamic_completed": {
+        "mean_difference": 0.7145833333333333,
+        "two_level_bootstrap_95_interval": [
+          0.2520833333333333,
+          1.2354166666666666
+        ]
+      }
+    }
+  },
+  "random_rows_verified": 2880,
+  "safety": {
+    "H": {
+      "passenger_ride_time_violation_rate": {
+        "mean_difference": -0.002541540767973918,
+        "two_level_bootstrap_95_interval": [
+          -0.01012911914943086,
+          0.004446621380124005
+        ]
+      },
+      "pickup_window_violation_rate": {
+        "mean_difference": -0.005241988763519295,
+        "two_level_bootstrap_95_interval": [
+          -0.01392604522701112,
+          0.001892625142495934
+        ]
+      },
+      "return_horizon_violation_rate": {
+        "mean_difference": -0.016944444444444443,
+        "two_level_bootstrap_95_interval": [
+          -0.046876736111111116,
+          0.011043402777777754
+        ]
+      }
+    },
+    "M": {
+      "passenger_ride_time_violation_rate": {
+        "mean_difference": -0.0002483479223871606,
+        "two_level_bootstrap_95_interval": [
+          -0.006496196112808638,
+          0.005706518426205895
+        ]
+      },
+      "pickup_window_violation_rate": {
+        "mean_difference": -0.002925752903698017,
+        "two_level_bootstrap_95_interval": [
+          -0.009755948593566599,
+          0.0031086419541791546
+        ]
+      },
+      "return_horizon_violation_rate": {
+        "mean_difference": -0.024791666666666663,
+        "two_level_bootstrap_95_interval": [
+          -0.053335069444444445,
+          0.002083333333333332
+        ]
+      }
+    }
+  },
+  "status": "passed",
+  "zero_distance_stochastic_arcs_verified": true
+}

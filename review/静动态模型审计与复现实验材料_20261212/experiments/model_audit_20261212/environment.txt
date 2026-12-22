@@ -1,0 +1,12 @@
+Python 3.12.9
+numpy 1.26.4
+torch 2.6.0
+pandas 2.2.3
+networkx 3.4.2
+scipy 1.15.2
+Apple clang version 15.0.0 (clang-1500.3.9.4)
+Target: arm64-apple-darwin23.5.0
+LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5
+
+pdftotext version 24.09.0
+python-docx 1.2.0 Pillow 13.0.0

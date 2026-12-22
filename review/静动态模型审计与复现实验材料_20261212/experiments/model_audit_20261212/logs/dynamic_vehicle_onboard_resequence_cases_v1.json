@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "instance": 3,
+  "new_order": 50,
+  "regular_vehicle": 3,
+  "regular_vehicle_d2_options": 1,
+  "fallback_vehicle": 4,
+  "fallback_vehicle_d2_options": 0,
+  "fallback_vehicle_d2o_options": 1,
+  "old_global_fallback_would_run": false,
+  "d2ov_retains_regular_and_fallback_candidates": true,
+  "fallback_candidates_subset_of_exact": true,
+  "global_candidate_count": 2
+}

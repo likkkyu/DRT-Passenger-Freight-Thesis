@@ -1,0 +1,180 @@
+{
+  "status": "passed",
+  "cases": 5,
+  "last_chance": {
+    "audit": {
+      "events": 34,
+      "delivered": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rejected": [],
+      "vehicles": 1,
+      "passed": true
+    },
+    "accept_time": 0.0,
+    "evidence": {
+      "time": 0.0,
+      "round": 0,
+      "order": 5,
+      "deadline": 30.0,
+      "candidate_count": 1382,
+      "surviving_count": 0,
+      "imminent_next_nodes": {
+        "0": 1
+      },
+      "action": "accept_last_chance",
+      "chosen_vehicle": 0,
+      "chosen_suffix": [
+        2,
+        7,
+        3,
+        8,
+        4,
+        5,
+        10,
+        9,
+        1,
+        6
+      ],
+      "seconds": 0.038561707944609225
+    }
+  },
+  "survives_to_deadline": {
+    "audit": {
+      "events": 34,
+      "delivered": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rejected": [],
+      "vehicles": 1,
+      "passed": true
+    },
+    "accept_time": 5.5,
+    "assessments": 6
+  },
+  "return_reappearance": {
+    "audit": {
+      "events": 56,
+      "delivered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "rejected": [],
+      "vehicles": 1,
+      "passed": true
+    },
+    "accept_times": [
+      21.0
+    ]
+  },
+  "critical_conflict": {
+    "audit": {
+      "events": 36,
+      "delivered": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "rejected": [
+        5
+      ],
+      "vehicles": 1,
+      "passed": true
+    },
+    "accepted": [
+      6
+    ],
+    "rejected": [
+      5
+    ],
+    "first": {
+      "time": 0.0,
+      "round": 0,
+      "order": 6,
+      "deadline": 30.0,
+      "candidate_count": 846,
+      "surviving_count": 0,
+      "imminent_next_nodes": {
+        "0": 1
+      },
+      "action": "accept_last_chance",
+      "chosen_vehicle": 0,
+      "chosen_suffix": [
+        6,
+        12,
+        2,
+        8,
+        3,
+        9,
+        4,
+        10,
+        1,
+        7
+      ],
+      "seconds": 0.022083375020883977
+    },
+    "recomputed": {
+      "time": 0.0,
+      "round": 1,
+      "order": 5,
+      "deadline": 30.0,
+      "candidate_count": 0,
+      "surviving_count": 0,
+      "imminent_next_nodes": {
+        "0": 6
+      },
+      "action": "pending",
+      "seconds": 0.02462291601113975
+    }
+  },
+  "deadline_rejection": {
+    "audit": {
+      "events": 30,
+      "delivered": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rejected": [
+        5
+      ],
+      "vehicles": 1,
+      "passed": true
+    },
+    "reject_time": 101.0,
+    "evidence": {
+      "time": 101.0,
+      "round": 0,
+      "order": 5,
+      "deadline": 101.0,
+      "candidate_count": 0,
+      "surviving_count": 0,
+      "imminent_next_nodes": {
+        "0": null
+      },
+      "action": "deadline_no_candidate",
+      "seconds": 7.080379873514175e-07
+    }
+  },
+  "tamper_checks": {
+    "physical_late_acceptance": true,
+    "false_survival_count": true
+  }
+}

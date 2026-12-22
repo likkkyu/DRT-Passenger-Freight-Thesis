@@ -1,0 +1,191 @@
+[
+  {
+    "index": 0,
+    "stratum": "sample",
+    "prefixes": 1,
+    "counts": {
+      "tn": 8
+    },
+    "witnesses": []
+  },
+  {
+    "index": 1,
+    "stratum": "sample",
+    "prefixes": 1,
+    "counts": {
+      "tn": 8
+    },
+    "witnesses": []
+  },
+  {
+    "index": 2,
+    "stratum": "sample",
+    "prefixes": 1,
+    "counts": {
+      "tn": 8
+    },
+    "witnesses": []
+  },
+  {
+    "index": 3,
+    "stratum": "sample",
+    "prefixes": 38,
+    "counts": {
+      "tp": 58,
+      "tn": 246
+    },
+    "witnesses": []
+  },
+  {
+    "index": 4,
+    "stratum": "sample",
+    "prefixes": 36,
+    "counts": {
+      "tp": 48,
+      "tn": 240
+    },
+    "witnesses": []
+  },
+  {
+    "index": 5,
+    "stratum": "sample",
+    "prefixes": 21,
+    "counts": {
+      "tn": 144,
+      "tp": 24
+    },
+    "witnesses": []
+  },
+  {
+    "index": 6,
+    "stratum": "sample",
+    "prefixes": 37,
+    "counts": {
+      "tn": 247,
+      "tp": 49
+    },
+    "witnesses": []
+  },
+  {
+    "index": 7,
+    "stratum": "sample",
+    "prefixes": 40,
+    "counts": {
+      "tn": 248,
+      "tp": 72
+    },
+    "witnesses": []
+  },
+  {
+    "index": 8,
+    "stratum": "sample",
+    "prefixes": 1,
+    "counts": {
+      "tn": 8
+    },
+    "witnesses": []
+  },
+  {
+    "index": 9,
+    "stratum": "sample",
+    "prefixes": 39,
+    "counts": {
+      "tp": 65,
+      "tn": 247
+    },
+    "witnesses": []
+  },
+  {
+    "index": 10,
+    "stratum": "sample",
+    "prefixes": 1,
+    "counts": {
+      "tn": 8
+    },
+    "witnesses": []
+  },
+  {
+    "index": 11,
+    "stratum": "sample",
+    "prefixes": 8,
+    "counts": {
+      "tn": 56,
+      "tp": 8
+    },
+    "witnesses": []
+  },
+  {
+    "index": 12,
+    "stratum": "sample",
+    "prefixes": 37,
+    "counts": {
+      "tp": 53,
+      "tn": 243
+    },
+    "witnesses": []
+  },
+  {
+    "index": 13,
+    "stratum": "sample",
+    "prefixes": 24,
+    "counts": {
+      "tp": 30,
+      "tn": 162
+    },
+    "witnesses": []
+  },
+  {
+    "index": 14,
+    "stratum": "sample",
+    "prefixes": 1,
+    "counts": {
+      "tn": 8
+    },
+    "witnesses": []
+  },
+  {
+    "index": 15,
+    "stratum": "sample",
+    "prefixes": 40,
+    "counts": {
+      "tp": 67,
+      "tn": 253
+    },
+    "witnesses": []
+  },
+  {
+    "index": 16,
+    "stratum": "boundary",
+    "prefixes": 36,
+    "counts": {
+      "fn": 1,
+      "immediate_physical_filter": 1,
+      "tn": 200,
+      "tp": 87
+    },
+    "witnesses": [
+      {
+        "prefix": [],
+        "node": 1,
+        "reason": "immediate_physical_filter",
+        "verified_route": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "audit": {
+          "violations": [],
+          "completed": 4,
+          "rejected": 0,
+          "unfulfilled": 0,
+          "vehicles": 1
+        }
+      }
+    ]
+  }
+]
