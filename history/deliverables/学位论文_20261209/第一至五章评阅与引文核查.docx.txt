@@ -1,0 +1,46 @@
+第一至五章评阅意见
+从交通运营角度，前三个实证环节应分别回答某一趟还能接多少货、车辆出发后还能兑现多少新增订单、交通波动会使多少承诺落空。各章沿用相同的订单编号、服务时刻和里程口径，才能把三个结果联系起来。
+第一章　服务保障的反事实
+保留平峰服务是研究动机。当前以预约请求生成车辆路线，尚无固定班次取消对照。若要估计维持发车服务的收益，应增加同需求、同车队下的减班、保持服务、保持服务并承货三组，报告未获服务乘客数、候车时间分位数与运营净支出。否则将结论限定在已承诺乘客的时间保障。
+第二章　文献综述与适用场景
+建议用同一组问题评述农村客货邮、区域预约公交和城市即时配送研究。分别交代乘客预约能否拒绝、出发后承诺能否调整、货件是否允许专车完成。政策依据支持研究背景，深圳道路与出租车样本支持半合成算例，两类材料承担不同的论证任务。
+第三章　模型与验证
+原稿遗漏在途限额已实施的事实。修订稿给出逐人联合验收和混载货量分解。四单穷举验证取送与在途约束的实现。进一步检验求解质量应选一批可证明最优的小规模场景，按客货比例、时窗宽度和最低单量分层报告启发式解与最优解的差距。
+第四章　共享运力的识别
+固定车次插入给出原有客运组织下的承货量。允许新开车次的联合搜索同时改变了车次、顺序和搜索预算。建议以是否可增开车次、是否可调整乘客站序构成四组配对实验，固定可见请求、时限、初解与计算预算。分别列混载货量、纯货货量、客单上车延后和车公里。经济结论应采用货运收入减增量里程、车时、装卸及违约成本，并给出盈亏平衡运价。
+第五章　动态调度的比较
+固定首趟的三臂对照能识别执行期决策的贡献。按场景配对统计净增完成量时，同时报告新获服务与失去服务的订单、乘客与货单构成。50毫秒是搜索预算，需报告实际决策耗时分位数和超预算比例。建议增加逐人首次承诺时刻约束，对比接货收益与乘客改约幅度。
+第六章接口　履约风险
+同一订单流下对各策略配对抽取相同路况冲击。每一需求场景先汇总多次交通实现，再跨场景计算区间。分别报告已承诺单的按时交付率、晚返场概率和扣除赔付后的收益分布。运价与赔付缺少运营商数据时，用情景参数报告盈亏边界。
+引文与书目复核记录
+[1] 考虑需求不确定的响应式接驳公交自适应发车策略优化。《交通运输工程与信息学报》编辑部，2024 年第 2 期，34–47 页。
+[2] 关于加快推进农村客货邮融合发展的指导意见。交通运输部政府信息公开，交运发〔2023〕179号。
+[3] Flexible-route integrated passenger–freight transport in rural areas。DOI 注册元数据，卷 169，页码或文章号 103604。
+[4] Optimization of a rural bus service integrated with e-commerce deliveries guided by a new sustainable policy in China。DOI 注册元数据，卷 172，页码或文章号 103069。
+[5] The dial-a-ride problem: models and algorithms。DOI 注册元数据，卷 153，页码或文章号 29-46。
+[6] A survey of dial-a-ride problems: Literature review and recent developments。DOI 注册元数据，卷 111，页码或文章号 395-421。
+[7] 需求响应式公交关键技术综述、挑战与发展路径。《清华大学学报（自然科学版）》官网，第 66 卷第 11 期，2149–2167 页。
+[8] Demand responsive transit scheduling method considering passenger travel choice。DOI 注册元数据，卷 42，页码或文章号 192-204。
+[9] Integrated people-and-goods transportation systems: from a literature review to a general framework for future research。DOI 注册元数据，卷 43，页码或文章号 997-1020。
+[10] Optimization of a city logistics transportation system with mixed passengers and goods。DOI 注册元数据，卷 6，页码或文章号 81-109。
+[11] The Share-a-Ride Problem: People and parcels sharing taxis。DOI 注册元数据，卷 238，页码或文章号 31-40。
+[12] Integrating parcel deliveries into a ride-pooling service—An agent-based simulation study。DOI 注册元数据，卷 169，页码或文章号 103580。
+[13] Integrating Passenger and Freight Transport in Demand-Responsive Systems: A Novel Agent-Based Modelling Approach。DOI 注册元数据，卷 95，页码或文章号 752-759。
+[14] Optimizing integrated passenger-freight transport in demand-responsive services: System efficiency and policy insights。DOI 注册元数据，卷 214，页码或文章号 105275。
+[15] An Adaptive Large Neighborhood Search Heuristic for the Pickup and Delivery Problem with Time Windows。DOI 注册元数据，卷 40，页码或文章号 455-472。
+[16] Attention, Learn to Solve Routing Problems!。ICLR 2019 会议目录与公开论文首页，已采用正式会议条目。
+[17] Guidelines for the computational testing of machine learning approaches to vehicle routing problems。DOI 注册元数据，卷 50，页码或文章号 229-234。
+[18] Solving the Dynamic Dial-a-Ride Problem Using a Rolling-Horizon Event-Based Graph。DataCite 注册记录，OASIcs 96，论文 8，第 8:1–8:16 页。
+[19] Multiple plan approach for a dynamic dial-a-ride problem。DOI 注册元数据，卷 47，页码或文章号 781-815。
+[20] Efficient insertion and reoptimization algorithms for a customer-oriented dynamic dial-a-ride problem。DOI 注册元数据，卷 48，页码或文章号 541-586。
+[21] Dynamic priority rules for combining on-demand passenger transportation and transportation of goods。DOI 注册元数据，卷 309，页码或文章号 399-408。
+[22] Dynamic Confirmation, Compensation and Routing for Combined Urban Transportation of Passengers and Parcels。INFORMS 出版页面，59(5)，932–950 页。
+[23] Integrated flexible transport service for passenger and freight under stochastic demand and service time。DOI 注册元数据，卷 200，页码或文章号 103313。
+[24] Optimizing robust routes of demand-responsive freight–passenger bus trailers with a cyclic drop-and-pull strategy。DOI 注册元数据，卷 待编，页码或文章号 1-23。
+[25] The Share-a-Ride problem with stochastic travel times and stochastic delivery locations。DOI 注册元数据，卷 67，页码或文章号 95-108。
+[26] On the stochastic vehicle routing problem with time windows, correlated travel times, and time dependency。DOI 注册元数据，卷 20，页码或文章号 217-239。
+[27] OpenStreetMap road network data。OpenStreetMap 项目署名与版权页，属道路数据来源。
+[28] TransBigData: A Python package for transportation spatio-temporal big data processing, analysis and visualization。DOI 注册元数据，卷 7，页码或文章号 4021。
+[29] A Data-Driven Method for Energy Consumption Prediction and Energy-Efficient Routing of Electric Vehicles in Real-World Conditions。DOI 注册元数据，卷 10，页码或文章号 608。
+[30] A matheuristic for the electric vehicle routing problem with time windows and a realistic energy consumption model。DOI 注册元数据，卷 157，页码或文章号 106261。
+[31] What Teachers Should Know About the Bootstrap: Resampling in the Undergraduate Statistics Curriculum。Crossref 期刊记录与作者公开全文，69(4)，371–386 页。
