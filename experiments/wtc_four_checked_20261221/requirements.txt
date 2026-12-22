@@ -1,0 +1,6 @@
+numpy==1.26.4
+scipy==1.15.2
+scikit-learn==1.6.1
+tqdm==4.67.1
+pyscipopt==5.4.1
+psutil==6.1.1
