@@ -1,0 +1,192 @@
+{
+  "status": "completed",
+  "audited_plans": 27,
+  "scenario_sha256": "84a72f632977797c4f127fe8ec8ba60d02a53f77ac540041b52d30f555a13d5b",
+  "rows_sha256": "f8dd55743c04d8d68d5bf5e15c6a74d4e201dea154eeb299c9a7c00ba0448f8d",
+  "protocol_sha256": "802a4d0c370590de3611587e12a7f4ab8993b446ea9083cc27f5b4b432e7a3f2",
+  "summary": [
+    {
+      "cap": 5,
+      "cases": 3,
+      "means": {
+        "initial": {
+          "completed": 42,
+          "passenger_completed": 23.666666666666668,
+          "cargo_completed": 18.333333333333332,
+          "trips": 5.666666666666667,
+          "vehicles": 5,
+          "energy_cost": 50.96790996115492,
+          "distance": 280.7953072755071,
+          "lateness_minutes": [
+            0.0,
+            2.8273874310364704
+          ]
+        },
+        "deferred": {
+          "completed": 42,
+          "passenger_completed": 23.666666666666668,
+          "cargo_completed": 18.333333333333332,
+          "trips": 5.666666666666667,
+          "vehicles": 5,
+          "energy_cost": 50.96790996115492,
+          "distance": 280.7953072755071,
+          "search_seconds": 0.21870231966022402,
+          "finalization_seconds": 0.0004022776459654172,
+          "algorithm_seconds": 2.86719768094675,
+          "evaluations": 4,
+          "lateness_minutes": [
+            0.0,
+            2.8273874310364704
+          ]
+        },
+        "joint": {
+          "completed": 43.333333333333336,
+          "passenger_completed": 24.666666666666668,
+          "cargo_completed": 18.666666666666668,
+          "trips": 5.666666666666667,
+          "vehicles": 5,
+          "energy_cost": 51.27331160280928,
+          "distance": 282.2892379121248,
+          "search_seconds": 0.4158916526163618,
+          "finalization_seconds": 1.3403012417256832e-05,
+          "algorithm_seconds": 3.0639981392693394,
+          "evaluations": 7.666666666666667,
+          "lateness_minutes": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "mean_difference": 1.3333333333333333,
+      "pointwise_95_percent_interval": [
+        0.0,
+        3.0
+      ],
+      "wins": 2,
+      "ties": 1,
+      "losses": 0
+    },
+    {
+      "cap": 6,
+      "cases": 3,
+      "means": {
+        "initial": {
+          "completed": 47.666666666666664,
+          "passenger_completed": 26.666666666666668,
+          "cargo_completed": 21,
+          "trips": 6.666666666666667,
+          "vehicles": 6,
+          "energy_cost": 60.29838984021875,
+          "distance": 332.3109889186835,
+          "lateness_minutes": [
+            0.0,
+            3.045237744228482
+          ]
+        },
+        "deferred": {
+          "completed": 48,
+          "passenger_completed": 27,
+          "cargo_completed": 21,
+          "trips": 6.666666666666667,
+          "vehicles": 6,
+          "energy_cost": 61.505175397195366,
+          "distance": 338.9890033047448,
+          "search_seconds": 0.09878077761580546,
+          "finalization_seconds": 0.0004595693511267503,
+          "algorithm_seconds": 2.7474703893143064,
+          "evaluations": 1.6666666666666667,
+          "lateness_minutes": [
+            0.0,
+            3.045237744228482
+          ]
+        },
+        "joint": {
+          "completed": 49.333333333333336,
+          "passenger_completed": 28.333333333333332,
+          "cargo_completed": 21,
+          "trips": 7,
+          "vehicles": 6,
+          "energy_cost": 64.08365840657379,
+          "distance": 353.26426386477954,
+          "search_seconds": 0.10714755533263087,
+          "finalization_seconds": 1.3208327194054922e-05,
+          "algorithm_seconds": 2.755390806007199,
+          "evaluations": 2,
+          "lateness_minutes": [
+            0.0,
+            3.045237744228482
+          ]
+        }
+      },
+      "mean_difference": 1.3333333333333333,
+      "pointwise_95_percent_interval": [
+        0.0,
+        4.0
+      ],
+      "wins": 1,
+      "ties": 2,
+      "losses": 0
+    },
+    {
+      "cap": 7,
+      "cases": 3,
+      "means": {
+        "initial": {
+          "completed": 49.333333333333336,
+          "passenger_completed": 28.333333333333332,
+          "cargo_completed": 21,
+          "trips": 7,
+          "vehicles": 6.333333333333333,
+          "energy_cost": 63.443675784500996,
+          "distance": 349.6864955360567,
+          "lateness_minutes": [
+            0.0,
+            3.045237744228482
+          ]
+        },
+        "deferred": {
+          "completed": 50,
+          "passenger_completed": 29,
+          "cargo_completed": 21,
+          "trips": 7,
+          "vehicles": 6.333333333333333,
+          "energy_cost": 64.61016260925912,
+          "distance": 356.10853135625456,
+          "search_seconds": 0.04450079096325984,
+          "finalization_seconds": 0.0003922913456335664,
+          "algorithm_seconds": 2.693051887986561,
+          "evaluations": 1,
+          "lateness_minutes": [
+            0.0,
+            3.045237744228482
+          ]
+        },
+        "joint": {
+          "completed": 50,
+          "passenger_completed": 29,
+          "cargo_completed": 21,
+          "trips": 7,
+          "vehicles": 6.333333333333333,
+          "energy_cost": 64.61016260925912,
+          "distance": 356.10853135625456,
+          "search_seconds": 0.045299027347937226,
+          "finalization_seconds": 1.0277338636418184e-05,
+          "algorithm_seconds": 2.693468110364241,
+          "evaluations": 1,
+          "lateness_minutes": [
+            0.0,
+            3.045237744228482
+          ]
+        }
+      },
+      "mean_difference": 0.0,
+      "pointwise_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 3,
+      "losses": 0
+    }
+  ]
+}

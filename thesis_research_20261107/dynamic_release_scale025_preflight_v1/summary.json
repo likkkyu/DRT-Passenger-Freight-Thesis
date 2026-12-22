@@ -1,0 +1,74 @@
+{
+  "status": "completed",
+  "pilot": true,
+  "independently_audited": 32,
+  "no_exact_instances_reused": {
+    "thesis_research_20261107/threshold_confirmation_v1/cases.pt": true,
+    "thesis_research_20261107/threshold_pilot_v2/cases.pt": true,
+    "thesis_research_20261107/paired_confirmation_v1/cases.pt": true,
+    "thesis_research_20261107/paired_pilot_v1/cases.pt": true,
+    "experiments/hard4_confirmation_20261106/confirmation_v1/common_n50_seed9416377.pt": true,
+    "experiments/neural_confirmation_20261107/confirmation_v1/common_n50_seed20711369.pt": true
+  },
+  "summary": [
+    {
+      "cap": 5,
+      "dynamic_share": 0.5,
+      "answer_window": 45.0,
+      "policy": "locked",
+      "admission": "hold_50",
+      "cases": 8,
+      "mean_completed": 24.875,
+      "mean_passenger_completed": 14.125,
+      "mean_cargo_completed": 10.75,
+      "mean_trips": 5,
+      "mean_answer_minutes": 23.84125965221191,
+      "mean_algorithm_seconds": 0.03765688033308834
+    },
+    {
+      "cap": 5,
+      "dynamic_share": 0.5,
+      "answer_window": 45.0,
+      "policy": "insertion",
+      "admission": "hold_50",
+      "cases": 8,
+      "mean_completed": 30.875,
+      "mean_passenger_completed": 17.5,
+      "mean_cargo_completed": 13.375,
+      "mean_trips": 5,
+      "mean_answer_minutes": 21.141259652211907,
+      "mean_algorithm_seconds": 1.079442140617175
+    },
+    {
+      "cap": 6,
+      "dynamic_share": 0.5,
+      "answer_window": 45.0,
+      "policy": "locked",
+      "admission": "hold_50",
+      "cases": 8,
+      "mean_completed": 28.875,
+      "mean_passenger_completed": 16.375,
+      "mean_cargo_completed": 12.5,
+      "mean_trips": 6,
+      "mean_answer_minutes": 20.657609127379107,
+      "mean_algorithm_seconds": 0.04473833864904009
+    },
+    {
+      "cap": 6,
+      "dynamic_share": 0.5,
+      "answer_window": 45.0,
+      "policy": "insertion",
+      "admission": "hold_50",
+      "cases": 8,
+      "mean_completed": 34.625,
+      "mean_passenger_completed": 19.75,
+      "mean_cargo_completed": 14.875,
+      "mean_trips": 6,
+      "mean_answer_minutes": 18.07010912737911,
+      "mean_algorithm_seconds": 0.8934000991575886
+    }
+  ],
+  "scenario_sha256": "9e167adca8fd71257a870f277bf6a2e017abd01ff9d5c975888af864fb3d0b05",
+  "protocol_sha256": "4cbea832b0b4825721d523c04ff4baddb88b1487426fc0f23ae54288f9e08525",
+  "rows_sha256": "ecbabbaf059530f8a16a34c5e3588eb760576f4b682fa6f65c6a448d14172aa8"
+}

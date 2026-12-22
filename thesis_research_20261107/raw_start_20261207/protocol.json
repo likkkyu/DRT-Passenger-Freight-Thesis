@@ -1,0 +1,63 @@
+{
+  "cases_sha256": "8e71ce1b8b5eb18e6485a546d3c1ec2bf51c0cd7d567e0f0b71b989c7045ddc4",
+  "scenario_count": 32,
+  "checkpoint_sha256": "116e9b67cdd8cc5c1464d54b466693ddbfe7f4475625ca4350744201be8125f1",
+  "network_seed": 1234,
+  "lns_seed": 1234,
+  "lns_iterations": 0,
+  "physical_config": {
+    "OPERATION_START": 10.0,
+    "OPERATION_END": 16.0,
+    "AREA_SIZE": 10.0,
+    "VEHICLE_SPEED": 25.0,
+    "MAX_TRIP_TIME": 3.0,
+    "SERVICE_TIME": 0.05,
+    "PASSENGER_MAX_RIDE_TIME_MINUTES": 70.0,
+    "PASSENGER_MAX_EXCESS_RIDE_TIME_MINUTES": 30.0,
+    "HARD_CARGO_PICKUP_TIMEWINDOW": true,
+    "PASSENGER_CAPACITY": 15,
+    "CARGO_CAPACITY": 20,
+    "PASSENGER_WEIGHT_KG": 65.0,
+    "CARGO_UNIT_WEIGHT_KG": 1.0,
+    "ENERGY_BASE": 0.18,
+    "ENERGY_WEIGHT_REF": 10000.0,
+    "ELECTRICITY_PRICE": 1.0,
+    "PASSENGER_DELAY_COST": 0.6,
+    "CARGO_DELAY_COST": 0.06,
+    "CARGO_DELAY_TIER1_MIN": 30.0,
+    "CARGO_DELAY_TIER2_MIN": 60.0,
+    "CARGO_DELAY_COST_30_60": 0.18,
+    "CARGO_DELAY_COST_60_PLUS": 0.36,
+    "VEHICLE_COST": 20.0,
+    "ALPHA_ENERGY": 1.0,
+    "ALPHA_DELAY": 2.5,
+    "ALPHA_VEHICLE": 3.0,
+    "ALPHA_REJECT": 575.0,
+    "ALPHA_UNFULFILLED": 750.0,
+    "ALPHA_TRIP_OVERTIME": 200.0
+  },
+  "profile": {
+    "graph_size": 50,
+    "energy_cost_raw": 98.93025535345078,
+    "passenger_delivery_delay_cost_raw": 576.4865581989288,
+    "cargo_delay_cost_raw": 42.86428897175938,
+    "vehicle_cost_norm": 180.0,
+    "num_samples": 256,
+    "seed": 1234,
+    "num_vehicles": 9
+  },
+  "state_kwargs": {
+    "max_concurrent_open_orders": 6,
+    "min_orders_per_dispatch": 4,
+    "enable_delivery_viability": true,
+    "enable_viability_fallback": false,
+    "relax_pickup_commitment_trip_time": false
+  },
+  "scripts": {
+    "run_reserved_start_factorial.py": "2d37e3841b5a55a75afb25405abd14fcc06c9ffe3a1613c243d1b09f2e41f582",
+    "dynamic_events.py": "407696f6e034f8fd87e85ecac767235f45ce1c9f6a115d34e563af851a6848f7"
+  },
+  "primary": "paired difference in D2-SP minus D1-SP dynamic completions across constructors",
+  "dispatch": "prebooked first trips reserve their vehicle until physical departure; other visible requests remain pending",
+  "sample": "reused threshold grid, post-hoc deterministic analysis"
+}

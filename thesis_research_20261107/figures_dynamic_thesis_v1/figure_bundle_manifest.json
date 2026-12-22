@@ -1,0 +1,92 @@
+{
+  "figures": [
+    {
+      "figure": "figure_commitment_boundary",
+      "matplotlib_version": "3.10.0",
+      "outputs": {
+        "pdf": {
+          "path": "figure_commitment_boundary.pdf",
+          "sha256": "53890b3a7be09a59b262470235217ef9fc42a9a37c0e3e7a0f46570ab10489ba"
+        },
+        "png": {
+          "path": "figure_commitment_boundary.png",
+          "sha256": "a48aa458a06fef182b221ef07ca8163cbb83e2ab9082d6692f2f46509231d8e6"
+        },
+        "svg": {
+          "path": "figure_commitment_boundary.svg",
+          "sha256": "fd36e8a8bb7d25ce533c8de1c2d67ff62e6cc4efdfe7d59573d459582cd62277"
+        }
+      },
+      "provenance": {
+        "data": "no quantitative data",
+        "semantics": "executed prefix and actual next operation frozen; bounded suffix adjustable",
+        "type": "conceptual schematic"
+      },
+      "publisher_profile": "provisional general manuscript figure; target journal pending"
+    },
+    {
+      "figure": "figure_dynamic_effects",
+      "matplotlib_version": "3.10.0",
+      "outputs": {
+        "pdf": {
+          "path": "figure_dynamic_effects.pdf",
+          "sha256": "e69153acbb84189478e23f41cfd5bea443b4b20ad1a097510c465d8fbe2b4dde"
+        },
+        "png": {
+          "path": "figure_dynamic_effects.png",
+          "sha256": "46abac9129500d14400a3c770aab175b57ceb90ed18a8fed5128f8bae4621dcc"
+        },
+        "svg": {
+          "path": "figure_dynamic_effects.svg",
+          "sha256": "aee9e2d088c3a40f04b803a1314a802b7c43f3730fca595bc941fa4f7972d6c0"
+        }
+      },
+      "provenance": {
+        "jitter": "deterministic horizontal presentation jitter only; no y transformation",
+        "missing_data": "none",
+        "raw_data": [
+          "dynamic_factorial_confirmation_analysis_v1.json",
+          "dynamic_operational_metrics_v1.json"
+        ],
+        "source_table": "figure_dynamic_effects_source.csv",
+        "transformations": "paired D2-MP minus D1 by common instance",
+        "uncertainty": "95% percentile instance bootstrap; n=32 per layer"
+      },
+      "publisher_profile": "provisional general manuscript figure; target journal pending"
+    },
+    {
+      "figure": "figure_load_composition",
+      "matplotlib_version": "3.10.0",
+      "outputs": {
+        "pdf": {
+          "path": "figure_load_composition.pdf",
+          "sha256": "78c0728926104b7d7a20712348b496f4fdba4083f5019a391335f4cbff009306"
+        },
+        "png": {
+          "path": "figure_load_composition.png",
+          "sha256": "2914e572214f40838aa786fdf7fe99239e1a99c18af32b9c67139a07006703c6"
+        },
+        "svg": {
+          "path": "figure_load_composition.svg",
+          "sha256": "51fc88c0af09457566de41bc0337a5459b02e5cf2755b6fe696c3f7cb6d7f16f"
+        }
+      },
+      "provenance": {
+        "distance_unit": "same raw distance unit as archived WTC instances",
+        "missing_data": "none",
+        "raw_data": "dynamic_operational_metrics_v1.json",
+        "source_table": "figure_load_composition_source.csv",
+        "transformations": "mean across 32 common instances in the primary F5/A45 layer"
+      },
+      "publisher_profile": "provisional general manuscript figure; target journal pending"
+    }
+  ],
+  "inputs": {
+    "dynamic_factorial_confirmation_analysis_v1.json": "cbbe6a5497a7ec61dcd2c974d84547a9a6e14403021dfa5c0d21887a91ddeac1",
+    "dynamic_operational_metrics_v1.json": "e9817ad4442d1c3eb3d5e70f00e7a10282148e79a19eaa90d06ecd0b0c2eedb9"
+  },
+  "source_tables": {
+    "figure_dynamic_effects_source.csv": "995b5c83d0aa212228f08010a9073a3d023b5ff043c15f52d3536443b1cac086",
+    "figure_load_composition_source.csv": "00eef89641e032fe2c15244f1f3d2111f3440d9993f6b5ea674f550185ac9df2"
+  }
+}

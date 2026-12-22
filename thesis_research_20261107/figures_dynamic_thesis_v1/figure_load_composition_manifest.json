@@ -1,0 +1,26 @@
+{
+  "figure": "figure_load_composition",
+  "matplotlib_version": "3.10.0",
+  "outputs": {
+    "pdf": {
+      "path": "figure_load_composition.pdf",
+      "sha256": "78c0728926104b7d7a20712348b496f4fdba4083f5019a391335f4cbff009306"
+    },
+    "png": {
+      "path": "figure_load_composition.png",
+      "sha256": "2914e572214f40838aa786fdf7fe99239e1a99c18af32b9c67139a07006703c6"
+    },
+    "svg": {
+      "path": "figure_load_composition.svg",
+      "sha256": "51fc88c0af09457566de41bc0337a5459b02e5cf2755b6fe696c3f7cb6d7f16f"
+    }
+  },
+  "provenance": {
+    "distance_unit": "same raw distance unit as archived WTC instances",
+    "missing_data": "none",
+    "raw_data": "dynamic_operational_metrics_v1.json",
+    "source_table": "figure_load_composition_source.csv",
+    "transformations": "mean across 32 common instances in the primary F5/A45 layer"
+  },
+  "publisher_profile": "provisional general manuscript figure; target journal pending"
+}

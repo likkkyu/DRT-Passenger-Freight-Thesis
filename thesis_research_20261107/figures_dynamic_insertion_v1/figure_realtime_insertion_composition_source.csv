@@ -1,0 +1,10 @@
+arm,category,mean_requests_per_instance,instances
+D0,Depot-grouped,11.09375,32
+D0,Frozen-operation insertion,0.0,32
+D0,Rejected,13.6875,32
+D1,Depot-grouped,9.25,32
+D1,Frozen-operation insertion,5.21875,32
+D1,Rejected,10.3125,32
+D2-MP,Depot-grouped,8.9375,32
+D2-MP,Frozen-operation insertion,6.6875,32
+D2-MP,Rejected,9.15625,32

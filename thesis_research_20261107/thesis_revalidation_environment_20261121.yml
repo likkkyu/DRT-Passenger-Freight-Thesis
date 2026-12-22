@@ -1,0 +1,16 @@
+name: thesis_revalidation_20261121
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.9
+  - pip
+  - pip:
+      - numpy==1.26.4
+      - torch==2.6.0
+      - scipy==1.15.2
+      - matplotlib==3.10.0
+      - seaborn==0.13.2
+      - scikit-learn==1.6.1
+
+# This file records the environment used for the 2026-11-21 revalidation.
+# It is not asserted to be the exact environment of the archived formal runs.

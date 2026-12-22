@@ -1,0 +1,30 @@
+{
+  "figure": "figure_dynamic_effects",
+  "matplotlib_version": "3.10.0",
+  "outputs": {
+    "pdf": {
+      "path": "figure_dynamic_effects.pdf",
+      "sha256": "e69153acbb84189478e23f41cfd5bea443b4b20ad1a097510c465d8fbe2b4dde"
+    },
+    "png": {
+      "path": "figure_dynamic_effects.png",
+      "sha256": "46abac9129500d14400a3c770aab175b57ceb90ed18a8fed5128f8bae4621dcc"
+    },
+    "svg": {
+      "path": "figure_dynamic_effects.svg",
+      "sha256": "aee9e2d088c3a40f04b803a1314a802b7c43f3730fca595bc941fa4f7972d6c0"
+    }
+  },
+  "provenance": {
+    "jitter": "deterministic horizontal presentation jitter only; no y transformation",
+    "missing_data": "none",
+    "raw_data": [
+      "dynamic_factorial_confirmation_analysis_v1.json",
+      "dynamic_operational_metrics_v1.json"
+    ],
+    "source_table": "figure_dynamic_effects_source.csv",
+    "transformations": "paired D2-MP minus D1 by common instance",
+    "uncertainty": "95% percentile instance bootstrap; n=32 per layer"
+  },
+  "publisher_profile": "provisional general manuscript figure; target journal pending"
+}

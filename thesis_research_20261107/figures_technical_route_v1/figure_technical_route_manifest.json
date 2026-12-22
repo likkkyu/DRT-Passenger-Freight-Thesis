@@ -1,0 +1,23 @@
+{
+  "figure": "Chapter 1 technical route of the thesis",
+  "status": "original synthesis; no external figure copied or traced",
+  "audience": "Chinese master's thesis",
+  "source": "authoritative Chapters 1, 3, 4, 5 and 6 plus verified experiment archive",
+  "conceptual_precedents": [
+    "event-triggered rolling-horizon structure in dynamic vehicle-routing research",
+    "problem-model-method-evidence organization common in doctoral and master's theses"
+  ],
+  "data_transformations": "None; conceptual research-route diagram",
+  "outputs": [
+    "figure_technical_route.pdf",
+    "figure_technical_route.svg",
+    "figure_technical_route.png"
+  ],
+  "png_dpi": 600,
+  "background": "opaque white",
+  "color_policy": "grayscale only; meaning encoded by labels, position and arrows",
+  "font_policy": "CJK sans-serif fallbacks; PDF Type 42; SVG editable text",
+  "accessibility": "no color dependency; alt text supplied",
+  "publisher_profile": "general academic thesis; school-specific figure rules pending",
+  "generator": "generate_technical_route.py"
+}

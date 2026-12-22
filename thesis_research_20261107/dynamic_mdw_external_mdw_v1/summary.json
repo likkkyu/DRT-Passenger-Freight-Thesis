@@ -1,0 +1,58 @@
+{
+  "status": "completed",
+  "pilot": true,
+  "independently_audited": 32,
+  "no_exact_instances_reused": {
+    "thesis_research_20261107/threshold_confirmation_v1/cases.pt": true,
+    "thesis_research_20261107/threshold_pilot_v2/cases.pt": true,
+    "thesis_research_20261107/paired_confirmation_v1/cases.pt": true,
+    "thesis_research_20261107/paired_pilot_v1/cases.pt": true,
+    "experiments/hard4_confirmation_20261106/confirmation_v1/common_n50_seed9416377.pt": true,
+    "experiments/neural_confirmation_20261107/confirmation_v1/common_n50_seed20711369.pt": true
+  },
+  "summary": [
+    {
+      "cap": 5,
+      "dynamic_share": 0.5,
+      "answer_window": 15.0,
+      "policy": "resequence",
+      "admission": "hold_50",
+      "cases": 16,
+      "mean_completed": 31.1875,
+      "mean_passenger_completed": 18.1875,
+      "mean_cargo_completed": 13,
+      "mean_trips": 4.9375,
+      "mean_reassignments": 0,
+      "mean_answer_minutes": 7.253986755971431,
+      "mean_p95_decision_seconds": 0.10978229736720094,
+      "max_decision_seconds": 0.8371393750421703,
+      "mean_cross_reassign_attempts": 0,
+      "max_cross_reassign_seconds": 0.0,
+      "mean_intentional_wait_minutes": 76.6711020390978,
+      "mean_algorithm_seconds": 9.24979147130216
+    },
+    {
+      "cap": 6,
+      "dynamic_share": 0.5,
+      "answer_window": 15.0,
+      "policy": "resequence",
+      "admission": "hold_50",
+      "cases": 16,
+      "mean_completed": 34.75,
+      "mean_passenger_completed": 20.4375,
+      "mean_cargo_completed": 14.3125,
+      "mean_trips": 5.625,
+      "mean_reassignments": 0,
+      "mean_answer_minutes": 6.479066953945256,
+      "mean_p95_decision_seconds": 0.11234615638095417,
+      "max_decision_seconds": 0.7697585411369801,
+      "mean_cross_reassign_attempts": 0,
+      "max_cross_reassign_seconds": 0.0,
+      "mean_intentional_wait_minutes": 90.38860281525464,
+      "mean_algorithm_seconds": 7.963639289198909
+    }
+  ],
+  "scenario_sha256": "41a9de1dc7cfa4818238fa2c7647a4fe8ce51db8b03a79a4ea7edddfc8b20939",
+  "protocol_sha256": "aa30980c37e653eb493a7e387fb374ba66dfd86f6a56ca98c67296c0ae51264f",
+  "rows_sha256": "5f794553e63137ac8cb67748d621dbac4a6e12108bc85a07fc8917063f9a5efe"
+}

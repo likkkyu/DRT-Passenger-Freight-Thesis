@@ -1,0 +1,16 @@
+{
+  "turnaround_minutes": 5,
+  "feasible_chain_depart_return": [
+    [
+      0.0,
+      20.0
+    ],
+    [
+      25.0,
+      45.0
+    ]
+  ],
+  "overlap_without_enough_turnaround": "infeasible",
+  "late_pickup_after_delaying_departure": "infeasible",
+  "pairwise_feasible_but_full_chain_infeasible": true
+}

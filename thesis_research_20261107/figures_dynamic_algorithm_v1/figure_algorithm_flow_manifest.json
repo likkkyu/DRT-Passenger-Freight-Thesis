@@ -1,0 +1,19 @@
+{
+  "figure": "Chapter 4 event-driven flexible-suffix algorithm flow",
+  "audience": "Chinese master's thesis; general manuscript figure",
+  "source": "thesis Chapter 3 model and Chapter 4 algorithm definitions",
+  "data_transformations": "None; conceptual flow diagram",
+  "uncertainty": "Not applicable",
+  "outputs": [
+    "figure_algorithm_flow.pdf",
+    "figure_algorithm_flow.svg",
+    "figure_algorithm_flow.png"
+  ],
+  "png_dpi": 600,
+  "background": "opaque white",
+  "font_policy": "PingFang SC with CJK fallbacks; PDF Type 42; SVG editable text",
+  "accessibility": "Color is redundant with labels, boxes and flow position; alt text supplied",
+  "publisher_profile": "Provisional general thesis figure; no journal compliance claimed",
+  "generator": "generate_algorithm_flow.py",
+  "procedural_guidance": "Kassis et al. (2026), Scientific Agent Skills, DOI 10.48550/arXiv.2609.00065"
+}

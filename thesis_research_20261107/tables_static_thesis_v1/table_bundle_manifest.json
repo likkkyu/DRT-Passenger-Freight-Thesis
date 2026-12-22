@@ -1,0 +1,32 @@
+{
+  "inputs": {
+    "threshold_confirmation_v1/protocol.json": "f6ecad723df268dceced0eac4c5c7dc4fc22d782a86473beab9dd16ef4b8593d",
+    "threshold_confirmation_v1/rows.jsonl": "40bf2040c4c050557f14245e1b5b97bf02baaa6d987b5523b617aceb148ade2b",
+    "threshold_confirmation_v1/summary.json": "8cd18099d6713b4a2568c429b34258f67d200dc23c61f5313f4c1d718a84aeb6",
+    "threshold_confirmation_v1/verification.json": "98c6c5632c1bd6ffe6256b0079b6a5f9ae7aadbdb70020c5aeae6770772eb688"
+  },
+  "outputs": {
+    "table_3_1_threshold_coverage.md": "7d81bef39189e9572c5c21ee4fac57e90da29b2eeb760670731d74dbbad078db",
+    "table_3_2_threshold_operations.md": "0c643cd149d1790b825ccc0edbfa2271e8b740e2c919f1f7301aedbfc2fad9c5"
+  },
+  "protocol": {
+    "caps": [
+      5,
+      6
+    ],
+    "cases": 32,
+    "minima": [
+      1,
+      2,
+      4,
+      6
+    ],
+    "turnaround_minutes": 5
+  },
+  "scope": "deterministic formatting of verified Chapter 3 result tables",
+  "verification": {
+    "audited_plans": 512,
+    "nested_fixed_pool": true,
+    "summary_recomputed": true
+  }
+}

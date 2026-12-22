@@ -1,0 +1,162 @@
+{
+  "status": "completed",
+  "pilot": true,
+  "independently_audited": 36,
+  "no_exact_instances_reused": {
+    "thesis_research_20261107/threshold_confirmation_v1/cases.pt": true,
+    "thesis_research_20261107/threshold_pilot_v2/cases.pt": true,
+    "thesis_research_20261107/paired_confirmation_v1/cases.pt": true,
+    "thesis_research_20261107/paired_pilot_v1/cases.pt": true,
+    "experiments/hard4_confirmation_20261106/confirmation_v1/common_n50_seed9416377.pt": true,
+    "experiments/neural_confirmation_20261107/confirmation_v1/common_n50_seed20711369.pt": true
+  },
+  "summary": [
+    {
+      "cap": 5,
+      "answer_window": 15.0,
+      "policy": "locked",
+      "cases": 3,
+      "mean_completed": 11.666666666666666,
+      "mean_passenger_completed": 6.666666666666667,
+      "mean_cargo_completed": 5,
+      "mean_trips": 2,
+      "mean_answer_minutes": 11.591192426255247,
+      "mean_algorithm_seconds": 0.04885877761989832
+    },
+    {
+      "cap": 5,
+      "answer_window": 15.0,
+      "policy": "insertion",
+      "cases": 3,
+      "mean_completed": 14.333333333333334,
+      "mean_passenger_completed": 7.666666666666667,
+      "mean_cargo_completed": 6.666666666666667,
+      "mean_trips": 2,
+      "mean_answer_minutes": 10.791192426255247,
+      "mean_algorithm_seconds": 0.17259947229952863
+    },
+    {
+      "cap": 5,
+      "answer_window": 15.0,
+      "policy": "resequence",
+      "cases": 3,
+      "mean_completed": 14.666666666666666,
+      "mean_passenger_completed": 7.666666666666667,
+      "mean_cargo_completed": 7,
+      "mean_trips": 2,
+      "mean_answer_minutes": 10.691192426255247,
+      "mean_algorithm_seconds": 0.9159948890252659
+    },
+    {
+      "cap": 5,
+      "answer_window": 45.0,
+      "policy": "locked",
+      "cases": 3,
+      "mean_completed": 14.333333333333334,
+      "mean_passenger_completed": 8,
+      "mean_cargo_completed": 6.333333333333333,
+      "mean_trips": 2.6666666666666665,
+      "mean_answer_minutes": 21.963878761805567,
+      "mean_algorithm_seconds": 0.06551394468018164
+    },
+    {
+      "cap": 5,
+      "answer_window": 45.0,
+      "policy": "insertion",
+      "cases": 3,
+      "mean_completed": 18.666666666666668,
+      "mean_passenger_completed": 10.333333333333334,
+      "mean_cargo_completed": 8.333333333333334,
+      "mean_trips": 2.6666666666666665,
+      "mean_answer_minutes": 18.99376126119706,
+      "mean_algorithm_seconds": 0.26408199965953827
+    },
+    {
+      "cap": 5,
+      "answer_window": 45.0,
+      "policy": "resequence",
+      "cases": 3,
+      "mean_completed": 17,
+      "mean_passenger_completed": 10,
+      "mean_cargo_completed": 7,
+      "mean_trips": 2.3333333333333335,
+      "mean_answer_minutes": 19.525989113506885,
+      "mean_algorithm_seconds": 1.2318061109787475
+    },
+    {
+      "cap": 6,
+      "answer_window": 15.0,
+      "policy": "locked",
+      "cases": 3,
+      "mean_completed": 11.666666666666666,
+      "mean_passenger_completed": 6.666666666666667,
+      "mean_cargo_completed": 5,
+      "mean_trips": 2,
+      "mean_answer_minutes": 11.591192426255247,
+      "mean_algorithm_seconds": 0.0586368473013863
+    },
+    {
+      "cap": 6,
+      "answer_window": 15.0,
+      "policy": "insertion",
+      "cases": 3,
+      "mean_completed": 14.333333333333334,
+      "mean_passenger_completed": 7.666666666666667,
+      "mean_cargo_completed": 6.666666666666667,
+      "mean_trips": 2,
+      "mean_answer_minutes": 10.791192426255247,
+      "mean_algorithm_seconds": 0.1773596526666855
+    },
+    {
+      "cap": 6,
+      "answer_window": 15.0,
+      "policy": "resequence",
+      "cases": 3,
+      "mean_completed": 14.666666666666666,
+      "mean_passenger_completed": 7.666666666666667,
+      "mean_cargo_completed": 7,
+      "mean_trips": 2,
+      "mean_answer_minutes": 10.691192426255247,
+      "mean_algorithm_seconds": 0.9246798333091041
+    },
+    {
+      "cap": 6,
+      "answer_window": 45.0,
+      "policy": "locked",
+      "cases": 3,
+      "mean_completed": 14.333333333333334,
+      "mean_passenger_completed": 8,
+      "mean_cargo_completed": 6.333333333333333,
+      "mean_trips": 2.6666666666666665,
+      "mean_answer_minutes": 21.963878761805567,
+      "mean_algorithm_seconds": 0.08294234704226255
+    },
+    {
+      "cap": 6,
+      "answer_window": 45.0,
+      "policy": "insertion",
+      "cases": 3,
+      "mean_completed": 18.666666666666668,
+      "mean_passenger_completed": 10.333333333333334,
+      "mean_cargo_completed": 8.333333333333334,
+      "mean_trips": 2.6666666666666665,
+      "mean_answer_minutes": 18.99376126119706,
+      "mean_algorithm_seconds": 0.28045815295384574
+    },
+    {
+      "cap": 6,
+      "answer_window": 45.0,
+      "policy": "resequence",
+      "cases": 3,
+      "mean_completed": 17,
+      "mean_passenger_completed": 10,
+      "mean_cargo_completed": 7,
+      "mean_trips": 2.3333333333333335,
+      "mean_answer_minutes": 19.525989113506885,
+      "mean_algorithm_seconds": 1.254177194321528
+    }
+  ],
+  "scenario_sha256": "6de456e7f7ced66e098742be62241aefdbfa9c01d8573af3d40863a7f71c2b93",
+  "protocol_sha256": "1c14004c8f0961b75c9bde9b096cc53ab5b2588d5a8edf0d23239635649d1093",
+  "rows_sha256": "836411e2cdfc5b4ec2ab27896481d85e4d3cb0f3b81ae6e47a6f09692ed3828d"
+}

@@ -1,0 +1,24 @@
+{
+  "figure": "figure_commitment_boundary",
+  "matplotlib_version": "3.10.0",
+  "outputs": {
+    "pdf": {
+      "path": "figure_commitment_boundary.pdf",
+      "sha256": "53890b3a7be09a59b262470235217ef9fc42a9a37c0e3e7a0f46570ab10489ba"
+    },
+    "png": {
+      "path": "figure_commitment_boundary.png",
+      "sha256": "a48aa458a06fef182b221ef07ca8163cbb83e2ab9082d6692f2f46509231d8e6"
+    },
+    "svg": {
+      "path": "figure_commitment_boundary.svg",
+      "sha256": "fd36e8a8bb7d25ce533c8de1c2d67ff62e6cc4efdfe7d59573d459582cd62277"
+    }
+  },
+  "provenance": {
+    "data": "no quantitative data",
+    "semantics": "executed prefix and actual next operation frozen; bounded suffix adjustable",
+    "type": "conceptual schematic"
+  },
+  "publisher_profile": "provisional general manuscript figure; target journal pending"
+}

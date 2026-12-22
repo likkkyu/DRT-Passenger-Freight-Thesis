@@ -1,0 +1,42 @@
+{
+  "scope": "N=8 exact perfect-information development preflight",
+  "evidence_scope": "development only; not N50 optimality evidence",
+  "cases": 2,
+  "n": 8,
+  "seed": 73110821,
+  "dynamic_share": 0.5,
+  "lead_minutes": [
+    60.0,
+    150.0
+  ],
+  "answer_window_minutes": 45.0,
+  "caps": [
+    1,
+    2
+  ],
+  "policies": [
+    "locked",
+    "insertion",
+    "resequence"
+  ],
+  "admission": "hold_50",
+  "scheduling": "earliest",
+  "plan_pool_size": 4,
+  "minimum_orders": 4,
+  "turnaround_minutes": 5.0,
+  "oracle_objective": "maximize completed, then minimize vehicles and trips",
+  "hard_timeout_seconds": 1800,
+  "source_sha256": {
+    "thesis_research_20261107/run_dynamic_perfect_information_preflight.py": "647f4bff67665ceebe535038f5c58c5cb545d018ab04b0e3141b3742c5b04246",
+    "thesis_research_20261107/dynamic_perfect_information_protocol_20261110.md": "038b57187a467c5c0c6aee206adfece95f87756f664cb612e870c95fe607bfee",
+    "thesis_research_20261107/dynamic_perfect_information.py": "ebd9b1cfa364b9ea01e60c23c01f90211887baef1222852528abf7a8aa11cc59",
+    "thesis_research_20261107/dynamic_events.py": "346a46c6f47edf9d4aa56d5700d4cad84a9291bea674b1b6aeaaf41ff1458d7f",
+    "thesis_research_20261107/dynamic_suffix.py": "ac3f55f3308105d0187bdc4258a4d313cc0802d990debf2f2361a2a0bcbe7601",
+    "thesis_research_20261107/threshold_model.py": "5b3f1b9299897beb72df6c3b558fd6796a8cd637178a62a6fb5c0e0b308183d3",
+    "thesis_research_20261107/fleet_timing.py": "d3c40d9951c7223d09ae46a66102e13d21d8a57c3806d8bd7fcfc434a3626192",
+    "thesis_research_20261107/chain_timing.py": "61a7ce99d003281e9148d2851fb1973ff2b96f08da2eb4aacaee3a69d5ad136a",
+    "thesis_research_20261107/audit_joint.py": "64dddc1790399ca83b8fa5180451f7895e8707dbeceefe1824492e298bc68031",
+    "thesis_research_20261107/audit_dynamic_events.py": "d00e8fcb621430b64e6300d8029254d2d6a4ea2655f109bb6b4dba04f4b1a623",
+    "experiments/evaluation_alignment_20261103/snapshot/experiments/sensitivity_20261030/scenarios.py": "7b3021d0e2fe6af58fc7256e76f31df7105b768ba8f9c72d8acad2549b16259a"
+  }
+}

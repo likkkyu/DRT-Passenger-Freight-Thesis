@@ -1,0 +1,116 @@
+                      util   co_util
+mode    method                      
+guarded count     1.074952  0.560906
+        deadline  1.124370  0.620088
+        new       1.073545  0.578472
+        old       0.504489  0.300733
+        uniform   1.007470  0.568693
+        zero      1.001898  0.558694
+strict  count     1.095626  0.576489
+        deadline  1.124370  0.620088
+        new       1.243381  0.670715
+        old       1.094888  0.594415
+        uniform   1.233740  0.661692
+        zero      1.238980  0.676667
+('guarded', 'count', 'protect') 192 95 kept 0 saving scenes
+            mean       lo       hi
+shared   0.01042  0.00000  0.02604
+added    0.00000  0.00000  0.00000
+util     0.03461 -0.00606  0.07682
+co_util  0.02046 -0.01138  0.05140
+total    0.01042  0.00000  0.02604
+ontime   0.13021  0.04167  0.23958
+('guarded', 'count', 'same') 94 pairs 48 scenes {'shared': -0.05319148936170213, 'added': 0.11702127659574468}
+('guarded', 'count', 'unrestricted') 192 192 kept 1 saving scenes
+            mean       lo       hi
+shared  -0.19271 -0.27604 -0.11979
+added    0.34375  0.28125  0.40625
+util    -0.00141 -0.12280  0.11741
+co_util  0.01757 -0.06973  0.10259
+total    0.19792  0.06771  0.33854
+ontime   0.63542  0.40625  0.88021
+('guarded', 'deadline', 'protect') 192 95 kept 2 saving scenes
+            mean       lo       hi
+shared   0.02604  0.00521  0.05729
+added   -0.02083 -0.05208  0.00000
+util     0.02518 -0.04159  0.11862
+co_util  0.01218 -0.03747  0.07873
+total    0.05729  0.02083  0.09896
+ontime   0.20833  0.10937  0.32292
+('guarded', 'deadline', 'same') 77 pairs 40 scenes {'shared': -0.03896103896103896, 'added': 0.025974025974025976}
+('guarded', 'deadline', 'unrestricted') 192 192 kept 2 saving scenes
+            mean       lo       hi
+shared  -0.09896 -0.19271 -0.00521
+added    0.34375  0.27083  0.41667
+util    -0.05082 -0.20162  0.12278
+co_util -0.04162 -0.15737  0.08742
+total    0.65104  0.46875  0.85417
+ontime   1.18229  0.92188  1.46354
+('guarded', 'old', 'protect') 192 97 kept 33 saving scenes
+            mean       lo       hi
+shared   0.48438  0.33333  0.65104
+added   -0.39063 -0.52083 -0.26563
+util     0.25379  0.13949  0.40660
+co_util  0.13891  0.06664  0.24085
+total    0.01562  0.00000  0.03646
+ontime   0.03646  0.01042  0.06771
+('guarded', 'old', 'same') 91 pairs 53 scenes {'shared': 0.9230769230769231, 'added': -0.7912087912087912}
+('guarded', 'old', 'unrestricted') 192 192 kept 59 saving scenes
+            mean       lo       hi
+shared   1.35938  1.06250  1.67708
+added   -1.05208 -1.19792 -0.90625
+util     0.56906  0.38347  0.78331
+co_util  0.27774  0.16389  0.41061
+total   -0.45833 -0.63021 -0.29688
+ontime  -0.70833 -0.92187 -0.50000
+('strict', 'count', 'protect') 192 141 kept 0 saving scenes
+            mean       lo       hi
+shared   0.05729  0.01042  0.11458
+added    0.00000  0.00000  0.00000
+util     0.10092  0.02148  0.18839
+co_util  0.06522  0.00131  0.13411
+total    0.07292  0.02604  0.13021
+ontime   0.48958  0.29688  0.70312
+('strict', 'count', 'same') 93 pairs 42 scenes {'shared': 0.010752688172043012, 'added': 0.010752688172043012}
+('strict', 'count', 'unrestricted') 192 192 kept 0 saving scenes
+            mean       lo       hi
+shared   0.05729  0.00000  0.12500
+added    0.00521  0.00000  0.01562
+util     0.14775  0.03525  0.26731
+co_util  0.09423  0.00811  0.18404
+total    0.03125 -0.09375  0.15104
+ontime   0.57812  0.33854  0.83854
+('strict', 'deadline', 'protect') 192 142 kept 2 saving scenes
+            mean       lo       hi
+shared   0.07812  0.02604  0.14062
+added   -0.02604 -0.06771  0.00000
+util     0.10313 -0.03452  0.26925
+co_util  0.05779 -0.04042  0.17627
+total    0.18229  0.10417  0.27083
+ontime   0.65625  0.46354  0.86458
+('strict', 'deadline', 'same') 71 pairs 35 scenes {'shared': 0.0, 'added': -0.028169014084507043}
+('strict', 'deadline', 'unrestricted') 192 192 kept 2 saving scenes
+            mean       lo       hi
+shared   0.15104  0.07812  0.23438
+added   -0.02604 -0.06771  0.00000
+util     0.11901 -0.04329  0.30361
+co_util  0.05063 -0.06698  0.18340
+total    0.37500  0.25521  0.50000
+ontime   1.03125  0.80208  1.27083
+('strict', 'old', 'protect') 192 140 kept 2 saving scenes
+            mean       lo       hi
+shared   0.06250  0.02083  0.11458
+added   -0.02604 -0.06771  0.00000
+util     0.12619  0.00407  0.28318
+co_util  0.07373 -0.01384  0.18671
+total    0.14062  0.07292  0.21875
+ontime   0.56250  0.38021  0.76042
+('strict', 'old', 'same') 80 pairs 39 scenes {'shared': 0.0, 'added': -0.025}
+('strict', 'old', 'unrestricted') 192 192 kept 2 saving scenes
+            mean       lo       hi
+shared   0.13542  0.06250  0.21354
+added   -0.02604 -0.06771  0.00000
+util     0.14849 -0.00100  0.32384
+co_util  0.07630 -0.03315  0.20284
+total    0.33854  0.22396  0.46354
+ontime   0.91667  0.69271  1.15104

@@ -1,0 +1,145 @@
+{
+  "mode": "pilot",
+  "primary": "D2-SP minus D1-SP on synthetic dynamic completions at 50 ms",
+  "n_by_dataset": {
+    "synthetic": 4
+  },
+  "case_seed": 27112701,
+  "seed_order": 27112764,
+  "bootstrap_seed": 27112791,
+  "bootstrap_draws": 10000,
+  "paired_case_sha256": "dfbfaedd913a5ab6e12d2ddcabdf4c27ba9cc274acc2d7a97c71115db0dac9c8",
+  "gps_case_sha256": null,
+  "overlap_with_named_archives": 0,
+  "lead_minutes": [
+    60.0,
+    150.0
+  ],
+  "dynamic_share": 0.5,
+  "answer_minutes": 45.0,
+  "turnaround_minutes": 5.0,
+  "reservation": "by order type",
+  "scheduling": "earliest",
+  "admission": "hold_50",
+  "circuit": "depot construction, active insertions, optional pool refresh",
+  "truncate": "completed certificates are eligible; unfinished candidates discarded; previously accepted obligations continue",
+  "wall_clock": "single-process serial; excludes I/O, event ingestion, operational dispatch and audit",
+  "threshold_grid": [
+    [
+      5,
+      4,
+      "D1-SP",
+      0.05
+    ],
+    [
+      5,
+      4,
+      "D1-SP",
+      0.2
+    ],
+    [
+      5,
+      4,
+      "D2-SP",
+      0.05
+    ],
+    [
+      5,
+      4,
+      "D2-SP",
+      0.2
+    ],
+    [
+      5,
+      4,
+      "D2-MP",
+      0.05
+    ],
+    [
+      5,
+      4,
+      "D2-MP",
+      0.2
+    ],
+    [
+      5,
+      4,
+      "D2-LR",
+      0.05
+    ],
+    [
+      5,
+      4,
+      "D2-LR",
+      0.2
+    ]
+  ],
+  "cpu": "arm64",
+  "system": "macOS-14.5-arm64-arm-64bit",
+  "python": "3.12.9",
+  "torch": "2.6.0",
+  "config": {
+    "OPERATION_START": 10.0,
+    "OPERATION_END": 16.0,
+    "AREA_SIZE": 10.0,
+    "VEHICLE_SPEED": 25.0,
+    "MAX_TRIP_TIME": 3.0,
+    "SERVICE_TIME": 0.05,
+    "PASSENGER_MAX_RIDE_TIME_MINUTES": 70.0,
+    "PASSENGER_MAX_EXCESS_RIDE_TIME_MINUTES": 30.0,
+    "HARD_CARGO_PICKUP_TIMEWINDOW": true,
+    "PASSENGER_CAPACITY": 15,
+    "CARGO_CAPACITY": 20,
+    "PASSENGER_WEIGHT_KG": 65.0,
+    "CARGO_UNIT_WEIGHT_KG": 1.0,
+    "ENERGY_BASE": 0.18,
+    "ENERGY_WEIGHT_REF": 10000.0,
+    "ELECTRICITY_PRICE": 1.0,
+    "PASSENGER_DELAY_COST": 0.6,
+    "CARGO_DELAY_COST": 0.06,
+    "CARGO_DELAY_TIER1_MIN": 30.0,
+    "CARGO_DELAY_TIER2_MIN": 60.0,
+    "CARGO_DELAY_COST_30_60": 0.18,
+    "CARGO_DELAY_COST_60_PLUS": 0.36,
+    "VEHICLE_COST": 20.0,
+    "ALPHA_ENERGY": 1.0,
+    "ALPHA_DELAY": 2.5,
+    "ALPHA_VEHICLE": 3.0,
+    "ALPHA_REJECT": 575.0,
+    "ALPHA_UNFULFILLED": 750.0,
+    "ALPHA_TRIP_OVERTIME": 200.0
+  },
+  "profile": {
+    "graph_size": 50,
+    "energy_cost_raw": 98.93025535345078,
+    "passenger_delivery_delay_cost_raw": 576.4865581989288,
+    "cargo_delay_cost_raw": 42.86428897175938,
+    "vehicle_cost_norm": 180.0,
+    "num_samples": 256,
+    "seed": 1234,
+    "num_vehicles": 9
+  },
+  "sources_sha256": {
+    "thesis_research_20261107/run_dynamic_budget_threshold.py": "5cdf23d080afc40ed6e7a1d5e11c8eb443f1c5f8e256a2c2d627f9b92e11119f",
+    "thesis_research_20261107/dynamic_epoch_budget.py": "c17924cfab29d357ebd6a08777a9dd8906c6a6da2c629041820e610379e2f0d6",
+    "thesis_research_20261107/dynamic_events.py": "62ff53070a4a2b10d3f3cf2c7fdc3f6fefe770a63f827aeb0c05431c173095af",
+    "thesis_research_20261107/dynamic_suffix.py": "5f50cb49df1999ae2a100d045db14bf975ab34a23b813e40d0855ef65395e038",
+    "thesis_research_20261107/audit_dynamic_events.py": "df042815e07dc9faa4a3616030990828161da5b88bfe31352c63171e291520e5",
+    "thesis_research_20261107/verify_dynamic_trip_ledger.py": "1154435daecb54df2c0a4ccb97fce9f670d5379ba2452a2bdac3aa7e437c4a96",
+    "thesis_research_20261107/dynamic_pilot.py": "eef93d25f80a2e9c08b1989cf769568a2806626a4440fc21492bd136d14acf6b",
+    "thesis_research_20261107/threshold_model.py": "5b3f1b9299897beb72df6c3b558fd6796a8cd637178a62a6fb5c0e0b308183d3",
+    "thesis_research_20261107/run_shenzhen_calibrated_dynamic.py": "815db160eb828e298846867249a889a049b8ddbe862009cf284606c3c5c9a754",
+    "thesis_research_20261107/paired_fleet_study.py": "da2a6a207477a15a4a27e430b5a7e3ed6ba14ff4d7d2b7cd4a35e069ff613664",
+    "thesis_research_20261107/stochastic_travel.py": "0b9027e24df6c8d4b9a39644387ed32db872f33cd086086e5262c30746ad68cc",
+    "thesis_research_20261107/stochastic_scenario_guard.py": "d513b2931d103b796912002617493e90d516a6ccbcdd2cf00aeb10d7fa7cbf98",
+    "thesis_research_20261107/run_fleet_screen.py": "df5623dc6edbf7377585431f9bbc92bd01562f09bfacf7892d7053e32695e828",
+    "thesis_research_20261107/analyze_dynamic_budget_threshold.py": "bbe39a70ce627d08aaffb427420b3c24fd467702451cc49a93445ccf11db6e5c",
+    "experiments/evaluation_alignment_20261103/snapshot/experiments/sensitivity_20261030/scenarios.py": "7b3021d0e2fe6af58fc7256e76f31df7105b768ba8f9c72d8acad2549b16259a",
+    "experiments/evaluation_alignment_20261103/snapshot/problem_mcvrptw_v2.py": "d003d1bb87a89e414df4c5921f275f97ff5d586dbf5174140e1bc29a8033cc43",
+    "experiments/hard4_lns_20261106/route_engine.py": "689653f1bd765bcf63aa032fcd026906b031e64e4a1348761f02fa050cdcf2ca",
+    "experiments/audit_v2_20261126/validated_audit.py": "006f104a23401df3074e1fb95fc502b8559fa595751277cc62a71a9851b6cd4f",
+    "thesis_research_20261107/verify_paired_fleet.py": "08a338ef663c57862e94f32512007a331307c5580861596908a5c7d797932761",
+    "experiments/shenzhen_real_road_20261112/road_route_engine.py": "623520abfa0559b3b88217cebd1ba555872788a4b3605588552505c932ab5682",
+    "experiments/shenzhen_real_road_20261112/formal_p1_v1/plan.json": "5999809e7d54952fd5e2b40fa55f31d161c4f5e2a8c8161c56efc0a36208f06b"
+  }
+}

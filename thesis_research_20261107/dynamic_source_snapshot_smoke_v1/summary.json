@@ -1,0 +1,38 @@
+{
+  "status": "completed",
+  "pilot": true,
+  "independently_audited": 1,
+  "no_exact_instances_reused": {
+    "thesis_research_20261107/threshold_confirmation_v1/cases.pt": true,
+    "thesis_research_20261107/threshold_pilot_v2/cases.pt": true,
+    "thesis_research_20261107/paired_confirmation_v1/cases.pt": true,
+    "thesis_research_20261107/paired_pilot_v1/cases.pt": true,
+    "experiments/hard4_confirmation_20261106/confirmation_v1/common_n50_seed9416377.pt": true,
+    "experiments/neural_confirmation_20261107/confirmation_v1/common_n50_seed20711369.pt": true
+  },
+  "summary": [
+    {
+      "cap": 5,
+      "dynamic_share": 0.5,
+      "answer_window": 15.0,
+      "policy": "insertion",
+      "admission": "hold_50",
+      "cases": 1,
+      "mean_completed": 33,
+      "mean_passenger_completed": 13,
+      "mean_cargo_completed": 20,
+      "mean_trips": 5,
+      "mean_reassignments": 0,
+      "mean_answer_minutes": 6.577671481057972,
+      "mean_p95_decision_seconds": 0.003465727600269019,
+      "max_decision_seconds": 0.0038467501290142536,
+      "mean_cross_reassign_attempts": 0,
+      "max_cross_reassign_seconds": 0.0,
+      "mean_intentional_wait_minutes": 0.0,
+      "mean_algorithm_seconds": 0.27441504201851785
+    }
+  ],
+  "scenario_sha256": "f3093fe71ccd0fc3171d6ff4a30ab244749dad30b2385cfdce0319a468aa0a5c",
+  "protocol_sha256": "5983f5cf6665e830685b8961b6708b15f62eb9070b2c673ee2290d2f0262f351",
+  "rows_sha256": "bc7416a3d4492f9f911e24a6eb968256cdf139cdd4a71d12721eab7b9a44e80d"
+}

@@ -12,3 +12,24 @@
 请从本仓库 thesis 目录读 00 的首轮委托。先说明实际读到哪些文件，按 01 第四部分核查 02，无法解析 Word 时读 09。用 03 至 08 对照章、节、表号与实验条件，区分原稿、事后核查和待验证建议。优先列出影响中期答辩的三项问题，给出可以替换到第四章、摘要和 7.1.1 的文字。保留负向结果。仅凭路径无法证明已读文件或已运行实验。
 
 [精简阅读分支](https://github.com/likkkyu/DRT-Passenger-Freight-Thesis/tree/gemini)只含本页和十份交接文件。[主分支](https://github.com/likkkyu/DRT-Passenger-Freight-Thesis/tree/main)另有研究档案和代码。
+
+## 研究资料导航
+
+| 要查的问题 | 入口与核对顺序 |
+| --- | --- |
+| 第三章的模型、约束、奖励和 575 的来源 | [模型说明](MODELING.md) · [参数追溯](experiments/thesis_stage1_20261221/PARAMETERS.md) · [第三章复查](experiments/thesis_static_ch3_trace_20261222/README.md) |
+| 静态策略的训练、决策和评估 | [训练入口](run_training_optimized.py) · [网络](nets/attention_model.py) · [状态与可行动作](state_mcvrptw_v2.py) · [成本函数](problem_mcvrptw_v2.py) · [评估](evaluate_model.py) · [基线说明](BASELINES.md) |
+| 100 单和 200 单的权重选择 | [权重及摘要值](experiments/static_lineage_audit_20261221/checkpoints.csv) · [配对方案](experiments/thesis_pair_20261221/README.md) · [结论](experiments/thesis_pair_20261221/RESULTS.md) · [全部对照](experiments/thesis_pair_20261221/final/summary.csv) · [奖励试验](experiments/thesis_reward_20261221/README.md) |
+| 第四章的客运承诺和既有车次 | [第四章复查](experiments/thesis_static_ch4_trace_20261222/README.md) · [表 4-2a、4-7a](experiments/fleet_chain_20261219/核算结果/) · [车次供给](experiments/fleet_supply_20261219/) · [货运时窗](experiments/thesis_static_freight_flex_20261222/) |
+| 第五章的动态插单与重排 | [场景与代码](experiments/ch5_20261210/) · [稳定性](experiments/ch5_stability_20261211/) · [深圳路网复核](experiments/sz_confirm_20261218/) |
+| 第六章的交通扰动、履约风险与补偿 | [配对结果](experiments/ch6_20261211/) · [联合试验](experiments/ch6_joint_20261211/) · [预算与规则](experiments/ch6_budget_20261213/) |
+| 第七章结论及中期准备 | [实稿审阅记录、公式源文件和模拟质询](deliverables/学位论文_20261209/) · [前期动态研究与核验](thesis_research_20261107/) · [历史稿与汇报文字](history/) |
+
+100 单和 200 单各有 32 个开发场景。100 单暂留第 10 轮。200 单第 7 轮的准时货单增加，同时用车趟数和里程也增加，仍需独立确认。不得据此推断新增车次减少。区分总趟数、原客运车次承货、新增车次，以及乘客是否被替换。历史稿题名与结论可能已变，使用前先查 01、02 和 07。
+
+## 版本与复核范围
+
+- 本仓库从工作目录独立导出。代码包含历次试验快照，按具体目录的协议、随机种子和预算解释数据。当前根目录代码无法证明历史训练机使用了完全相同的版本。
+- 历史 Word 和幻灯片提取正文并按内容去重，保留旧稿用于追溯。图片、公式布局、批注、引文域和讲者备注不保证可从文本恢复。当前两份 Word 是审阅副本，编辑仍以原作者保留的文件为准。
+- 收录研究代码、分章结果与核验数据。排除原始出租车轨迹、私人配置、运维连接、原始日志、完整训练缓存、无关项目和原仓库历史。部分路径及身份字段已处理，旧目录内的校验表可能指向未公开文件。部分实验依赖外部数据、求解器许可或原计算环境，未做端到端重跑。
+- [环境配置](environment.yml) · [项目结构](ARCHITECTURE.md) · [上游代码许可](LICENSE)。文稿尚未定稿，引用前请核实正式版本。

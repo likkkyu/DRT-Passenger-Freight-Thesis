@@ -1,0 +1,87 @@
+{
+  "status": "completed",
+  "scope": "Local exact suffix-coverage mechanism diagnostic; not full-horizon optimality.",
+  "independently_audited_trajectories": 8,
+  "cases_sha256": "2a9fd9b7c86bce5b450b6ccfe3fc43c60beae07dd9e2cc3123c54fa9bb0c0493",
+  "protocol_sha256": "15ee2fa08a81b033911ed9f8372f625f63f1136506126d148f44d8166a4af7ad",
+  "local_rows_sha256": "40b272f3a3591cc6e24945c583df951b9a00c7fb0f70d1e55067d0451e598ba0",
+  "trajectories_sha256": "81a567973c16df31af3a9ffdd40d53b16dd48f8ed7760e2786acf4b65675e04d",
+  "elapsed_seconds": 144.4781604160089,
+  "counters": {
+    "decision_attempts_observed": 2439,
+    "active_vehicle_projections": 11518,
+    "skipped_node_limit": 5521,
+    "skipped_invalid_baseline": 0,
+    "skipped_no_active_vehicle": 52
+  },
+  "eligible_local_projections": 5997,
+  "contributing_instances": 8,
+  "projections_per_instance": {
+    "0": 611,
+    "1": 439,
+    "2": 851,
+    "3": 496,
+    "4": 1411,
+    "5": 1013,
+    "6": 547,
+    "7": 629
+  },
+  "exact_feasible_projections": 74,
+  "d1_exact_feasibility_coverage": 0.8783783783783784,
+  "d2_exact_feasibility_coverage": 0.918918918918919,
+  "d2_incremental_over_d1": 3,
+  "d2_missed_exact_feasible": 6,
+  "subset_checks": {
+    "d1_in_exact": true,
+    "d2_in_exact": true
+  },
+  "exact_seconds": {
+    "n": 5997,
+    "min": 8.207978680729866e-06,
+    "median": 0.00553170801140368,
+    "mean": 0.013276232281249101,
+    "max": 0.17735070805065334
+  },
+  "raw_permutations_total": 76371312,
+  "d1_return_regret_minutes": {
+    "n": 65,
+    "min": 0.0,
+    "median": 0.0,
+    "mean": 0.08766834579606535,
+    "max": 3.4019385800972657
+  },
+  "d2_return_regret_minutes": {
+    "n": 68,
+    "min": 0.0,
+    "median": 0.0,
+    "mean": 0.10016640335610895,
+    "max": 3.409376848118143
+  },
+  "d2_missed_snapshot_ids": [
+    {
+      "instance": 3,
+      "snapshot": 153
+    },
+    {
+      "instance": 3,
+      "snapshot": 155
+    },
+    {
+      "instance": 3,
+      "snapshot": 236
+    },
+    {
+      "instance": 3,
+      "snapshot": 248
+    },
+    {
+      "instance": 3,
+      "snapshot": 260
+    },
+    {
+      "instance": 3,
+      "snapshot": 272
+    }
+  ],
+  "warning": "State-level descriptive mechanism diagnostic on D2-reached trajectories; not independent samples and not an end-to-end online or perfect-information optimality gap."
+}

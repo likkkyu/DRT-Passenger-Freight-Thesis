@@ -1,0 +1,38 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,graphicx}
+\begin{document}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle r=(0,v_1,\ldots,v_{n_r},0),\quad c_r(p_i)=c_r(d_i)=h_{ir}\in\{0,1\}$}\tag{3-1}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle h_{ir}=1\ \Rightarrow\ \operatorname{pos}_r(p_i)<\operatorname{pos}_r(d_i)$}\tag{3-2}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle \sum_{r\in R}h_{ir}y_r=z_i,\quad z_i=1\ (i\in B),\quad\sum_{r\in R}y_r\le K,\quad y_r,z_i\in\{0,1\}$}\tag{3-3}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle D_0=\max\{O,a_{v_1}-\tau_{0,v_1}\}$}\tag{3-4}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle A_j=D_{j-1}+\tau_{v_{j-1},v_j},\quad S_j=\max\{A_j,a_{v_j}\},\quad D_j=S_j+s$}\tag{3-5}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle S_{p_i}\le b_{p_i},\qquad l_i=[A_{d_i}-b_{d_i}]^+$}\tag{3-6}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle T_i=S_{d_i}-D_{p_i}\le\min\{70,\tau_{p_i,d_i}+30\},\quad i\in P,\ z_i=1$}\tag{3-7}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle L_0^g=L_{n_r}^g=0,\quad L_j^g=L_{j-1}^g+\Delta q_{v_j}^g,\quad 0\le L_j^g\le Q^g$}\tag{3-8}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle U_j=\{i:h_{ir}=1,\ \operatorname{pos}_r(p_i)\le j<\operatorname{pos}_r(d_i)\},\quad |U_j|\le6$}\tag{3-9}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle \sum_{i\in I}h_{ir}\ge m,\quad R_r=D_{n_r}+\tau_{v_{n_r},0},\quad R_r\le H,\quad R_r-D_0\le180$}\tag{3-10}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle D_{0,v,k+1}\ge R_{v,k}+\delta$}\tag{3-11}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle w_{rj}=65L_{rj}^P+L_{rj}^F,\quad E=\sum_{r\in R}y_r\sum_{j=0}^{n_r}\ell_{v_j,v_{j+1}}e_0(1+w_{rj}/w_0)$}\tag{3-12}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle W_g=\sum_{i\in g:z_i=1}l_i,\quad g\in\{P,F\},\qquad C_P=0.6W_P$}\tag{3-13}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle C_F=0.06\min\{W_F,30\}+0.18[\min\{W_F,60\}-30]^++0.36[W_F-60]^+$}\tag{3-14}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle \min J=\frac{\pi_e E}{s_e}+2.5\left(\frac{C_P}{s_P}+\frac{C_F}{s_F}\right)+3\frac{20\sum_{r\in R}y_r}{s_V}+575\sum_{i\in I}(1-z_i)$}\tag{3-15}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle z_i=1,\quad S_{p_i}\le\min\{b_{p_i},S_{p_i}^0+\beta\},\quad i\in B$}\tag{3-16}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle J_B=10^6 M+10^4 N_u+\pi_e E,\quad M=\sum_{i\in B}(1-z_i),\quad N_u=\sum_{i\in B\cup F}(1-z_i)$}\tag{3-17}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle Q_F=\sum_{i\in F}z_i,\quad \Delta d_{\mathrm{save}}=d_{\mathrm{sep}}-d_{\mathrm{share}},\quad \Delta E=E_{\mathrm{sep}}-E_{\mathrm{share}}$}\tag{3-18}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle I_{\mathrm{vis}}(t)=\{i\in I:r_i\le t\},\quad h_i=\min\{b_{p_i},r_i+W\}$}\tag{3-19}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle B_v^+=B_v\cup A_v=C_v\cup D(\sigma_v),\qquad C_v\cap D(\sigma_v)=\varnothing$}\tag{3-20}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle p_{\mathrm{acc}}=\min\{1,\exp(-\Delta J/T)\},\quad T=25\max\{0.01,1-t/B_s\}$}\tag{3-21}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle a_{d_i}=\min\{H,a_{p_i}+s+\tau_{p_i,d_i}\},\quad b_{d_i}=\min\{H,b_{p_i}+s+\tau_{p_i,d_i}+w_i\}$}\tag{3-22}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle \max_{i\in B}[S_{p_i}-S_{p_i}^0]^+\le\beta,\qquad\max_{i\in B}[T_i-T_i^0]^+\le\eta$}\tag{3-23}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle Q_{\mathrm{mix}}=\sum_{r:n_r^P>0}y_rf_r,\quad Q_{\mathrm{freight}}=\sum_{r:n_r^P=0}y_rf_r,\quad Q_F=Q_{\mathrm{mix}}+Q_{\mathrm{freight}}$}\tag{3-24}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle \delta_i^p=[S_{p_i}-S_{p_i}^0]^+,\quad\delta_i^t=[T_i-T_i^0]^+,\quad i\in B$}\tag{4-1}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle \delta_i^p\le\beta,\quad\delta_i^t\le\eta\quad(i\in B),\qquad Q_F=\sum_{i\in F}z_i,\quad \gamma=Q_F/|F|$}\tag{4-2}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle h_i=\min\{r_i+45,b_{p_i}\},\quad g_i=r_i+0.5(h_i-r_i)$}\tag{5-1}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle C=A+G,\qquad\Delta C=\Delta A+\Delta G$}\tag{5-2}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle n_{\sigma}(p_i)=1-u_i-c_i,\quad n_{\sigma}(d_i)=1-c_i,\quad i\in B_v^+$}\tag{5-3}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle N_1(n)=\binom{n+2}{2}=\frac{(n+2)(n+1)}{2}$}\tag{5-4}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle N_2(n,u)\le N_1(n)+u\binom{n}{2}\binom{n+2}{2}$}\tag{5-5}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle \tau_{\mathrm{act}}=\tau\exp\left[-\sigma^2/2+\sigma(\sqrt{\rho}Z_b+\sqrt{1-\rho}\,\varepsilon)\right],\quad\sigma^2=\ln(1+c^2)$}\tag{6-1}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle M_r=\min\{H-R_r,\ T_{\max}-(R_r-D_{0,r})\}$}\tag{6-2}\end{equation}
+\begin{equation}\resizebox{0.84\linewidth}{!}{$\displaystyle \Delta\Pi=p\,\mathrm{E}[Q]-k\,\mathrm{E}[\Delta d_{\mathrm{add}}]-\lambda\,\mathrm{E}[\Delta N]-\mu\,\mathrm{E}[N_{\mathrm{late}}]$}\tag{6-3}\end{equation}
+\end{document}

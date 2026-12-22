@@ -1,0 +1,182 @@
+[
+  {
+    "fleet": 3,
+    "minimum": 2,
+    "policy": "D0",
+    "rejected": 653,
+    "no_idle_vehicle": 631,
+    "insufficient_pending": 25,
+    "both": 3,
+    "neither": 0
+  },
+  {
+    "fleet": 3,
+    "minimum": 2,
+    "policy": "D1-SP",
+    "rejected": 602,
+    "no_idle_vehicle": 594,
+    "insufficient_pending": 11,
+    "both": 3,
+    "neither": 0
+  },
+  {
+    "fleet": 3,
+    "minimum": 2,
+    "policy": "D2-SP",
+    "rejected": 583,
+    "no_idle_vehicle": 575,
+    "insufficient_pending": 12,
+    "both": 4,
+    "neither": 0
+  },
+  {
+    "fleet": 3,
+    "minimum": 4,
+    "policy": "D0",
+    "rejected": 712,
+    "no_idle_vehicle": 624,
+    "insufficient_pending": 166,
+    "both": 78,
+    "neither": 0
+  },
+  {
+    "fleet": 3,
+    "minimum": 4,
+    "policy": "D1-SP",
+    "rejected": 666,
+    "no_idle_vehicle": 589,
+    "insufficient_pending": 163,
+    "both": 86,
+    "neither": 0
+  },
+  {
+    "fleet": 3,
+    "minimum": 4,
+    "policy": "D2-SP",
+    "rejected": 644,
+    "no_idle_vehicle": 573,
+    "insufficient_pending": 157,
+    "both": 86,
+    "neither": 0
+  },
+  {
+    "fleet": 3,
+    "minimum": 6,
+    "policy": "D0",
+    "rejected": 735,
+    "no_idle_vehicle": 601,
+    "insufficient_pending": 391,
+    "both": 257,
+    "neither": 0
+  },
+  {
+    "fleet": 3,
+    "minimum": 6,
+    "policy": "D1-SP",
+    "rejected": 709,
+    "no_idle_vehicle": 579,
+    "insufficient_pending": 391,
+    "both": 261,
+    "neither": 0
+  },
+  {
+    "fleet": 3,
+    "minimum": 6,
+    "policy": "D2-SP",
+    "rejected": 693,
+    "no_idle_vehicle": 568,
+    "insufficient_pending": 391,
+    "both": 266,
+    "neither": 0
+  },
+  {
+    "fleet": 5,
+    "minimum": 2,
+    "policy": "D0",
+    "rejected": 433,
+    "no_idle_vehicle": 409,
+    "insufficient_pending": 25,
+    "both": 1,
+    "neither": 0
+  },
+  {
+    "fleet": 5,
+    "minimum": 2,
+    "policy": "D1-SP",
+    "rejected": 322,
+    "no_idle_vehicle": 313,
+    "insufficient_pending": 11,
+    "both": 2,
+    "neither": 0
+  },
+  {
+    "fleet": 5,
+    "minimum": 2,
+    "policy": "D2-SP",
+    "rejected": 310,
+    "no_idle_vehicle": 302,
+    "insufficient_pending": 12,
+    "both": 4,
+    "neither": 0
+  },
+  {
+    "fleet": 5,
+    "minimum": 4,
+    "policy": "D0",
+    "rejected": 510,
+    "no_idle_vehicle": 405,
+    "insufficient_pending": 166,
+    "both": 62,
+    "neither": 1
+  },
+  {
+    "fleet": 5,
+    "minimum": 4,
+    "policy": "D1-SP",
+    "rejected": 377,
+    "no_idle_vehicle": 301,
+    "insufficient_pending": 164,
+    "both": 90,
+    "neither": 2
+  },
+  {
+    "fleet": 5,
+    "minimum": 4,
+    "policy": "D2-SP",
+    "rejected": 355,
+    "no_idle_vehicle": 284,
+    "insufficient_pending": 165,
+    "both": 94,
+    "neither": 0
+  },
+  {
+    "fleet": 5,
+    "minimum": 6,
+    "policy": "D0",
+    "rejected": 460,
+    "no_idle_vehicle": 266,
+    "insufficient_pending": 367,
+    "both": 194,
+    "neither": 21
+  },
+  {
+    "fleet": 5,
+    "minimum": 6,
+    "policy": "D1-SP",
+    "rejected": 392,
+    "no_idle_vehicle": 207,
+    "insufficient_pending": 343,
+    "both": 172,
+    "neither": 14
+  },
+  {
+    "fleet": 5,
+    "minimum": 6,
+    "policy": "D2-SP",
+    "rejected": 381,
+    "no_idle_vehicle": 202,
+    "insufficient_pending": 337,
+    "both": 170,
+    "neither": 12
+  }
+]

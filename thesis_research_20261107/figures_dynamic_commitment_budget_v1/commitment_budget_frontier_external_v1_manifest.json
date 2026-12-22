@@ -1,0 +1,55 @@
+{
+  "evidence": {
+    "bottom_panel": "positive delivery-shift P95 pooled across realized services within each arm",
+    "common_instances": 16,
+    "jitter": "deterministic SHA-256-based horizontal displacement; values unchanged",
+    "line_semantics": "visual guide across discrete tested levels; not interpolation or monotonic fit",
+    "missing_data": "none",
+    "tested_budget_levels_minutes": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      "unbounded"
+    ],
+    "top_panels": "all instance observations plus arithmetic mean; no interval shown"
+  },
+  "figure": "commitment_budget_frontier_external_v1",
+  "outputs": {
+    "pdf": {
+      "path": "commitment_budget_frontier_external_v1.pdf",
+      "sha256": "5cbd44fa414d9fb2682b21e601162dcfbb711112540091636b573d6cc63e1fbf"
+    },
+    "png": {
+      "path": "commitment_budget_frontier_external_v1.png",
+      "sha256": "7c0c95ccf91fffd72e97081d3cb6e32527df73be779d09ab4969875ede42f9ae"
+    },
+    "svg": {
+      "path": "commitment_budget_frontier_external_v1.svg",
+      "sha256": "84701d481d1dab76826d0cc08c8ef2841339a183ba35858cb81a943a7ad15794"
+    }
+  },
+  "png_export_dpi": 602,
+  "publisher_profile": "provisional general manuscript figure; target journal and phase pending",
+  "software": {
+    "matplotlib": "3.10.0",
+    "numpy": "1.26.4"
+  },
+  "source_artifacts": {
+    "analysis": {
+      "path": "dynamic_commitment_budget_external_analysis_v1.json",
+      "sha256": "6e1ecdfbc0cf066ec523dc18d563de59129385a9b735100bf5e120cd941af8ab"
+    },
+    "instance_csv": {
+      "path": "commitment_budget_frontier_instance_source.csv",
+      "sha256": "0f70665a9d944160045b4778cf4db4e693cf66be50a1dac70a9e682b0ac6f16d"
+    },
+    "summary_csv": {
+      "path": "commitment_budget_frontier_summary_source.csv",
+      "sha256": "64858ff7672bbfa6f1bd1b9d407286abb75f4800f722c9c39a80aab4ba2150b9"
+    }
+  }
+}

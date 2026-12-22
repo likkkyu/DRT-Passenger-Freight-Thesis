@@ -1,0 +1,48 @@
+{
+  "status": "completed",
+  "pilot": true,
+  "independently_audited": 6,
+  "no_exact_instances_reused": {
+    "thesis_research_20261107/threshold_confirmation_v1/cases.pt": true,
+    "thesis_research_20261107/threshold_pilot_v2/cases.pt": true,
+    "thesis_research_20261107/paired_confirmation_v1/cases.pt": true,
+    "thesis_research_20261107/paired_pilot_v1/cases.pt": true,
+    "experiments/hard4_confirmation_20261106/confirmation_v1/common_n50_seed9416377.pt": true,
+    "experiments/neural_confirmation_20261107/confirmation_v1/common_n50_seed20711369.pt": true
+  },
+  "summary": [
+    {
+      "cap": 5,
+      "dynamic_share": 0.5,
+      "answer_window": 45.0,
+      "policy": "resequence",
+      "admission": "hold_50",
+      "cases": 3,
+      "mean_completed": 35,
+      "mean_passenger_completed": 22,
+      "mean_cargo_completed": 13,
+      "mean_trips": 6,
+      "mean_reassignments": 0,
+      "mean_answer_minutes": 18.869875398023456,
+      "mean_algorithm_seconds": 8.47828338861776
+    },
+    {
+      "cap": 5,
+      "dynamic_share": 0.5,
+      "answer_window": 45.0,
+      "policy": "reassign",
+      "admission": "hold_50",
+      "cases": 3,
+      "mean_completed": 36,
+      "mean_passenger_completed": 22.333333333333332,
+      "mean_cargo_completed": 13.666666666666666,
+      "mean_trips": 6,
+      "mean_reassignments": 1.6666666666666667,
+      "mean_answer_minutes": 18.679734863322096,
+      "mean_algorithm_seconds": 21.372802750362705
+    }
+  ],
+  "scenario_sha256": "e25aa53aeeb50f7e43770e7b3fd9dae2d2c8a5c60effe105582f20905df1b08b",
+  "protocol_sha256": "3bbf903d615c03a57b96cfeb73c2ecc853bc7f6ba00c6de64c0dbe557d616e2a",
+  "rows_sha256": "ccb51505b878d9b6e97d143334c504ac6e4abb912b802fe28a04d1a0cfb5a00e"
+}

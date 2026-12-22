@@ -1,0 +1,734 @@
+"""Discrete-event prototype for finite-fleet rolling-route controls.
+
+This is a deliberately small policy harness.  It executes named vehicles,
+records an event log, and supports three dynamic controls:
+
+* ``locked``: an active trip cannot accept a newly released order;
+* ``insertion``: a new pickup-delivery pair may be inserted after the operation
+  that the vehicle is currently committed to, without reordering old nodes.
+* ``resequence``: compare preserving insertion with relocating at most one old
+  unpicked pair whenever a request is considered; repeated epochs give a
+  bounded D2 search.
+* ``onboard_resequence``: run D2 first and, only when it has no candidate,
+  relocate one future delivery of an already onboard order on the same vehicle
+  while inserting the new pair (D2-O).
+* ``vehicle_onboard_resequence``: apply D2-O separately to each vehicle whose
+  own D2 set is empty, then rank all vehicle-level candidates globally (D2-OV).
+* ``reassign``: use D2 during the response window; only at the request's answer
+  deadline, if D2 still fails, move at most one accepted but unpicked order
+  between two active trips and place the new order (deadline-escalated D3).
+
+The independent log auditor lives in ``audit_dynamic_events.py``.
+"""
+
+from dataclasses import dataclass, field
+import heapq
+import time
+
+from dynamic_suffix import (InfeasibleSuffix, OnboardOrder, SuffixPlan, VehicleState,
+                            cross_vehicle_reassign_options,
+                            depot_available_time, insertion_options,
+                            relocate_existing_pair_options,
+                            relocate_one_onboard_delivery_options,
+                            relocate_one_pair_options)
+from dynamic_suffix import replay_suffix
+
+
+EPS = 1e-7
+ADMISSION_HOLD_FRACTIONS = {
+    "immediate": 0.0,
+    "batch_first": 0.0,
+    "hold_25": 0.25,
+    "hold_50": 0.50,
+    "hold_75": 0.75,
+    "deadline_hold": 1.0,
+}
+
+
+@dataclass
+class RequestRuntime:
+    order: int
+    release: float
+    status: str = "unreleased"
+    vehicle_id: int | None = None
+    trip_id: int | None = None
+    pickup_finish: float | None = None
+
+
+@dataclass
+class VehicleRuntime:
+    vehicle_id: int
+    phase: str = "depot"
+    node: int = 0
+    passenger_load: float = 0.0
+    cargo_load: float = 0.0
+    onboard: dict[int, float] = field(default_factory=dict)
+    completed: set[int] = field(default_factory=set)
+    required: set[int] = field(default_factory=set)
+    remaining: list[int] = field(default_factory=list)
+    alternatives: list[tuple[int, ...]] = field(default_factory=list)
+    trip_id: int | None = None
+    trip_departure: float | None = None
+    locked_node: int | None = None
+    locked_arrival: float | None = None
+    locked_start: float | None = None
+    locked_finish: float | None = None
+    departure_generation: int = 0
+    waiting_until: float | None = None
+    wait_started: float | None = None
+    intentional_wait: float = 0.0
+
+
+class DynamicSimulator:
+    def __init__(self, engine, releases, initial_routes, policy,
+                 minimum_orders=4, turnaround=5.0, answer_deadlines=None,
+                 admission="immediate", slack_reserve=None,
+                 plan_pool_size=1, reassign_timing="deadline",
+                 scheduling="earliest"):
+        if policy not in {"locked", "insertion", "resequence",
+                          "onboard_resequence",
+                          "vehicle_onboard_resequence", "reassign"}:
+            raise ValueError(
+                "policy must be locked, insertion, resequence, "
+                "onboard_resequence, vehicle_onboard_resequence, "
+                "or reassign")
+        if minimum_orders < 1 or turnaround < 0:
+            raise ValueError("invalid minimum or turnaround")
+        if admission not in ADMISSION_HOLD_FRACTIONS:
+            raise ValueError(f"unknown admission strategy: {admission}")
+        if slack_reserve is not None and slack_reserve < 0:
+            raise ValueError("slack reserve must be nonnegative")
+        if plan_pool_size < 1:
+            raise ValueError("plan pool size must be positive")
+        if reassign_timing not in {"immediate", "deadline"}:
+            raise ValueError("reassign timing must be immediate or deadline")
+        if scheduling not in {"earliest", "mdw"}:
+            raise ValueError("scheduling must be earliest or mdw")
+        self.engine = engine
+        self.sample = {key: value.tolist() if hasattr(value, "tolist") else value
+                       for key, value in engine.s.items()}
+        self.policy = policy
+        self.admission = admission
+        self.slack_reserve = slack_reserve
+        self.plan_pool_size = plan_pool_size
+        self.reassign_timing = reassign_timing
+        self.scheduling = scheduling
+        self.minimum_orders = minimum_orders
+        self.turnaround = turnaround
+        answer_deadlines = answer_deadlines or {}
+        self.answer_deadlines = {
+            order: float(answer_deadlines.get(order, release))
+            for order, release in releases.items()
+        }
+        if any(self.answer_deadlines[order] < release - EPS
+               for order, release in releases.items()):
+            raise ValueError("answer deadline precedes release")
+        self.requests = {order: RequestRuntime(order, float(release))
+                         for order, release in releases.items()}
+        self.vehicles = {vehicle_id: VehicleRuntime(vehicle_id)
+                         for vehicle_id in range(len(initial_routes))}
+        self.queue = []
+        self.counter = 0
+        self.log = []
+        self.decision_timings = []
+        self.cross_reassign_timings = []
+        self.onboard_relocation_timings = []
+        self.sequence = 0
+        self.next_trip_id = len(initial_routes)
+
+        assigned = set()
+        for vehicle_id, route in enumerate(initial_routes):
+            if not route:
+                continue
+            orders = {(node - 1) % engine.n + 1 for node in route}
+            if len(route) < 2 * minimum_orders or len(orders) < minimum_orders:
+                raise ValueError("initial trip does not meet its minimum")
+            if assigned & orders or any(order not in self.requests for order in orders):
+                raise ValueError("duplicate or unknown initial order")
+            if any(self.requests[order].release > EPS for order in orders):
+                raise ValueError("initial trip contains an unreleased order")
+            assigned |= orders
+            vehicle = self.vehicles[vehicle_id]
+            vehicle.phase = "ready"
+            vehicle.trip_id = vehicle_id
+            vehicle.trip_departure = 0.0
+            vehicle.required = set(orders)
+            vehicle.remaining = list(route)
+
+        for order, request in sorted(self.requests.items()):
+            if request.release <= EPS:
+                request.status = "released"
+                self._record(0.0, "release", order=order)
+            else:
+                self._schedule(request.release, "release", order=order)
+            self._schedule(self.answer_deadlines[order], "deadline", order=order)
+            gate = self._admission_gate(order)
+            if request.release + EPS < gate < self.answer_deadlines[order] - EPS:
+                self._schedule(gate, "review", order=order)
+        for vehicle_id, vehicle in self.vehicles.items():
+            if not vehicle.required:
+                continue
+            for order in sorted(vehicle.required):
+                request = self.requests[order]
+                request.status = "accepted"
+                request.vehicle_id = vehicle_id
+                request.trip_id = vehicle.trip_id
+                self._record(0.0, "accept", order=order, vehicle=vehicle_id,
+                             trip=vehicle.trip_id, initial=True)
+            self._record(0.0, "trip_start", vehicle=vehicle_id,
+                         trip=vehicle.trip_id)
+        self._decision_epoch(0.0)
+        self._dispatch_ready(0.0)
+
+    def _record(self, when, kind, **fields):
+        row = dict(sequence=self.sequence, time=float(when), event=kind, **fields)
+        self.sequence += 1
+        self.log.append(row)
+
+    def _schedule(self, when, kind, **fields):
+        heapq.heappush(self.queue, (float(when), self.counter, kind, fields))
+        self.counter += 1
+
+    def _travel_minutes(self, source, target):
+        return 60 * self.engine.distance[source][target] / self.engine.c["VEHICLE_SPEED"]
+
+    def _window(self, node):
+        opening = self.engine.c["OPERATION_START"]
+        return tuple((value - opening) * 60 for value in self.sample["time_windows"][node - 1])
+
+    def _dispatch_ready(self, now):
+        service = 60 * self.engine.c["SERVICE_TIME"]
+        for vehicle in self.vehicles.values():
+            if vehicle.phase not in {"ready", "waiting"}:
+                continue
+            if vehicle.remaining:
+                node = vehicle.remaining[0]
+                travel = self._travel_minutes(vehicle.node, node)
+                early, _ = self._window(node)
+                desired_departure = max(now, early - travel)
+                if (self.scheduling == "mdw"
+                        and desired_departure > now + EPS):
+                    if vehicle.phase != "waiting":
+                        vehicle.phase = "waiting"
+                        vehicle.wait_started = now
+                    if (vehicle.waiting_until is None
+                            or abs(vehicle.waiting_until
+                                   - desired_departure) > EPS):
+                        vehicle.departure_generation += 1
+                        vehicle.waiting_until = desired_departure
+                        self._schedule(
+                            desired_departure, "depart_ready",
+                            vehicle=vehicle.vehicle_id,
+                            generation=vehicle.departure_generation)
+                    continue
+                if vehicle.phase == "waiting":
+                    vehicle.intentional_wait += now - vehicle.wait_started
+                    vehicle.wait_started = vehicle.waiting_until = None
+                    vehicle.departure_generation += 1
+                    vehicle.phase = "ready"
+                node = vehicle.remaining.pop(0)
+                surviving = []
+                for alternative in vehicle.alternatives:
+                    if alternative and alternative[0] == node:
+                        suffix = alternative[1:]
+                        if suffix != tuple(vehicle.remaining):
+                            surviving.append(suffix)
+                vehicle.alternatives = list(dict.fromkeys(surviving))[
+                    :max(0, self.plan_pool_size - 1)]
+                arrival = now + travel
+                start = max(arrival, early)
+                finish = start + service
+                vehicle.phase = "committed"
+                vehicle.locked_node = node
+                vehicle.locked_arrival = arrival
+                vehicle.locked_start = start
+                vehicle.locked_finish = finish
+                self._record(now, "leg_start", vehicle=vehicle.vehicle_id,
+                             trip=vehicle.trip_id, source=vehicle.node,
+                             target=node, arrival=arrival)
+                self._schedule(finish, "service_finish", vehicle=vehicle.vehicle_id,
+                               trip=vehicle.trip_id, node=node, arrival=arrival,
+                               start=start, finish=finish)
+            else:
+                returned = now + self._travel_minutes(vehicle.node, 0)
+                vehicle.phase = "returning"
+                self._record(now, "return_leg_start", vehicle=vehicle.vehicle_id,
+                             trip=vehicle.trip_id, source=vehicle.node,
+                             returned=returned)
+                self._schedule(returned, "return", vehicle=vehicle.vehicle_id,
+                               trip=vehicle.trip_id)
+
+    def _apply_node(self, vehicle, node, finish):
+        n = self.engine.n
+        j = node - 1
+        order = j % n + 1
+        request = self.requests[order]
+        if node <= n:
+            if request.status != "accepted":
+                raise RuntimeError("pickup without acceptance")
+            request.status = "onboard"
+            request.pickup_finish = finish
+            vehicle.onboard[order] = finish
+        else:
+            if request.status != "onboard" or order not in vehicle.onboard:
+                raise RuntimeError("delivery without this vehicle's pickup")
+            request.status = "delivered"
+            del vehicle.onboard[order]
+            vehicle.completed.add(order)
+        vehicle.passenger_load += self.sample["demand_passenger"][j]
+        vehicle.cargo_load += self.sample["demand_cargo"][j]
+        vehicle.node = node
+
+    def _project_committed(self, vehicle):
+        """Return the state immediately after the already-fixed operation."""
+        passenger_load = vehicle.passenger_load
+        cargo_load = vehicle.cargo_load
+        onboard = dict(vehicle.onboard)
+        completed = set(vehicle.completed)
+        node = vehicle.locked_node
+        n = self.engine.n
+        j = node - 1
+        order = j % n + 1
+        if node <= n:
+            onboard[order] = vehicle.locked_finish
+        else:
+            if order not in onboard:
+                raise RuntimeError("committed delivery lacks its pickup")
+            del onboard[order]
+            completed.add(order)
+        passenger_load += self.sample["demand_passenger"][j]
+        cargo_load += self.sample["demand_cargo"][j]
+        return VehicleState(
+            vehicle_id=vehicle.vehicle_id, node=node,
+            ready_time=vehicle.locked_finish,
+            trip_departure=vehicle.trip_departure,
+            passenger_load=passenger_load, cargo_load=cargo_load,
+            onboard=tuple(OnboardOrder(order_id, pickup_finish)
+                          for order_id, pickup_finish in sorted(onboard.items())),
+            completed=tuple(sorted(completed)),
+            required=tuple(sorted(vehicle.required)))
+
+    def _current_state(self, vehicle, now):
+        if vehicle.phase == "committed":
+            return self._project_committed(vehicle)
+        if vehicle.phase not in {"ready", "waiting"}:
+            return None
+        return VehicleState(
+            vehicle_id=vehicle.vehicle_id, node=vehicle.node,
+            ready_time=now, trip_departure=vehicle.trip_departure,
+            passenger_load=vehicle.passenger_load,
+            cargo_load=vehicle.cargo_load,
+            onboard=tuple(OnboardOrder(order, pickup_finish)
+                          for order, pickup_finish in sorted(vehicle.onboard.items())),
+            completed=tuple(sorted(vehicle.completed)),
+            required=tuple(sorted(vehicle.required)))
+
+    def _decide(self, now, order):
+        request = self.requests[order]
+        if request.status != "released":
+            raise RuntimeError("decision on a request that is not released")
+        if self.policy == "locked":
+            return False
+
+        candidates = []
+        for vehicle in self.vehicles.values():
+            state = self._current_state(vehicle, now)
+            if state is None or vehicle.trip_id is None:
+                continue
+            plans = [tuple(vehicle.remaining), *vehicle.alternatives]
+            replayable_plans = []
+            vehicle_candidates = []
+            for flexible in dict.fromkeys(plans):
+                plan = SuffixPlan(None, None, flexible)
+                try:
+                    baseline = replay_suffix(
+                        self.engine, state, plan, self.minimum_orders)
+                except InfeasibleSuffix:
+                    # A retained alternative can expire while MDW keeps the
+                    # vehicle at its current node.  It is no longer a valid
+                    # decision baseline and must be discarded.
+                    continue
+                replayable_plans.append((plan, baseline))
+                if self.policy in {
+                        "resequence", "onboard_resequence",
+                        "vehicle_onboard_resequence", "reassign"}:
+                    options = relocate_one_pair_options(
+                        self.engine, state, plan, order, self.minimum_orders)
+                else:
+                    options = insertion_options(
+                        self.engine, state, plan, order, self.minimum_orders)
+                for returned, distance, suffix, certificate in options:
+                    if self.slack_reserve is not None:
+                        protected = min(
+                            baseline.minimum_hard_slack, self.slack_reserve)
+                        if certificate.minimum_hard_slack < protected - EPS:
+                            continue
+                    vehicle_candidates.append((
+                        returned, distance, vehicle.vehicle_id, suffix,
+                        certificate, False))
+            if (not vehicle_candidates
+                    and self.policy == "vehicle_onboard_resequence"):
+                started = time.perf_counter()
+                for plan, baseline in replayable_plans:
+                    options = relocate_one_onboard_delivery_options(
+                        self.engine, state, plan, order, self.minimum_orders)
+                    for returned, distance, suffix, certificate in options:
+                        if self.slack_reserve is not None:
+                            protected = min(
+                                baseline.minimum_hard_slack,
+                                self.slack_reserve)
+                            if certificate.minimum_hard_slack < protected - EPS:
+                                continue
+                        vehicle_candidates.append((
+                            returned, distance, vehicle.vehicle_id, suffix,
+                            certificate, True))
+                self.onboard_relocation_timings.append(dict(
+                    scope="vehicle", vehicle=vehicle.vehicle_id,
+                    time=float(now), order=order,
+                    seconds=time.perf_counter() - started,
+                    candidates=len(vehicle_candidates),
+                    feasible=bool(vehicle_candidates), selected=False))
+            candidates.extend(vehicle_candidates)
+        used_onboard_fallback = False
+        if not candidates and self.policy == "onboard_resequence":
+            started = time.perf_counter()
+            for vehicle in self.vehicles.values():
+                state = self._current_state(vehicle, now)
+                if state is None or vehicle.trip_id is None:
+                    continue
+                plans = [tuple(vehicle.remaining), *vehicle.alternatives]
+                for flexible in dict.fromkeys(plans):
+                    plan = SuffixPlan(None, None, flexible)
+                    try:
+                        baseline = replay_suffix(
+                            self.engine, state, plan, self.minimum_orders)
+                    except InfeasibleSuffix:
+                        continue
+                    options = relocate_one_onboard_delivery_options(
+                        self.engine, state, plan, order, self.minimum_orders)
+                    for returned, distance, suffix, certificate in options:
+                        if self.slack_reserve is not None:
+                            protected = min(
+                                baseline.minimum_hard_slack,
+                                self.slack_reserve)
+                            if certificate.minimum_hard_slack < protected - EPS:
+                                continue
+                        candidates.append((returned, distance,
+                                           vehicle.vehicle_id, suffix,
+                                           certificate, True))
+            used_onboard_fallback = bool(candidates)
+            self.onboard_relocation_timings.append(dict(
+                scope="global", vehicle=None, time=float(now), order=order,
+                seconds=time.perf_counter() - started,
+                candidates=len(candidates),
+                feasible=used_onboard_fallback, selected=False))
+        if not candidates:
+            if (self.policy == "reassign"
+                    and (self.reassign_timing == "immediate"
+                         or now >= self.answer_deadlines[order] - EPS)):
+                started = time.perf_counter()
+                accepted = self._try_cross_reassign(now, order)
+                self.cross_reassign_timings.append(dict(
+                    time=float(now), order=order,
+                    seconds=time.perf_counter() - started,
+                    accepted=bool(accepted)))
+                return accepted
+            return False
+        candidates.sort(key=lambda item: (item[0], item[1], item[2], item[3]))
+        _, _, vehicle_id, suffix, _, used_onboard_fallback = candidates[0]
+        if used_onboard_fallback:
+            for timing in reversed(self.onboard_relocation_timings):
+                if (timing["order"] == order
+                        and abs(timing["time"] - now) <= EPS
+                        and (timing["vehicle"] is None
+                             or timing["vehicle"] == vehicle_id)
+                        and timing["feasible"]):
+                    timing["selected"] = True
+                    break
+        vehicle = self.vehicles[vehicle_id]
+        vehicle.remaining = list(suffix)
+        chosen_plans = []
+        for (_, _, candidate_vehicle, candidate_suffix, _,
+             _) in candidates:
+            if candidate_vehicle != vehicle_id or candidate_suffix in chosen_plans:
+                continue
+            chosen_plans.append(candidate_suffix)
+            if len(chosen_plans) >= self.plan_pool_size:
+                break
+        vehicle.alternatives = [candidate for candidate in chosen_plans
+                                if candidate != suffix]
+        vehicle.required.add(order)
+        request.status = "accepted"
+        request.vehicle_id = vehicle_id
+        request.trip_id = vehicle.trip_id
+        accept_fields = dict(
+            order=order, vehicle=vehicle_id, trip=vehicle.trip_id,
+            initial=False, plan_pool=len(chosen_plans))
+        if self.policy in {"onboard_resequence",
+                           "vehicle_onboard_resequence"}:
+            accept_fields["onboard_relocation"] = used_onboard_fallback
+        self._record(now, "accept", **accept_fields)
+        return True
+
+    def _try_cross_reassign(self, now, new_order):
+        """D3 fallback: move one accepted-unpicked order between active trips."""
+        active = [vehicle for vehicle in self.vehicles.values()
+                  if vehicle.trip_id is not None
+                  and self._current_state(vehicle, now) is not None]
+        candidates = []
+        for source in active:
+            source_state = self._current_state(source, now)
+            source_plan = SuffixPlan(None, None, tuple(source.remaining))
+            for target in active:
+                if target.vehicle_id == source.vehicle_id:
+                    continue
+                target_state = self._current_state(target, now)
+                target_plan = SuffixPlan(None, None, tuple(target.remaining))
+                for option in cross_vehicle_reassign_options(
+                        self.engine, source_state, source_plan,
+                        target_state, target_plan, new_order,
+                        self.minimum_orders, stage_limit=1):
+                    candidates.append((
+                        max(option.source_certificate.returned,
+                            option.target_certificate.returned),
+                        option.source_certificate.returned
+                        + option.target_certificate.returned,
+                        option.source_certificate.flexible_distance
+                        + option.target_certificate.flexible_distance,
+                        source.vehicle_id, target.vehicle_id,
+                        option.moved_order, option.new_vehicle_id,
+                        option.source_suffix, option.target_suffix, option))
+        if not candidates:
+            return False
+        candidates.sort(key=lambda item: item[:-1])
+        (_, _, _, source_id, target_id, moved_order, new_vehicle_id,
+         source_suffix, target_suffix, _) = candidates[0]
+        source = self.vehicles[source_id]
+        target = self.vehicles[target_id]
+        moved = self.requests[moved_order]
+        if (moved.status != "accepted" or moved.vehicle_id != source_id
+                or moved.trip_id != source.trip_id
+                or moved_order not in source.required):
+            raise RuntimeError("cross-vehicle candidate moved an invalid order")
+        source.required.remove(moved_order)
+        target.required.add(moved_order)
+        source.remaining = list(source_suffix)
+        target.remaining = list(target_suffix)
+        source.alternatives = []
+        target.alternatives = []
+        old_trip = moved.trip_id
+        moved.vehicle_id = target_id
+        moved.trip_id = target.trip_id
+        self._record(now, "reassign", order=moved_order,
+                     from_vehicle=source_id, from_trip=old_trip,
+                     to_vehicle=target_id, to_trip=target.trip_id)
+
+        new_vehicle = self.vehicles[new_vehicle_id]
+        new_vehicle.required.add(new_order)
+        request = self.requests[new_order]
+        request.status = "accepted"
+        request.vehicle_id = new_vehicle_id
+        request.trip_id = new_vehicle.trip_id
+        self._record(now, "accept", order=new_order,
+                     vehicle=new_vehicle_id, trip=new_vehicle.trip_id,
+                     initial=False, plan_pool=1, cross_vehicle=True)
+        return True
+
+    def _build_depot_route(self, vehicle_id, now, orders):
+        """Greedily construct one released-order trip; no future order is used."""
+        state = VehicleState(vehicle_id=vehicle_id, node=0, ready_time=now,
+                             trip_departure=now)
+        route = ()
+        included = []
+        for order in orders:
+            options = insertion_options(
+                self.engine, state, SuffixPlan(None, None, route), order,
+                minimum_orders=1)
+            if not options:
+                continue
+            route = options[0][2]
+            included.append(order)
+        if len(included) < self.minimum_orders:
+            return None
+        # Recheck the completed route under the actual dispatch threshold.
+        options_state = VehicleState(
+            vehicle_id=vehicle_id, node=0, ready_time=now,
+            trip_departure=now, required=tuple(sorted(included)))
+        replay_suffix(self.engine, options_state,
+                      SuffixPlan(None, None, route), self.minimum_orders)
+        return route, included
+
+    def _launch_depot_batches(self, now):
+        pending = [order for order, request in self.requests.items()
+                   if request.status == "released"]
+        pending.sort(key=lambda order: (self.answer_deadlines[order],
+                                        self.requests[order].release, order))
+        for vehicle in self.vehicles.values():
+            if vehicle.phase != "depot" or len(pending) < self.minimum_orders:
+                continue
+            built = self._build_depot_route(vehicle.vehicle_id, now, pending)
+            if built is None:
+                continue
+            route, included = built
+            trip_id = self.next_trip_id
+            self.next_trip_id += 1
+            vehicle.phase = "ready"
+            vehicle.trip_id = trip_id
+            vehicle.trip_departure = now
+            vehicle.required = set(included)
+            vehicle.remaining = list(route)
+            for order in included:
+                request = self.requests[order]
+                request.status = "accepted"
+                request.vehicle_id = vehicle.vehicle_id
+                request.trip_id = trip_id
+                self._record(now, "accept", order=order,
+                             vehicle=vehicle.vehicle_id, trip=trip_id,
+                             initial=False)
+            self._record(now, "trip_start", vehicle=vehicle.vehicle_id,
+                         trip=trip_id)
+            selected = set(included)
+            pending = [order for order in pending if order not in selected]
+
+    def _pending_orders(self):
+        pending = [order for order, request in self.requests.items()
+                   if request.status == "released"]
+        pending.sort(key=lambda order: (self.answer_deadlines[order],
+                                        self.requests[order].release, order))
+        return pending
+
+    def _admission_gate(self, order):
+        request = self.requests[order]
+        fraction = ADMISSION_HOLD_FRACTIONS[self.admission]
+        return request.release + fraction * (
+            self.answer_deadlines[order] - request.release)
+
+    def _decision_epoch(self, now):
+        """Apply a deterministic admission layer before committing departures.
+
+        ``immediate`` preserves the original feasible-now rule. ``batch_first``
+        gives currently idle depot vehicles the first opportunity to form a
+        legal hard-minimum trip. ``deadline_hold`` also postpones active-route
+        insertion until the request's answer deadline, while depot batches may
+        still launch as soon as four compatible released requests are visible.
+        """
+        if self.admission != "immediate":
+            self._launch_depot_batches(now)
+        for order in self._pending_orders():
+            if now < self._admission_gate(order) - EPS:
+                continue
+            started = time.perf_counter()
+            accepted = self._decide(now, order)
+            self.decision_timings.append(dict(
+                time=float(now), order=order,
+                seconds=time.perf_counter() - started,
+                accepted=bool(accepted),
+                at_deadline=bool(
+                    now >= self.answer_deadlines[order] - EPS)))
+        self._launch_depot_batches(now)
+        self._refresh_plan_pools(now)
+
+    def _refresh_plan_pools(self, now):
+        """Use inter-event time to diversify D2 plans without future data."""
+        if (self.policy not in {
+                "resequence", "onboard_resequence",
+                "vehicle_onboard_resequence", "reassign"}
+                or self.plan_pool_size <= 1):
+            return
+        for vehicle in self.vehicles.values():
+            state = self._current_state(vehicle, now)
+            if state is None or vehicle.trip_id is None:
+                continue
+            candidates = {}
+            plans = [tuple(vehicle.remaining), *vehicle.alternatives]
+            for flexible in dict.fromkeys(plans):
+                try:
+                    variants = relocate_existing_pair_options(
+                        self.engine, state, SuffixPlan(None, None, flexible),
+                        self.minimum_orders)
+                except InfeasibleSuffix:
+                    continue
+                for item in variants:
+                    candidates[item[2]] = item
+            ranked = sorted(candidates.values(),
+                            key=lambda item: (item[0], item[1], item[2]))
+            selected = [item[2] for item in ranked[:self.plan_pool_size]]
+            if selected:
+                vehicle.remaining = list(selected[0])
+                vehicle.alternatives = selected[1:]
+
+    def _process_operational(self, when, kind, fields):
+        vehicle = self.vehicles[fields["vehicle"]]
+        if kind == "service_finish":
+            if (vehicle.phase != "committed" or vehicle.locked_node != fields["node"]
+                    or abs(vehicle.locked_finish - when) > EPS):
+                raise RuntimeError("stale service event")
+            self._apply_node(vehicle, fields["node"], fields["finish"])
+            self._record(when, "service", vehicle=vehicle.vehicle_id,
+                         trip=vehicle.trip_id, node=fields["node"],
+                         arrival=fields["arrival"], start=fields["start"],
+                         finish=fields["finish"])
+            vehicle.phase = "ready"
+            vehicle.locked_node = vehicle.locked_arrival = None
+            vehicle.locked_start = vehicle.locked_finish = None
+        elif kind == "return":
+            if vehicle.phase != "returning":
+                raise RuntimeError("stale return event")
+            self._record(when, "return", vehicle=vehicle.vehicle_id,
+                         trip=vehicle.trip_id)
+            vehicle.phase = "turnaround"
+            self._schedule(depot_available_time(when, self.turnaround),
+                           "turnaround", vehicle=vehicle.vehicle_id,
+                           trip=vehicle.trip_id)
+        elif kind == "turnaround":
+            if vehicle.phase != "turnaround":
+                raise RuntimeError("stale turnaround event")
+            self._record(when, "turnaround_complete", vehicle=vehicle.vehicle_id,
+                         trip=vehicle.trip_id)
+            vehicle.phase = "depot"
+            vehicle.node = 0
+            vehicle.trip_id = vehicle.trip_departure = None
+            vehicle.alternatives = []
+        elif kind == "depart_ready":
+            if (vehicle.phase != "waiting"
+                    or fields["generation"] != vehicle.departure_generation):
+                return
+            vehicle.intentional_wait += when - vehicle.wait_started
+            vehicle.phase = "ready"
+            vehicle.wait_started = vehicle.waiting_until = None
+        else:
+            raise RuntimeError(f"unknown operational event {kind}")
+
+    def run(self):
+        while self.queue:
+            when = self.queue[0][0]
+            batch = []
+            while self.queue and abs(self.queue[0][0] - when) <= EPS:
+                batch.append(heapq.heappop(self.queue))
+            operational = [item for item in batch
+                           if item[2] not in {"release", "review", "deadline"}]
+            releases = [item for item in batch if item[2] == "release"]
+            deadlines = [item for item in batch if item[2] == "deadline"]
+            for _, _, kind, fields in operational:
+                self._process_operational(when, kind, fields)
+            for _, _, _, fields in sorted(releases, key=lambda item: item[3]["order"]):
+                order = fields["order"]
+                request = self.requests[order]
+                if request.status != "unreleased":
+                    raise RuntimeError("duplicate release")
+                request.status = "released"
+                self._record(when, "release", order=order)
+            self._decision_epoch(when)
+            for _, _, _, fields in sorted(deadlines, key=lambda item: item[3]["order"]):
+                order = fields["order"]
+                request = self.requests[order]
+                if request.status == "released":
+                    request.status = "rejected"
+                    self._record(when, "reject", order=order,
+                                 reason="answer_deadline")
+            self._dispatch_ready(when)
+
+        if any(request.status not in {"delivered", "rejected"}
+               for request in self.requests.values()):
+            raise RuntimeError("simulation ended with a nonterminal request")
+        return self.log

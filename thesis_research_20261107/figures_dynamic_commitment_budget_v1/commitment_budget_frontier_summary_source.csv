@@ -1,0 +1,9 @@
+arm,budget_minutes,mean_dynamic_completed,mean_active_trip_insertions,delivery_positive_p95_minutes,delivery_positive_count,delivery_realizations,delivery_above_allowed,passes_external_transfer_gate
+B0,0.0,12.0,3.5625,0.0,0,497,0,not_applicable
+B5,5.0,12.8125,4.4375,4.49443317329893,53,510,0,False
+B10,10.0,14.0,5.625,9.544463991214068,112,529,0,True
+B15,15.0,13.5625,5.4375,14.138776676620104,124,522,0,True
+B20,20.0,13.625,5.6875,18.142320064693717,140,524,0,True
+B25,25.0,13.375,5.6875,23.94161189851027,130,520,0,True
+B30,30.0,13.75,5.75,27.732945236019845,145,526,0,True
+Binf,,14.25,6.1875,69.42155761082942,161,534,,not_applicable

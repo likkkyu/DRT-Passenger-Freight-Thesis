@@ -1,0 +1,33 @@
+{
+  "status": "verified",
+  "hashes_verified": true,
+  "archived_sources_verified": true,
+  "current_workspace_matches_run_sources": false,
+  "trajectories_reaudited": 8,
+  "local_projections_exactly_replayed": 5997,
+  "prior_trip_ledger_projections_normalized": 11,
+  "raw_projection_results": {
+    "total": 5997,
+    "exact_feasible": 74,
+    "d1_covered": 65,
+    "d2_covered": 68,
+    "d1_coverage": 0.8783783783783784,
+    "d2_coverage": 0.918918918918919
+  },
+  "exact_structural_state_sensitivity": {
+    "unique_projections": 1123,
+    "unique_exact_feasible": 71,
+    "d1_covered": 65,
+    "d2_covered": 68,
+    "d1_coverage": 0.9154929577464789,
+    "d2_coverage": 0.9577464788732394,
+    "d2_incremental": 3,
+    "d2_missed": 3
+  },
+  "nesting_verified": {
+    "d1_subset_exact": true,
+    "d2_subset_exact": true,
+    "d1_feasible_implies_d2_feasible": true,
+    "d2_best_return_no_worse_than_d1": true
+  }
+}

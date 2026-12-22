@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "dynamic_factorial_confirmation_analysis_v1.json": "cbbe6a5497a7ec61dcd2c974d84547a9a6e14403021dfa5c0d21887a91ddeac1",
+    "dynamic_operational_metrics_v1.json": "e9817ad4442d1c3eb3d5e70f00e7a10282148e79a19eaa90d06ecd0b0c2eedb9"
+  },
+  "outputs": {
+    "table_6_1_primary_layer.csv": "ae176face81b64823e2b8f4784f65222791a714ea94cb2fc36370c5755119eb8",
+    "table_6_1_primary_layer.md": "87efd679bce028ceeb53207816d2a88bde466719d09ca1b4e8fa449c7f199b84",
+    "table_6_2_primary_contrast.csv": "bf9b4c1c0bdbad6eb70635003b6eb864bff3c24998c2e312e0ad8c6fb6e6fe1f",
+    "table_6_2_primary_contrast.md": "25a2bb34313c54ecd3f93b25eae8a510350daa840a843513adb14c9cca5b7740",
+    "table_6_3_four_layers.csv": "8bb88e9f39f0da28820b08db6ed07227b12c7513d8bb19a86ef51e057c74db68",
+    "table_6_3_four_layers.md": "e545dd4c77b97f690c9bc74931ac779ea98bb7ea7d854c6697cea5f77e6a000e"
+  },
+  "scope": "deterministic formatting of verified thesis result tables"
+}

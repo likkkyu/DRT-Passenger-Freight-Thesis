@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "attempted": 8,
+  "certified": 0,
+  "unresolved": 8,
+  "post_hoc": true,
+  "preregistered_validation_recovered": false,
+  "cases_sha256": "65056d58aac1dfc61189b49787f1c9cf9ad2ac80c210680802a6be1d2491918c",
+  "rows_sha256": "dedef11274af2c2c2e944a888d233b9b77afbb7a04bf7691c086243a3f002546",
+  "protocol_sha256": "58008cbfec3a784dc4071ae8efc77e805724747dd4b14b9339353e7dca2a8d03"
+}

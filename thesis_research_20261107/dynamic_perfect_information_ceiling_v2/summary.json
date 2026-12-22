@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "exact_layers": 4,
+  "certified_layers": 4,
+  "unresolved_layers": 0,
+  "online_trajectories": 12,
+  "certified_online_comparisons": 12,
+  "nonzero_certified_gaps": 12,
+  "continuation_gate_passed": true,
+  "cases_sha256": "f21152942ae96bbc2628f695bb4b19d766c31cab8eff3c705787fe1a960f4065",
+  "exact_rows_sha256": "f88070ebcb23086e72887d60482da3f7354aa9865b71b3d12a345a7f5ea31fac",
+  "online_rows_sha256": "d56abf40dfe9f4940c9d2278e7cb0e83f5084f3f531a9048fde1fb553a64e2c0",
+  "protocol_sha256": "b7932e0e4d926352f28d5ad5ba5fd73ee0295c32506cddc54dc949e5026434f1"
+}

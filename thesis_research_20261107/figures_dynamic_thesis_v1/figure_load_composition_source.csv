@@ -1,0 +1,13 @@
+arm,component,mean_distance
+D0-E,empty_distance,108.45055514268742
+D1-E,empty_distance,105.73904307806421
+D2-E,empty_distance,96.68567386627053
+D0-E,passenger_only_distance,71.10539968728838
+D1-E,passenger_only_distance,75.95161102242639
+D2-E,passenger_only_distance,68.9762534047785
+D0-E,cargo_only_distance,55.42665180840139
+D1-E,cargo_only_distance,62.05084356179723
+D2-E,cargo_only_distance,62.55554185114755
+D0-E,mixed_distance,28.475217680757826
+D1-E,mixed_distance,35.314198130713244
+D2-E,mixed_distance,44.533256231924916

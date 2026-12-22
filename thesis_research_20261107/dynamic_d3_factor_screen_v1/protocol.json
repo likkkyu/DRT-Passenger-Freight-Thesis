@@ -1,0 +1,80 @@
+{
+  "scope": "Exploratory mechanism pilot; not a confirmatory thesis result.",
+  "date": "2026-11-09",
+  "n": 50,
+  "cases": 3,
+  "case_seed": 77110973,
+  "release_seed_base": 7731,
+  "dynamic_shares": [
+    0.5
+  ],
+  "release_time_scale": 1.0,
+  "dynamic_lead_minutes": [
+    60.0,
+    150.0
+  ],
+  "answer_windows": [
+    15.0,
+    45.0
+  ],
+  "caps": [
+    5,
+    6
+  ],
+  "policies": [
+    "resequence",
+    "reassign"
+  ],
+  "admissions": [
+    "hold_50"
+  ],
+  "slack_reserve_minutes": null,
+  "plan_pool_size": 4,
+  "minimum_orders": 4,
+  "turnaround_minutes": 5.0,
+  "max_trips_per_engine": 9,
+  "event_order": "operational completion, release, decision, deadline, departure",
+  "ranking": "earliest projected return, then flexible distance and node tuple",
+  "d2_neighborhood": "Compare D1 pair insertion against relocation of at most one old unpicked pair at every active-route decision",
+  "d3_neighborhood": "If D2 finds no feasible active-trip insertion, move at most one accepted-unpicked order from one active trip to another and place the new order using order-preserving pair insertion; onboard orders and the currently committed next operation remain fixed",
+  "physical_config": {
+    "OPERATION_START": 10.0,
+    "OPERATION_END": 16.0,
+    "AREA_SIZE": 10.0,
+    "VEHICLE_SPEED": 25.0,
+    "MAX_TRIP_TIME": 3.0,
+    "SERVICE_TIME": 0.05,
+    "PASSENGER_MAX_RIDE_TIME_MINUTES": 70.0,
+    "PASSENGER_MAX_EXCESS_RIDE_TIME_MINUTES": 30.0,
+    "HARD_CARGO_PICKUP_TIMEWINDOW": true,
+    "PASSENGER_CAPACITY": 15,
+    "CARGO_CAPACITY": 20,
+    "PASSENGER_WEIGHT_KG": 65.0,
+    "CARGO_UNIT_WEIGHT_KG": 1.0,
+    "ENERGY_BASE": 0.18,
+    "ENERGY_WEIGHT_REF": 10000.0,
+    "ELECTRICITY_PRICE": 1.0,
+    "PASSENGER_DELAY_COST": 0.6,
+    "CARGO_DELAY_COST": 0.06,
+    "CARGO_DELAY_TIER1_MIN": 30.0,
+    "CARGO_DELAY_TIER2_MIN": 60.0,
+    "CARGO_DELAY_COST_30_60": 0.18,
+    "CARGO_DELAY_COST_60_PLUS": 0.36,
+    "VEHICLE_COST": 20.0,
+    "ALPHA_ENERGY": 1.0,
+    "ALPHA_DELAY": 2.5,
+    "ALPHA_VEHICLE": 3.0,
+    "ALPHA_REJECT": 575.0,
+    "ALPHA_UNFULFILLED": 750.0,
+    "ALPHA_TRIP_OVERTIME": 200.0
+  },
+  "source_sha256": {
+    "thesis_research_20261107/dynamic_pilot.py": "1fd264eae4d634b1e43b0fa75087e578b839c838434f07c3921776ff684f86cf",
+    "thesis_research_20261107/dynamic_events.py": "628f366187551a3418068f523d6dab3366e14fcc9344ff55f7c50136f758bece",
+    "thesis_research_20261107/dynamic_suffix.py": "517ec991fa719dbc43da58e9a25f83415e8d5e1c571b3a5bda07dbd5f3543415",
+    "thesis_research_20261107/audit_dynamic_events.py": "d00e8fcb621430b64e6300d8029254d2d6a4ea2655f109bb6b4dba04f4b1a623",
+    "thesis_research_20261107/verify_dynamic_pilot.py": "dc7b6a7ca19030474d9c95c1efdf64a8f0b8d5ac1a60ec4caba66ce4e8cce1c8",
+    "thesis_research_20261107/threshold_model.py": "5b3f1b9299897beb72df6c3b558fd6796a8cd637178a62a6fb5c0e0b308183d3",
+    "experiments/evaluation_alignment_20261103/snapshot/experiments/sensitivity_20261030/scenarios.py": "7b3021d0e2fe6af58fc7256e76f31df7105b768ba8f9c72d8acad2549b16259a"
+  }
+}

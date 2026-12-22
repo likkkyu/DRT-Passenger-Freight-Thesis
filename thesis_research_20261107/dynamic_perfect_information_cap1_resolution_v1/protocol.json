@@ -1,0 +1,33 @@
+{
+  "scope": "post-hoc positive single-trip witnesses",
+  "validation_cases_sha256": "65056d58aac1dfc61189b49787f1c9cf9ad2ac80c210680802a6be1d2491918c",
+  "validation_exact_rows_sha256": "37aa603fc69d3874880ce1fd882fea4b752f6a0b53dcda7f613b13d10ea6f626",
+  "unresolved_instances": [
+    0,
+    5,
+    7,
+    8,
+    9,
+    10,
+    14,
+    15
+  ],
+  "cap": 1,
+  "n": 8,
+  "scip_seconds": 10,
+  "threads": 1,
+  "seed": 1234,
+  "success": "completed=8 plus original solver audit, reconstructed single-trip chain, and independent joint audit",
+  "failure_interpretation": "unresolved, never infeasible",
+  "source_sha256": {
+    "thesis_research_20261107/run_dynamic_perfect_information_cap1_resolution.py": "30de45ebb4e04127010c4f5bc2f0ab4e8d4019f00766a9719e29390034ec8b13",
+    "thesis_research_20261107/dynamic_perfect_information_cap1_resolution_protocol_20261110.md": "06490a72908dcec938fb7d74932668749eb9f17bf4594e7ab00a8b8f9a078377",
+    "thesis_research_20261107/dynamic_perfect_information.py": "a18979b224d03acada84c2c019202598d2065b431d53f2e7580aa8d302ee9e24",
+    "thesis_research_20261107/threshold_model.py": "5b3f1b9299897beb72df6c3b558fd6796a8cd637178a62a6fb5c0e0b308183d3",
+    "thesis_research_20261107/fleet_timing.py": "d3c40d9951c7223d09ae46a66102e13d21d8a57c3806d8bd7fcfc434a3626192",
+    "thesis_research_20261107/audit_joint.py": "64dddc1790399ca83b8fa5180451f7895e8707dbeceefe1824492e298bc68031",
+    "experiments/hard4_confirmation_20261106/scip_boundary_v2.py": "6dc85f712a3161f2ab59d5f14431c6344bc5e00d74cb83c2877693c41029aa0c",
+    "experiments/min_dispatch_hard_20261106/strict_scip.py": "87d033c9974c459656e4d1eb9da51e11f3c2d36c8de24c8ffe3f21a25be1f232",
+    "experiments/mip_scip_20261106/scip_selective.py": "9cb731b5acd21a2aa0e1fbed9088222e89eba5cf8b22bfae83555c9d16307fa0"
+  }
+}

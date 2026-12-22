@@ -1,0 +1,2256 @@
+{
+  "checked": 32,
+  "passed": 32,
+  "rows": [
+    {
+      "case": "two_groups",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        34,
+        37,
+        40,
+        43
+      ],
+      "cap": 1,
+      "minimum": 1,
+      "turnaround": 5,
+      "explored_prefixes": 511,
+      "candidate_routes": 30,
+      "target": 8,
+      "routes": [
+        [
+          1,
+          9,
+          2,
+          10,
+          3,
+          11,
+          4,
+          12
+        ],
+        [
+          5,
+          13,
+          6,
+          14,
+          7,
+          15,
+          8,
+          16
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0
+              ],
+              13.0
+            ]
+          ],
+          [
+            1,
+            [
+              25.994,
+              [
+                34.0,
+                35.0,
+                37.0,
+                38.0,
+                40.0,
+                41.0,
+                43.0,
+                44.0
+              ],
+              45.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        8,
+        -1,
+        -2
+      ],
+      "status": "optimal",
+      "seconds": 0.32562199999999997,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "two_groups",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        34,
+        37,
+        40,
+        43
+      ],
+      "cap": 1,
+      "minimum": 2,
+      "turnaround": 5,
+      "explored_prefixes": 511,
+      "candidate_routes": 22,
+      "target": 8,
+      "routes": [
+        [
+          1,
+          9,
+          2,
+          10,
+          3,
+          11,
+          4,
+          12
+        ],
+        [
+          5,
+          13,
+          6,
+          14,
+          7,
+          15,
+          8,
+          16
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0
+              ],
+              13.0
+            ]
+          ],
+          [
+            1,
+            [
+              25.994,
+              [
+                34.0,
+                35.0,
+                37.0,
+                38.0,
+                40.0,
+                41.0,
+                43.0,
+                44.0
+              ],
+              45.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        8,
+        -1,
+        -2
+      ],
+      "status": "optimal",
+      "seconds": 0.135135,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "two_groups",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        34,
+        37,
+        40,
+        43
+      ],
+      "cap": 1,
+      "minimum": 4,
+      "turnaround": 5,
+      "explored_prefixes": 511,
+      "candidate_routes": 2,
+      "target": 8,
+      "routes": [
+        [
+          1,
+          9,
+          2,
+          10,
+          3,
+          11,
+          4,
+          12
+        ],
+        [
+          5,
+          13,
+          6,
+          14,
+          7,
+          15,
+          8,
+          16
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0
+              ],
+              13.0
+            ]
+          ],
+          [
+            1,
+            [
+              34.0,
+              [
+                34.0,
+                35.0,
+                37.0,
+                38.0,
+                40.0,
+                41.0,
+                43.0,
+                44.0
+              ],
+              45.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        8,
+        -1,
+        -2
+      ],
+      "status": "optimal",
+      "seconds": 0.002842,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "two_groups",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        34,
+        37,
+        40,
+        43
+      ],
+      "cap": 1,
+      "minimum": 6,
+      "turnaround": 5,
+      "explored_prefixes": 511,
+      "candidate_routes": 0,
+      "target": 0,
+      "routes": [],
+      "chains": [],
+      "score": [
+        0,
+        0,
+        0
+      ],
+      "status": "optimal",
+      "seconds": 0.000101,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "two_groups",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        34,
+        37,
+        40,
+        43
+      ],
+      "cap": 2,
+      "minimum": 1,
+      "turnaround": 5,
+      "explored_prefixes": 511,
+      "candidate_routes": 30,
+      "target": 8,
+      "routes": [
+        [
+          1,
+          9,
+          2,
+          10,
+          3,
+          11,
+          4,
+          12
+        ],
+        [
+          5,
+          13,
+          6,
+          14,
+          7,
+          15,
+          8,
+          16
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0
+              ],
+              13.0
+            ]
+          ],
+          [
+            1,
+            [
+              25.994,
+              [
+                34.0,
+                35.0,
+                37.0,
+                38.0,
+                40.0,
+                41.0,
+                43.0,
+                44.0
+              ],
+              45.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        8,
+        -1,
+        -2
+      ],
+      "status": "optimal",
+      "seconds": 0.30342199999999997,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "two_groups",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        34,
+        37,
+        40,
+        43
+      ],
+      "cap": 2,
+      "minimum": 2,
+      "turnaround": 5,
+      "explored_prefixes": 511,
+      "candidate_routes": 22,
+      "target": 8,
+      "routes": [
+        [
+          1,
+          9,
+          2,
+          10,
+          3,
+          11,
+          4,
+          12
+        ],
+        [
+          5,
+          13,
+          6,
+          14,
+          7,
+          15,
+          8,
+          16
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0
+              ],
+              13.0
+            ]
+          ],
+          [
+            1,
+            [
+              25.994,
+              [
+                34.0,
+                35.0,
+                37.0,
+                38.0,
+                40.0,
+                41.0,
+                43.0,
+                44.0
+              ],
+              45.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        8,
+        -1,
+        -2
+      ],
+      "status": "optimal",
+      "seconds": 0.13436,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "two_groups",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        34,
+        37,
+        40,
+        43
+      ],
+      "cap": 2,
+      "minimum": 4,
+      "turnaround": 5,
+      "explored_prefixes": 511,
+      "candidate_routes": 2,
+      "target": 8,
+      "routes": [
+        [
+          1,
+          9,
+          2,
+          10,
+          3,
+          11,
+          4,
+          12
+        ],
+        [
+          5,
+          13,
+          6,
+          14,
+          7,
+          15,
+          8,
+          16
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0
+              ],
+              13.0
+            ]
+          ],
+          [
+            1,
+            [
+              34.0,
+              [
+                34.0,
+                35.0,
+                37.0,
+                38.0,
+                40.0,
+                41.0,
+                43.0,
+                44.0
+              ],
+              45.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        8,
+        -1,
+        -2
+      ],
+      "status": "optimal",
+      "seconds": 0.002639,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "two_groups",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        34,
+        37,
+        40,
+        43
+      ],
+      "cap": 2,
+      "minimum": 6,
+      "turnaround": 5,
+      "explored_prefixes": 511,
+      "candidate_routes": 0,
+      "target": 0,
+      "routes": [],
+      "chains": [],
+      "score": [
+        0,
+        0,
+        0
+      ],
+      "status": "optimal",
+      "seconds": 0.000101,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "tight_turnaround",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        30,
+        33,
+        36,
+        39
+      ],
+      "cap": 1,
+      "minimum": 1,
+      "turnaround": 30,
+      "explored_prefixes": 511,
+      "candidate_routes": 30,
+      "target": 4,
+      "routes": [
+        [
+          1,
+          9,
+          2,
+          10,
+          3,
+          11,
+          4,
+          12
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0
+              ],
+              13.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        4,
+        -1,
+        -1
+      ],
+      "status": "optimal",
+      "seconds": 0.122614,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "tight_turnaround",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        30,
+        33,
+        36,
+        39
+      ],
+      "cap": 1,
+      "minimum": 2,
+      "turnaround": 30,
+      "explored_prefixes": 511,
+      "candidate_routes": 22,
+      "target": 4,
+      "routes": [
+        [
+          1,
+          9,
+          2,
+          10,
+          3,
+          11,
+          4,
+          12
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0
+              ],
+              13.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        4,
+        -1,
+        -1
+      ],
+      "status": "optimal",
+      "seconds": 0.069948,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "tight_turnaround",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        30,
+        33,
+        36,
+        39
+      ],
+      "cap": 1,
+      "minimum": 4,
+      "turnaround": 30,
+      "explored_prefixes": 511,
+      "candidate_routes": 2,
+      "target": 4,
+      "routes": [
+        [
+          1,
+          9,
+          2,
+          10,
+          3,
+          11,
+          4,
+          12
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0
+              ],
+              13.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        4,
+        -1,
+        -1
+      ],
+      "status": "optimal",
+      "seconds": 0.003192,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "tight_turnaround",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        30,
+        33,
+        36,
+        39
+      ],
+      "cap": 1,
+      "minimum": 6,
+      "turnaround": 30,
+      "explored_prefixes": 511,
+      "candidate_routes": 0,
+      "target": 0,
+      "routes": [],
+      "chains": [],
+      "score": [
+        0,
+        0,
+        0
+      ],
+      "status": "optimal",
+      "seconds": 9.6e-05,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "tight_turnaround",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        30,
+        33,
+        36,
+        39
+      ],
+      "cap": 2,
+      "minimum": 1,
+      "turnaround": 30,
+      "explored_prefixes": 511,
+      "candidate_routes": 30,
+      "target": 8,
+      "routes": [
+        [
+          1,
+          9,
+          2,
+          10,
+          3,
+          11,
+          4,
+          12
+        ],
+        [
+          5,
+          13,
+          6,
+          14,
+          7,
+          15,
+          8,
+          16
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0
+              ],
+              13.0
+            ]
+          ]
+        ],
+        [
+          [
+            1,
+            [
+              30.0,
+              [
+                30.0,
+                31.0,
+                33.0,
+                34.0,
+                36.0,
+                37.0,
+                39.0,
+                40.0
+              ],
+              41.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        8,
+        -2,
+        -2
+      ],
+      "status": "optimal",
+      "seconds": 0.12048199999999999,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "tight_turnaround",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        30,
+        33,
+        36,
+        39
+      ],
+      "cap": 2,
+      "minimum": 2,
+      "turnaround": 30,
+      "explored_prefixes": 511,
+      "candidate_routes": 22,
+      "target": 8,
+      "routes": [
+        [
+          1,
+          9,
+          2,
+          10,
+          3,
+          11,
+          4,
+          12
+        ],
+        [
+          5,
+          13,
+          6,
+          14,
+          7,
+          15,
+          8,
+          16
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0
+              ],
+              13.0
+            ]
+          ]
+        ],
+        [
+          [
+            1,
+            [
+              30.0,
+              [
+                30.0,
+                31.0,
+                33.0,
+                34.0,
+                36.0,
+                37.0,
+                39.0,
+                40.0
+              ],
+              41.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        8,
+        -2,
+        -2
+      ],
+      "status": "optimal",
+      "seconds": 0.065597,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "tight_turnaround",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        30,
+        33,
+        36,
+        39
+      ],
+      "cap": 2,
+      "minimum": 4,
+      "turnaround": 30,
+      "explored_prefixes": 511,
+      "candidate_routes": 2,
+      "target": 8,
+      "routes": [
+        [
+          1,
+          9,
+          2,
+          10,
+          3,
+          11,
+          4,
+          12
+        ],
+        [
+          5,
+          13,
+          6,
+          14,
+          7,
+          15,
+          8,
+          16
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              0.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.000000000000004,
+                12.000000000000007
+              ],
+              13.000000000000007
+            ]
+          ]
+        ],
+        [
+          [
+            1,
+            [
+              30.0,
+              [
+                30.0,
+                31.0,
+                33.0,
+                34.0,
+                36.0,
+                37.0,
+                39.0,
+                40.0
+              ],
+              41.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        8,
+        -2,
+        -2
+      ],
+      "status": "optimal",
+      "seconds": 0.005928,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "tight_turnaround",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        30,
+        33,
+        36,
+        39
+      ],
+      "cap": 2,
+      "minimum": 6,
+      "turnaround": 30,
+      "explored_prefixes": 511,
+      "candidate_routes": 0,
+      "target": 0,
+      "routes": [],
+      "chains": [],
+      "score": [
+        0,
+        0,
+        0
+      ],
+      "status": "optimal",
+      "seconds": 8.999999999999999e-05,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "uneven_groups",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        33,
+        36,
+        39,
+        42,
+        45
+      ],
+      "cap": 1,
+      "minimum": 1,
+      "turnaround": 5,
+      "explored_prefixes": 511,
+      "candidate_routes": 38,
+      "target": 8,
+      "routes": [
+        [
+          1,
+          9,
+          2,
+          10,
+          3,
+          11
+        ],
+        [
+          4,
+          12,
+          5,
+          13,
+          6,
+          14,
+          7,
+          15,
+          8,
+          16
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              0.0,
+              [
+                2.000000000000002,
+                3.000000000000002,
+                5.0,
+                6.0,
+                8.0,
+                9.0
+              ],
+              10.0
+            ]
+          ],
+          [
+            1,
+            [
+              33.0,
+              [
+                33.0,
+                34.0,
+                36.0,
+                37.0,
+                39.0,
+                40.0,
+                42.0,
+                43.0,
+                45.0,
+                46.0
+              ],
+              47.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        8,
+        -1,
+        -2
+      ],
+      "status": "optimal",
+      "seconds": 0.47365599999999997,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "uneven_groups",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        33,
+        36,
+        39,
+        42,
+        45
+      ],
+      "cap": 1,
+      "minimum": 2,
+      "turnaround": 5,
+      "explored_prefixes": 511,
+      "candidate_routes": 30,
+      "target": 8,
+      "routes": [
+        [
+          1,
+          9,
+          2,
+          10,
+          3,
+          11
+        ],
+        [
+          4,
+          12,
+          5,
+          13,
+          6,
+          14,
+          7,
+          15,
+          8,
+          16
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              0.0,
+              [
+                2.000000000000002,
+                3.000000000000002,
+                5.0,
+                6.0,
+                8.0,
+                9.0
+              ],
+              10.0
+            ]
+          ],
+          [
+            1,
+            [
+              33.0,
+              [
+                33.0,
+                34.0,
+                36.0,
+                37.0,
+                39.0,
+                40.0,
+                42.0,
+                43.0,
+                45.0,
+                46.0
+              ],
+              47.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        8,
+        -1,
+        -2
+      ],
+      "status": "optimal",
+      "seconds": 0.21132399999999998,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "uneven_groups",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        33,
+        36,
+        39,
+        42,
+        45
+      ],
+      "cap": 1,
+      "minimum": 4,
+      "turnaround": 5,
+      "explored_prefixes": 511,
+      "candidate_routes": 6,
+      "target": 5,
+      "routes": [
+        [
+          4,
+          12,
+          5,
+          13,
+          6,
+          14,
+          7,
+          15,
+          8,
+          16
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              33.0,
+              [
+                33.0,
+                34.0,
+                36.0,
+                37.0,
+                39.0,
+                40.0,
+                42.0,
+                43.0,
+                45.0,
+                46.0
+              ],
+              47.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        5,
+        -1,
+        -1
+      ],
+      "status": "optimal",
+      "seconds": 0.008543,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "uneven_groups",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        33,
+        36,
+        39,
+        42,
+        45
+      ],
+      "cap": 1,
+      "minimum": 6,
+      "turnaround": 5,
+      "explored_prefixes": 511,
+      "candidate_routes": 0,
+      "target": 0,
+      "routes": [],
+      "chains": [],
+      "score": [
+        0,
+        0,
+        0
+      ],
+      "status": "optimal",
+      "seconds": 0.000126,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "uneven_groups",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        33,
+        36,
+        39,
+        42,
+        45
+      ],
+      "cap": 2,
+      "minimum": 1,
+      "turnaround": 5,
+      "explored_prefixes": 511,
+      "candidate_routes": 38,
+      "target": 8,
+      "routes": [
+        [
+          1,
+          9,
+          2,
+          10,
+          3,
+          11
+        ],
+        [
+          4,
+          12,
+          5,
+          13,
+          6,
+          14,
+          7,
+          15,
+          8,
+          16
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              0.0,
+              [
+                2.000000000000002,
+                3.000000000000002,
+                5.0,
+                6.0,
+                8.0,
+                9.0
+              ],
+              10.0
+            ]
+          ],
+          [
+            1,
+            [
+              33.0,
+              [
+                33.0,
+                34.0,
+                36.0,
+                37.0,
+                39.0,
+                40.0,
+                42.0,
+                43.0,
+                45.0,
+                46.0
+              ],
+              47.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        8,
+        -1,
+        -2
+      ],
+      "status": "optimal",
+      "seconds": 0.46316799999999997,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "uneven_groups",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        33,
+        36,
+        39,
+        42,
+        45
+      ],
+      "cap": 2,
+      "minimum": 2,
+      "turnaround": 5,
+      "explored_prefixes": 511,
+      "candidate_routes": 30,
+      "target": 8,
+      "routes": [
+        [
+          1,
+          9,
+          2,
+          10,
+          3,
+          11
+        ],
+        [
+          4,
+          12,
+          5,
+          13,
+          6,
+          14,
+          7,
+          15,
+          8,
+          16
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              0.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0
+              ],
+              10.0
+            ]
+          ],
+          [
+            1,
+            [
+              33.0,
+              [
+                33.0,
+                34.0,
+                36.0,
+                37.0,
+                39.0,
+                40.0,
+                42.0,
+                43.0,
+                45.0,
+                46.0
+              ],
+              47.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        8,
+        -1,
+        -2
+      ],
+      "status": "optimal",
+      "seconds": 0.207748,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "uneven_groups",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        33,
+        36,
+        39,
+        42,
+        45
+      ],
+      "cap": 2,
+      "minimum": 4,
+      "turnaround": 5,
+      "explored_prefixes": 511,
+      "candidate_routes": 6,
+      "target": 5,
+      "routes": [
+        [
+          4,
+          12,
+          5,
+          13,
+          6,
+          14,
+          7,
+          15,
+          8,
+          16
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              33.0,
+              [
+                33.0,
+                34.0,
+                36.0,
+                37.0,
+                39.0,
+                40.0,
+                42.0,
+                43.0,
+                45.0,
+                46.0
+              ],
+              47.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        5,
+        -1,
+        -1
+      ],
+      "status": "optimal",
+      "seconds": 0.008666,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "uneven_groups",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        33,
+        36,
+        39,
+        42,
+        45
+      ],
+      "cap": 2,
+      "minimum": 6,
+      "turnaround": 5,
+      "explored_prefixes": 511,
+      "candidate_routes": 0,
+      "target": 0,
+      "routes": [],
+      "chains": [],
+      "score": [
+        0,
+        0,
+        0
+      ],
+      "status": "optimal",
+      "seconds": 9.2e-05,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "six_consecutive",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "cap": 1,
+      "minimum": 1,
+      "turnaround": 5,
+      "explored_prefixes": 127,
+      "candidate_routes": 63,
+      "target": 6,
+      "routes": [
+        [
+          1,
+          7,
+          2,
+          8,
+          3,
+          9,
+          4,
+          10,
+          5,
+          11,
+          6,
+          12
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0,
+                14.0,
+                15.0,
+                17.0,
+                18.0
+              ],
+              19.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        6,
+        -1,
+        -1
+      ],
+      "status": "optimal",
+      "seconds": 0.727688,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "six_consecutive",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "cap": 1,
+      "minimum": 2,
+      "turnaround": 5,
+      "explored_prefixes": 127,
+      "candidate_routes": 57,
+      "target": 6,
+      "routes": [
+        [
+          1,
+          7,
+          2,
+          8,
+          3,
+          9,
+          4,
+          10,
+          5,
+          11,
+          6,
+          12
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0,
+                14.0,
+                15.0,
+                17.0,
+                18.0
+              ],
+              19.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        6,
+        -1,
+        -1
+      ],
+      "status": "optimal",
+      "seconds": 0.47503199999999995,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "six_consecutive",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "cap": 1,
+      "minimum": 4,
+      "turnaround": 5,
+      "explored_prefixes": 127,
+      "candidate_routes": 22,
+      "target": 6,
+      "routes": [
+        [
+          1,
+          7,
+          2,
+          8,
+          3,
+          9,
+          4,
+          10,
+          5,
+          11,
+          6,
+          12
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0,
+                14.0,
+                15.0,
+                17.0,
+                18.0
+              ],
+              19.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        6,
+        -1,
+        -1
+      ],
+      "status": "optimal",
+      "seconds": 0.062233,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "six_consecutive",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "cap": 1,
+      "minimum": 6,
+      "turnaround": 5,
+      "explored_prefixes": 127,
+      "candidate_routes": 1,
+      "target": 6,
+      "routes": [
+        [
+          1,
+          7,
+          2,
+          8,
+          3,
+          9,
+          4,
+          10,
+          5,
+          11,
+          6,
+          12
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0,
+                14.0,
+                15.0,
+                17.0,
+                18.0
+              ],
+              19.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        6,
+        -1,
+        -1
+      ],
+      "status": "optimal",
+      "seconds": 0.000658,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "six_consecutive",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "cap": 2,
+      "minimum": 1,
+      "turnaround": 5,
+      "explored_prefixes": 127,
+      "candidate_routes": 63,
+      "target": 6,
+      "routes": [
+        [
+          1,
+          7,
+          2,
+          8,
+          3,
+          9,
+          4,
+          10,
+          5,
+          11,
+          6,
+          12
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0,
+                14.0,
+                15.0,
+                17.0,
+                18.0
+              ],
+              19.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        6,
+        -1,
+        -1
+      ],
+      "status": "optimal",
+      "seconds": 0.750092,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "six_consecutive",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "cap": 2,
+      "minimum": 2,
+      "turnaround": 5,
+      "explored_prefixes": 127,
+      "candidate_routes": 57,
+      "target": 6,
+      "routes": [
+        [
+          1,
+          7,
+          2,
+          8,
+          3,
+          9,
+          4,
+          10,
+          5,
+          11,
+          6,
+          12
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0,
+                14.0,
+                15.0,
+                17.0,
+                18.0
+              ],
+              19.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        6,
+        -1,
+        -1
+      ],
+      "status": "optimal",
+      "seconds": 0.470522,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "six_consecutive",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "cap": 2,
+      "minimum": 4,
+      "turnaround": 5,
+      "explored_prefixes": 127,
+      "candidate_routes": 22,
+      "target": 6,
+      "routes": [
+        [
+          1,
+          7,
+          2,
+          8,
+          3,
+          9,
+          4,
+          10,
+          5,
+          11,
+          6,
+          12
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0,
+                14.0,
+                15.0,
+                17.0,
+                18.0
+              ],
+              19.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        6,
+        -1,
+        -1
+      ],
+      "status": "optimal",
+      "seconds": 0.06589099999999999,
+      "late": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "six_consecutive",
+      "pickup_minutes": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ],
+      "cap": 2,
+      "minimum": 6,
+      "turnaround": 5,
+      "explored_prefixes": 127,
+      "candidate_routes": 1,
+      "target": 6,
+      "routes": [
+        [
+          1,
+          7,
+          2,
+          8,
+          3,
+          9,
+          4,
+          10,
+          5,
+          11,
+          6,
+          12
+        ]
+      ],
+      "chains": [
+        [
+          [
+            0,
+            [
+              2.0,
+              [
+                2.0,
+                3.0,
+                5.0,
+                6.0,
+                8.0,
+                9.0,
+                11.0,
+                12.0,
+                14.0,
+                15.0,
+                17.0,
+                18.0
+              ],
+              19.0
+            ]
+          ]
+        ]
+      ],
+      "score": [
+        6,
+        -1,
+        -1
+      ],
+      "status": "optimal",
+      "seconds": 0.000656,
+      "late": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "source_sha256": {
+    "check_tiny_threshold.py": "4e2ced341377c5fcd7db69ee6113fa37894a1487bc582144009f58a87b7d9098",
+    "threshold_model.py": "4be5618493b99a567d1617312ea60be64deef022ac5d7fa531a5cd4a6eef22fc",
+    "fleet_timing.py": "d3c40d9951c7223d09ae46a66102e13d21d8a57c3806d8bd7fcfc434a3626192",
+    "scip_trip_oracle.py": "883b7343f1a673d77eb4e9941ee0f8db2a6b18d2eb247da72fd49382c6ada4af",
+    "audit_joint.py": "64dddc1790399ca83b8fa5180451f7895e8707dbeceefe1824492e298bc68031"
+  }
+}

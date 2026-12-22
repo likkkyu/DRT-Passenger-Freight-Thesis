@@ -1,0 +1,43 @@
+{
+  "scope": "N=8 absolute perfect-information completion ceiling",
+  "cases_source": "thesis_research_20261107/dynamic_perfect_information_preflight_v1/cases.pt",
+  "cases_sha256": "f21152942ae96bbc2628f695bb4b19d766c31cab8eff3c705787fe1a960f4065",
+  "cases": 2,
+  "n": 8,
+  "seed": 73110821,
+  "dynamic_share": 0.5,
+  "lead_minutes": [
+    60.0,
+    150.0
+  ],
+  "answer_window_minutes": 45.0,
+  "caps": [
+    1,
+    2
+  ],
+  "policies": [
+    "locked",
+    "insertion",
+    "resequence"
+  ],
+  "admission": "hold_50",
+  "scheduling": "earliest",
+  "plan_pool_size": 4,
+  "minimum_orders": 4,
+  "turnaround_minutes": 5.0,
+  "certificate": "two complementary exact four-order trips; status is unresolved unless all eight orders are audited",
+  "per_instance_timeout_seconds": 60,
+  "source_sha256": {
+    "thesis_research_20261107/run_dynamic_perfect_information_ceiling.py": "a68d53b170ed4e9a601ab4bf20f82379f52f319eaedc75161041be6b21ef6200",
+    "thesis_research_20261107/dynamic_perfect_information_ceiling_protocol_20261110.md": "300409d713e99d3926fdace0d0df142207987c4852fee9ae9808b445f214a797",
+    "thesis_research_20261107/dynamic_perfect_information.py": "a18979b224d03acada84c2c019202598d2065b431d53f2e7580aa8d302ee9e24",
+    "thesis_research_20261107/run_dynamic_perfect_information_preflight.py": "647f4bff67665ceebe535038f5c58c5cb545d018ab04b0e3141b3742c5b04246",
+    "thesis_research_20261107/dynamic_events.py": "346a46c6f47edf9d4aa56d5700d4cad84a9291bea674b1b6aeaaf41ff1458d7f",
+    "thesis_research_20261107/dynamic_suffix.py": "ac3f55f3308105d0187bdc4258a4d313cc0802d990debf2f2361a2a0bcbe7601",
+    "thesis_research_20261107/threshold_model.py": "5b3f1b9299897beb72df6c3b558fd6796a8cd637178a62a6fb5c0e0b308183d3",
+    "thesis_research_20261107/fleet_timing.py": "d3c40d9951c7223d09ae46a66102e13d21d8a57c3806d8bd7fcfc434a3626192",
+    "thesis_research_20261107/chain_timing.py": "61a7ce99d003281e9148d2851fb1973ff2b96f08da2eb4aacaee3a69d5ad136a",
+    "thesis_research_20261107/audit_joint.py": "64dddc1790399ca83b8fa5180451f7895e8707dbeceefe1824492e298bc68031",
+    "thesis_research_20261107/audit_dynamic_events.py": "d00e8fcb621430b64e6300d8029254d2d6a4ea2655f109bb6b4dba04f4b1a623"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "figure_size_mm": [
+    178,
+    78
+  ],
+  "missing_data": "none in displayed count outcomes",
+  "outputs": {
+    "figure_realtime_insertion.pdf": "7c473fee316a1323836bd8aef39ea7ccb0ff22fb3053ed5c2f830b57c85070cc",
+    "figure_realtime_insertion.png": "f667c8170af3aae25e623c0afdc661f8c7f0f40422d6969286fb006473db67db",
+    "figure_realtime_insertion.svg": "7b96098dc0a51ed3800f6d32c571f39008cbb8d22fc94c9321506fa4af5b1a72",
+    "figure_realtime_insertion_composition_source.csv": "b40cc2a7b9685f8595516979b23546c578be7fc560ce90faa0a039f2d0126f1d",
+    "figure_realtime_insertion_effects_source.csv": "630077319aea966fa391d94306db1dca30c01a551a44b7e2d91c96b15a68b023"
+  },
+  "png_dpi": 600,
+  "scope": "general thesis figure; no target-journal compliance claim",
+  "script": {
+    "plot_dynamic_insertion_figure.py": "f7d3d1f5ec8a5132685d21f7f26627aa60d8c09f097c050686a6f6b896326602"
+  },
+  "source": {
+    "dynamic_insertion_metrics_v1.json": "8e2b991381132df354cb361a9b6291ca1e4ed72cf412993d6dd09b22599ec59b"
+  },
+  "transformations": [
+    "panel a: instance means from verified primary-layer row metrics",
+    "panel b: D2-MP minus D1 per-instance active-trip insertion count"
+  ],
+  "uncertainty": "95% instance-level percentile bootstrap; n=32; seed 20261110"
+}
