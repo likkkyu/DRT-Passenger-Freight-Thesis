@@ -1,0 +1,644 @@
+{
+  "models": [
+    {
+      "path": "artifacts/ablation_final_20261103/raw/pair1234/formal_learned_1234/outputs/pomo_n50_optimized/model_best.pt",
+      "sha256": "116e9b67cdd8cc5c1464d54b466693ddbfe7f4475625ca4350744201be8125f1",
+      "epoch": 20,
+      "val_rates": [
+        0.7434800720214844,
+        0.8035200500488281,
+        0.8473200225830078,
+        0.7432000732421875,
+        0.8114000701904297,
+        0.8354000091552735,
+        0.625160026550293,
+        0.8116400146484375,
+        0.8243600463867188,
+        0.81052001953125,
+        0.8758800506591797,
+        0.8499200439453125,
+        0.8915200042724609,
+        0.9051200103759766,
+        0.9096800231933594,
+        0.9090400695800781,
+        0.9170000457763672,
+        0.9190800476074219,
+        0.9187600708007813,
+        0.9249200439453125
+      ],
+      "clean": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "profile": {
+        "graph_size": 50,
+        "energy_cost_raw": 98.93025535345078,
+        "passenger_delivery_delay_cost_raw": 576.4865581989288,
+        "cargo_delay_cost_raw": 42.86428897175938,
+        "vehicle_cost_norm": 180.0,
+        "num_samples": 256,
+        "seed": 1234,
+        "num_vehicles": 9
+      },
+      "args": {
+        "reject_warmup_epochs": 0,
+        "reject_init_bias": -2.5,
+        "baseline_mode": "batch_mean",
+        "alpha_energy": 1.0,
+        "alpha_delay": 2.5,
+        "alpha_vehicle": 3.0,
+        "alpha_reject": 575.0,
+        "alpha_unfulfilled": 750.0,
+        "alpha_trip_overtime": 200.0,
+        "graph_size": 50,
+        "batch_size": 16,
+        "epoch_size": 2048,
+        "val_size": 500,
+        "pomo_size": 1,
+        "lr": 5e-05,
+        "seed": 1234,
+        "cost_semantics_version": 4
+      }
+    },
+    {
+      "path": "artifacts/ablation_final_20261103/raw/remaining/formal_learned_4321/outputs/pomo_n50_optimized/model_best.pt",
+      "sha256": "a87c248c4fd4b9933c690da4c3edbd1bd9208822e5ca101da04091b99e075a01",
+      "epoch": 18,
+      "val_rates": [
+        0.7433200073242188,
+        0.5200400161743164,
+        0.7643600463867187,
+        0.7805600738525391,
+        0.7989200592041016,
+        0.8609200286865234,
+        0.7573200225830078,
+        0.8263200378417969,
+        0.7643600463867187,
+        0.8753200531005859,
+        0.8526400756835938,
+        0.8407200622558594,
+        0.8318000030517578,
+        0.8691600036621093,
+        0.8738800048828125,
+        0.8456400299072265,
+        0.8912800598144531,
+        0.9117200469970703,
+        0.9046000671386719,
+        0.9096400451660156
+      ],
+      "clean": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "profile": {
+        "graph_size": 50,
+        "energy_cost_raw": 98.93025535345078,
+        "passenger_delivery_delay_cost_raw": 576.4865581989288,
+        "cargo_delay_cost_raw": 42.86428897175938,
+        "vehicle_cost_norm": 180.0,
+        "num_samples": 256,
+        "seed": 1234,
+        "num_vehicles": 9
+      },
+      "args": {
+        "reject_warmup_epochs": 0,
+        "reject_init_bias": -2.5,
+        "baseline_mode": "batch_mean",
+        "alpha_energy": 1.0,
+        "alpha_delay": 2.5,
+        "alpha_vehicle": 3.0,
+        "alpha_reject": 575.0,
+        "alpha_unfulfilled": 750.0,
+        "alpha_trip_overtime": 200.0,
+        "graph_size": 50,
+        "batch_size": 16,
+        "epoch_size": 2048,
+        "val_size": 500,
+        "pomo_size": 1,
+        "lr": 5e-05,
+        "seed": 4321,
+        "cost_semantics_version": 4
+      }
+    },
+    {
+      "path": "artifacts/ablation_final_20261103/raw/remaining/formal_learned_8765/outputs/pomo_n50_optimized/model_best.pt",
+      "sha256": "99f83d2410aa6c305796cc3b712bbc8c60050a24c3a39ea8eb9464948e1b1472",
+      "epoch": 20,
+      "val_rates": [
+        0.7314000701904297,
+        0.4657600402832031,
+        0.6060400390625,
+        0.532560043334961,
+        0.7724400329589843,
+        0.733280029296875,
+        0.6824400329589844,
+        0.8258400726318359,
+        0.8211200714111329,
+        0.8169600677490234,
+        0.8184800720214844,
+        0.8986000061035156,
+        0.8063200378417968,
+        0.8801600646972656,
+        0.8423600769042969,
+        0.915840072631836,
+        0.9097200775146485,
+        0.9163600158691406,
+        0.9114400482177735,
+        0.9179600524902344
+      ],
+      "clean": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "profile": {
+        "graph_size": 50,
+        "energy_cost_raw": 98.93025535345078,
+        "passenger_delivery_delay_cost_raw": 576.4865581989288,
+        "cargo_delay_cost_raw": 42.86428897175938,
+        "vehicle_cost_norm": 180.0,
+        "num_samples": 256,
+        "seed": 1234,
+        "num_vehicles": 9
+      },
+      "args": {
+        "reject_warmup_epochs": 0,
+        "reject_init_bias": -2.5,
+        "baseline_mode": "batch_mean",
+        "alpha_energy": 1.0,
+        "alpha_delay": 2.5,
+        "alpha_vehicle": 3.0,
+        "alpha_reject": 575.0,
+        "alpha_unfulfilled": 750.0,
+        "alpha_trip_overtime": 200.0,
+        "graph_size": 50,
+        "batch_size": 16,
+        "epoch_size": 2048,
+        "val_size": 500,
+        "pomo_size": 1,
+        "lr": 5e-05,
+        "seed": 8765,
+        "cost_semantics_version": 4
+      }
+    },
+    {
+      "path": "experiments/drl_canonical_audit_20261115/remote_evidence/lazy_transfer_formal_20261116/drl_lazy_v4_transfer_formal_20261116/seed_314159/outputs/pomo_n100_optimized/model_best.pt",
+      "sha256": "55944fc4853f5d957a7bd47fe127cba2cf669675535fc4af8112b9c34a0fc188",
+      "epoch": 1,
+      "val_rates": [
+        0.9696875
+      ],
+      "clean": [
+        true
+      ],
+      "profile": {
+        "graph_size": 100,
+        "energy_cost_raw": 195.56175100803375,
+        "passenger_delivery_delay_cost_raw": 1305.5798658132553,
+        "cargo_delay_cost_raw": 90.26225509494543,
+        "vehicle_cost_norm": 340.0,
+        "num_samples": 256,
+        "seed": 1234,
+        "num_vehicles": 17
+      },
+      "args": {
+        "reject_warmup_epochs": 0,
+        "reject_init_bias": -2.5,
+        "baseline_mode": "auto",
+        "alpha_energy": 1.0,
+        "alpha_delay": 2.5,
+        "alpha_vehicle": 3.0,
+        "alpha_reject": 575.0,
+        "alpha_unfulfilled": 750.0,
+        "alpha_trip_overtime": 200.0,
+        "graph_size": 100,
+        "batch_size": 4,
+        "epoch_size": 256,
+        "val_size": 64,
+        "pomo_size": 1,
+        "lr": 1e-05,
+        "seed": 314159,
+        "cost_semantics_version": 4,
+        "canonical_validation_seed": 2026111501,
+        "transfer_source_checkpoint_sha256": "c1d89b56a86815a9fd7ff0d027ce1b39b1677d1a60b28fb4fc42a1c4ffebea3e"
+      }
+    },
+    {
+      "path": "experiments/drl_canonical_audit_20261115/remote_evidence/lazy_transfer_formal_20261116/drl_lazy_v4_transfer_formal_20261116/seed_271828/outputs/pomo_n100_optimized/model_best.pt",
+      "sha256": "170ca0f3268ce8915c1cdf0bb2a9061143078d627fbbeb9c1eb767d30368ffd1",
+      "epoch": 1,
+      "val_rates": [
+        0.96265625
+      ],
+      "clean": [
+        true
+      ],
+      "profile": {
+        "graph_size": 100,
+        "energy_cost_raw": 195.56175100803375,
+        "passenger_delivery_delay_cost_raw": 1305.5798658132553,
+        "cargo_delay_cost_raw": 90.26225509494543,
+        "vehicle_cost_norm": 340.0,
+        "num_samples": 256,
+        "seed": 1234,
+        "num_vehicles": 17
+      },
+      "args": {
+        "reject_warmup_epochs": 0,
+        "reject_init_bias": -2.5,
+        "baseline_mode": "auto",
+        "alpha_energy": 1.0,
+        "alpha_delay": 2.5,
+        "alpha_vehicle": 3.0,
+        "alpha_reject": 575.0,
+        "alpha_unfulfilled": 750.0,
+        "alpha_trip_overtime": 200.0,
+        "graph_size": 100,
+        "batch_size": 4,
+        "epoch_size": 256,
+        "val_size": 64,
+        "pomo_size": 1,
+        "lr": 1e-05,
+        "seed": 271828,
+        "cost_semantics_version": 4,
+        "canonical_validation_seed": 2026111501,
+        "transfer_source_checkpoint_sha256": "c1d89b56a86815a9fd7ff0d027ce1b39b1677d1a60b28fb4fc42a1c4ffebea3e"
+      }
+    },
+    {
+      "path": "experiments/drl_canonical_audit_20261115/remote_evidence/lazy_transfer_formal_20261116/drl_lazy_v4_transfer_formal_20261116/seed_161803/outputs/pomo_n100_optimized/model_best.pt",
+      "sha256": "085ec780623a092b4b1088e974eac66a50adda430e5daf8717a71716c0fdc9ea",
+      "epoch": 1,
+      "val_rates": [
+        0.95265625
+      ],
+      "clean": [
+        true
+      ],
+      "profile": {
+        "graph_size": 100,
+        "energy_cost_raw": 195.56175100803375,
+        "passenger_delivery_delay_cost_raw": 1305.5798658132553,
+        "cargo_delay_cost_raw": 90.26225509494543,
+        "vehicle_cost_norm": 340.0,
+        "num_samples": 256,
+        "seed": 1234,
+        "num_vehicles": 17
+      },
+      "args": {
+        "reject_warmup_epochs": 0,
+        "reject_init_bias": -2.5,
+        "baseline_mode": "auto",
+        "alpha_energy": 1.0,
+        "alpha_delay": 2.5,
+        "alpha_vehicle": 3.0,
+        "alpha_reject": 575.0,
+        "alpha_unfulfilled": 750.0,
+        "alpha_trip_overtime": 200.0,
+        "graph_size": 100,
+        "batch_size": 4,
+        "epoch_size": 256,
+        "val_size": 64,
+        "pomo_size": 1,
+        "lr": 1e-05,
+        "seed": 161803,
+        "cost_semantics_version": 4,
+        "canonical_validation_seed": 2026111501,
+        "transfer_source_checkpoint_sha256": "c1d89b56a86815a9fd7ff0d027ce1b39b1677d1a60b28fb4fc42a1c4ffebea3e"
+      }
+    }
+  ],
+  "overlap": 256,
+  "source": "deliverables/\u5b66\u4f4d\u8bba\u6587_20261209/\u7b2c\u4e09\u7ae0\u590d\u6838/\u5171\u540c\u573a\u666f\u7ed3\u679c.json",
+  "sha256": "a59057520fc6cc47a47fd4d4c9f81753a28c0222dc167f42d579efe5f4a19d15",
+  "case_sha256": "3822d20a5be402039a7ae1ae6eaad3c3abf052b158ecac5b0d54188c5b0510f9",
+  "means": [
+    {
+      "stage": "final",
+      "arm": "insertion",
+      "passenger": 29.53125,
+      "cargo": 19.90625,
+      "completed": 49.4375,
+      "G": 3.0459981565391185,
+      "objective": 326.4834981565391,
+      "vehicles": 7.1875,
+      "energy": 62.537617376510205,
+      "cargo_delay_cost": 0.3090752241878007
+    },
+    {
+      "stage": "final",
+      "arm": "nearest",
+      "passenger": 29.78125,
+      "cargo": 20.03125,
+      "completed": 49.8125,
+      "G": 3.266100473817635,
+      "objective": 111.07860047381763,
+      "vehicles": 7.625,
+      "energy": 61.48644275218444,
+      "cargo_delay_cost": 1.764650375142178
+    },
+    {
+      "stage": "final",
+      "arm": "trained",
+      "passenger": 29.739583333333332,
+      "cargo": 20.0,
+      "completed": 49.739583333333336,
+      "G": 3.4599994920504784,
+      "objective": 153.19958282538383,
+      "vehicles": 8.1875,
+      "energy": 69.80374588105515,
+      "cargo_delay_cost": 0.43288481355676733
+    },
+    {
+      "stage": "initial",
+      "arm": "insertion",
+      "passenger": 29.15625,
+      "cargo": 19.625,
+      "completed": 48.78125,
+      "G": 3.0117981457559346,
+      "objective": 703.793048145756,
+      "vehicles": 7.03125,
+      "energy": 62.739440078483355,
+      "cargo_delay_cost": 0.5807194633408036
+    },
+    {
+      "stage": "initial",
+      "arm": "nearest",
+      "passenger": 28.65625,
+      "cargo": 19.28125,
+      "completed": 47.9375,
+      "G": 3.9777408652486934,
+      "objective": 1189.9152408652487,
+      "vehicles": 8.21875,
+      "energy": 63.01918599180836,
+      "cargo_delay_cost": 10.307169769016419
+    },
+    {
+      "stage": "initial",
+      "arm": "trained",
+      "passenger": 29.0625,
+      "cargo": 19.03125,
+      "completed": 48.09375,
+      "G": 3.9526927957720432,
+      "objective": 1100.046442795772,
+      "vehicles": 8.59375,
+      "energy": 82.01724221134741,
+      "cargo_delay_cost": 4.441913415377157
+    }
+  ],
+  "pairs": {
+    "final_nearest": {
+      "passenger": {
+        "mean": -0.04166666666666663,
+        "low": -0.1875,
+        "high": 0.11458333333333282,
+        "negative": 10
+      },
+      "cargo": {
+        "mean": -0.031250000000000056,
+        "low": -0.15625000000000006,
+        "high": 0.09375,
+        "negative": 5
+      },
+      "completed": {
+        "mean": -0.0729166666666674,
+        "low": -0.27083333333333437,
+        "high": 0.1458333333333326,
+        "negative": 12
+      },
+      "G": {
+        "mean": 0.1938990182328433,
+        "low": 0.04967006506230765,
+        "high": 0.3213256635828785,
+        "negative": 9
+      },
+      "objective": {
+        "mean": 42.120982351566184,
+        "low": -83.5845641654214,
+        "high": 155.97414179398834,
+        "negative": 9
+      },
+      "vehicles": {
+        "mean": 0.5625000000000001,
+        "low": 0.3333333333333335,
+        "high": 0.7916666666666665,
+        "negative": 6
+      },
+      "energy": {
+        "mean": 8.317303128870716,
+        "low": 6.859876178354187,
+        "high": 9.747717059913791,
+        "negative": 0
+      },
+      "cargo_delay_cost": {
+        "mean": -1.3317655615854105,
+        "low": -3.07639504821055,
+        "high": -0.08103161323534068,
+        "negative": 13
+      }
+    },
+    "final_insertion": {
+      "passenger": {
+        "mean": 0.20833333333333337,
+        "low": 0.03125000000000011,
+        "high": 0.39583333333333337,
+        "negative": 6
+      },
+      "cargo": {
+        "mean": 0.09374999999999994,
+        "low": -0.04166666666666685,
+        "high": 0.24999999999999994,
+        "negative": 4
+      },
+      "completed": {
+        "mean": 0.3020833333333326,
+        "low": 0.062499999999999556,
+        "high": 0.5520833333333321,
+        "negative": 6
+      },
+      "G": {
+        "mean": 0.4140013355113603,
+        "low": 0.33596788894742124,
+        "high": 0.49511172904653866,
+        "negative": 0
+      },
+      "objective": {
+        "mean": -173.28391533115533,
+        "low": -316.95722291345953,
+        "high": -35.56786040765632,
+        "negative": 13
+      },
+      "vehicles": {
+        "mean": 1.0,
+        "low": 0.8125000000000003,
+        "high": 1.1875000000000002,
+        "negative": 0
+      },
+      "energy": {
+        "mean": 7.266128504544947,
+        "low": 5.40192391146241,
+        "high": 9.126164992584911,
+        "negative": 2
+      },
+      "cargo_delay_cost": {
+        "mean": 0.12380958936896672,
+        "low": -0.1718694671428267,
+        "high": 0.3628396999572803,
+        "negative": 6
+      }
+    },
+    "initial_nearest": {
+      "passenger": {
+        "mean": 0.40625,
+        "low": -0.04166666666666674,
+        "high": 0.8645833333333333,
+        "negative": 12
+      },
+      "cargo": {
+        "mean": -0.24999999999999972,
+        "low": -0.6145833333333328,
+        "high": 0.12500000000000033,
+        "negative": 19
+      },
+      "completed": {
+        "mean": 0.15625000000000022,
+        "low": -0.39583333333333326,
+        "high": 0.7395833333333335,
+        "negative": 15
+      },
+      "G": {
+        "mean": -0.02504806947665035,
+        "low": -0.28941116890594315,
+        "high": 0.22960006854989828,
+        "negative": 11
+      },
+      "objective": {
+        "mean": -89.86879806947665,
+        "low": -425.275152088437,
+        "high": 227.74603169483467,
+        "negative": 17
+      },
+      "vehicles": {
+        "mean": 0.3749999999999999,
+        "low": 0.10416666666666652,
+        "high": 0.6458333333333333,
+        "negative": 9
+      },
+      "energy": {
+        "mean": 18.99805621953905,
+        "low": 17.43143630040688,
+        "high": 20.603006055665855,
+        "negative": 0
+      },
+      "cargo_delay_cost": {
+        "mean": -5.865256353639263,
+        "low": -9.835851846708598,
+        "high": -2.181671160296734,
+        "negative": 21
+      }
+    },
+    "initial_insertion": {
+      "passenger": {
+        "mean": -0.09375,
+        "low": -0.37500000000000033,
+        "high": 0.19791666666666685,
+        "negative": 18
+      },
+      "cargo": {
+        "mean": -0.5937499999999998,
+        "low": -0.927083333333333,
+        "high": -0.2708333333333332,
+        "negative": 21
+      },
+      "completed": {
+        "mean": -0.6874999999999998,
+        "low": -1.1249999999999998,
+        "high": -0.22916666666666652,
+        "negative": 21
+      },
+      "G": {
+        "mean": 0.9408946500161088,
+        "low": 0.8467424750385866,
+        "high": 1.0346566896273626,
+        "negative": 0
+      },
+      "objective": {
+        "mean": 396.2533946500162,
+        "low": 132.77018611652971,
+        "high": 647.7810668016118,
+        "negative": 9
+      },
+      "vehicles": {
+        "mean": 1.5624999999999998,
+        "low": 1.3750000000000002,
+        "high": 1.7395833333333335,
+        "negative": 0
+      },
+      "energy": {
+        "mean": 19.277802132864053,
+        "low": 17.662011067842837,
+        "high": 20.98481179315059,
+        "negative": 0
+      },
+      "cargo_delay_cost": {
+        "mean": 3.861193952036354,
+        "low": 2.9558366816695134,
+        "high": 4.821141942674433,
+        "negative": 0
+      }
+    }
+  }
+}

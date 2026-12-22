@@ -1,0 +1,1 @@
+{"tag":"map256","run":"road_finetune_n256_seed20261113_v1","role":"last","epoch":20,"seed":"1234","model_sha":"3b6f98b2d9d14edb0afc0b0769b4a347562a33314d391b433fb7eaf5ec69ef1c","seconds":18.51451837498462,"rows":32,"valid":32,"force":50,"completed":1229,"J":6670.297157287598,"log":"4cfe7644ccb32d8cc839fa1520e51f35541672743e3313caabd6dd09fe717df6"}

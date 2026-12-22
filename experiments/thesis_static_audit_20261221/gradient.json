@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "scope": "CPU sampling-gradient gate; not model-quality evidence",
+  "samples": 4,
+  "seed": 20261115,
+  "seconds": 11.165793250023853,
+  "objective": [
+    2878.975341796875,
+    2879.80908203125,
+    1729.752197265625,
+    5180.041015625
+  ],
+  "log_likelihood": [
+    -240.84939575195312,
+    -227.1031494140625,
+    -208.642333984375,
+    -234.08181762695312
+  ],
+  "loss": -9155.4140625,
+  "gradient_tensors": 89,
+  "nonzero_gradient_tensors": 89,
+  "finite_gradients": true,
+  "probed_parameter": "init_embed_depot.weight",
+  "max_parameter_change": 1.0132789611816406e-06,
+  "hard_invalid": 0,
+  "unfulfilled": 0,
+  "admission_stats": {
+    "calls": 213,
+    "candidates": 786,
+    "certified": 756,
+    "uncertified": 30,
+    "search_nodes": 47004,
+    "verification_failures": 0,
+    "cache_hits": 0,
+    "fails_closed": 0,
+    "target_queries": 3186,
+    "target_full_fallbacks": 0,
+    "target_verified": 0,
+    "lazy_queries": 882,
+    "lazy_certified": 852,
+    "lazy_uncertified": 30,
+    "lazy_proposals": 882
+  },
+  "scenario_sha256": "7ab424aa5a9c464341693807968e87a37204d451fc2c70efee4c024743de6c3b",
+  "checkpoint_sha256": "55944fc4853f5d957a7bd47fe127cba2cf669675535fc4af8112b9c34a0fc188"
+}

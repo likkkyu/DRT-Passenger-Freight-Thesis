@@ -1,0 +1,16 @@
+﻿a,b,full,nodes,depots,od,order
+train1,train2,0,7971,7,0,0
+train1,valid,0,1465,1,0,0
+train1,formal128,0,4865,3,0,0
+train1,warmup,0,50,0,0,0
+train1,road32,0,1407,3,0,0
+train2,valid,0,1547,1,0,0
+train2,formal128,0,5249,6,0,0
+train2,warmup,0,57,0,0,0
+train2,road32,0,1551,0,0,0
+valid,formal128,0,978,1,0,0
+valid,warmup,0,14,0,0,0
+valid,road32,0,298,0,0,0
+formal128,warmup,0,45,0,0,0
+formal128,road32,0,963,0,0,0
+warmup,road32,0,8,0,0,0

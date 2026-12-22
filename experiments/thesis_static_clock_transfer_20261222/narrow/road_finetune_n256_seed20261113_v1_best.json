@@ -1,0 +1,1 @@
+{"run":"road_finetune_n256_seed20261113_v1","role":"best","epoch":13,"rows":32,"ok":32,"current":"1312","small":1312,"old":1312,"current_J":"5179.0780029296875","small_J":5179.0780029296875,"old_J":5179.078125,"seconds":19.690918417007197}

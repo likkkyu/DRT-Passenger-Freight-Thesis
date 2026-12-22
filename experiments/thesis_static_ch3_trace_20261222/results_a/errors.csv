@@ -1,0 +1,3 @@
+﻿i,seed,role,label,error
+16,1234,init,raw,Decoder reached an all-masked state with picked-up orders; refusing unsafe depot fallback for active rows [0]
+16,1234,init,guard,Decoder reached an all-masked state with picked-up orders; refusing unsafe depot fallback for active rows [0]

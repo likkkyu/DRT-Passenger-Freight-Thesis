@@ -1,0 +1,6 @@
+﻿i,arm,stage,test,order,trip,sec
+3,passenger,initial,ride,38,6,0.1411418616771698
+11,slack,initial,ride,2,6,0.2563333511352539
+20,deadline,final,board,8,5,0.09022951126098633
+23,passenger,initial,ride,2,5,0.25934815406799316
+32,slack,initial,collect,11,1,0.0530165433883667

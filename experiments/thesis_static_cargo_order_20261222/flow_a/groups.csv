@@ -1,0 +1,5 @@
+﻿n,group,before,after,gained,lost,transfer_in,transfer_out,net
+100,mixed,942,897,142,164,21,44,-45
+100,pure,38,78,28,11,44,21,40
+200,mixed,1363,1323,464,285,137,356,-40
+200,pure,318,532,54,59,356,137,214
