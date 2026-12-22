@@ -1,0 +1,13 @@
+{
+ "steps": 351,
+ "total": 351,
+ "mask_allowed": true,
+ "finished": true,
+ "used": 21,
+ "rejected": 70,
+ "first_choice": 17,
+ "other": 167,
+ "rank": 28,
+ "p_first": 0.022850945591926575,
+ "p_insert": 0.015349535271525383
+}

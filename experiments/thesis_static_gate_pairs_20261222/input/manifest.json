@@ -1,0 +1,100 @@
+{
+  "seed": 261222731,
+  "torch": "2.6.0",
+  "numpy": "1.26.4",
+  "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 12:55:12) [Clang 14.0.6 ]",
+  "system": "macOS-14.5-arm64-arm-64bit",
+  "hashes": {
+    "thesis_static_departure_20261222/limits.py": "164bc99c16cb8fb82cb79b908438fd0fa7e0e8f8c6a676a67ecbea248848721b",
+    "thesis_static_gate_pairs_20261222/protocol.md": "552e07e09ecf23fa510e1a184f30f0ac2d2c053d2b600a34b15098bb0dfb8b44",
+    "thesis_static_gate_pairs_20261222/experiment.py": "0e2e4dd8d56fb0ca4cd4ee88af2bb2a9c7feac7a0b16e2cca1477b62d75ac04e",
+    "thesis_stage1_20261221/engine.py": "7788e36f4f4a14d57cee1eae66b918b942c73934caf312959ccaefea30474995",
+    "thesis_stage1_20261221/model.py": "36017655d0daa95354383f721a1d32b7a00de75d50ee6b3b9565f72462d093c7",
+    "thesis_stage1_20261221/protocol.py": "4b0f997711d5f965ecffb49d618b615d813f59ace3894f2a3f80de135bc0e080",
+    "thesis_stage1_20261221/frozen.json": "0bd714e91823d2a6bc13c0902ae350216b8533bcbc704675889ae55a7df1cbf3"
+  },
+  "inputs": {
+    "100": {
+      "ids": [
+        "5409c0fce732c69dd91beee988c4fb66b37b6be4015202667a6cf648f2a8207e",
+        "de6638d2a51782146ed75189755f66fc2c74b8f68d061bf231d60f585bd2ff99",
+        "ac638d8e65e44d48fedb004111ae5933e1d938c6d06c70d9564ee18399a6c21e",
+        "9309ad57c6ce82741ac115ef51602cd6827d58def043485496a8c6accc4e63c3",
+        "27f24d4b59da66238a2c9fbe1f5f4f51624aa4f502eabcbfd4c6e14833840982",
+        "847bcdfea12e768e52b0280192c2c07f6c68acc4d66f69b6b54598c3fc3ecf71",
+        "bdb9820ba983fcdd0a52cf49bc4c54c8bac309d495bcf559287c98d5e3d3a689",
+        "b2ae8f107a95198d2b72834b5e4ee5f16c70f0ebbe8c7c0ffbd1b02c32314487",
+        "fc5f2636b53cc11b82aac507a582adec83c778b4c84fe179dca2a8396ad3642b",
+        "3f75d50962828bc4d82371f3acf4beb2f5277e3c50129816519e2b35091fc29c",
+        "d9cb8562452be1992258d13f86c47e44e259be67a3ba151346dd09f33e87f8ae",
+        "98d6c3f8eb93762b7a4076feff1ec492f14b42fa975491caa18c6eebe843acff",
+        "dd1e4eabc1867345d8aa1c4e2c2059545d16371ee6d01e90bd421895e5d56a7a"
+      ],
+      "sha": "0f6a0497386f9b293b763faf7bd7cf3328370b710b1979a63eed81df4a5bc5b2",
+      "weights": {
+        "10": "87d8029a23155349d102b8683fce5d3e6b8e0153247ea35aa6171c1ab22e7235",
+        "9": "c1d89b56a86815a9fd7ff0d027ce1b39b1677d1a60b28fb4fc42a1c4ffebea3e"
+      },
+      "prior": 11248,
+      "pools": [
+        "calibration",
+        "dev",
+        "formal",
+        "gradient",
+        "train1",
+        "train10",
+        "train2",
+        "train3",
+        "train4",
+        "train5",
+        "train6",
+        "train7",
+        "train8",
+        "train9",
+        "valid",
+        "warmup"
+      ]
+    },
+    "200": {
+      "ids": [
+        "ca96091f2af31108546ec483379b5fc587f6ee8ccfd6c553c3629dbd0f574e7f",
+        "77cb07b2d2659aac6ca0643900dcd5840ae31249f1e205511955d3663a074074",
+        "489727ac46d5fa8ca1a86b83629e0fc4ee4505e363173bdc410b02f4a271f798",
+        "96ef1016b133210999d2fe646b9e87af714f162e8eb80b4bf335d20f1600d198",
+        "84dbab4b06ea412e63a108cc558c886cf05d6a4d5f99adddb3b75bf68ced038a",
+        "9b2abcd4332db28d09c71ccf02bdf1c85b8f071c3b397b97d38491c8a910fe3a",
+        "37d34c8832c8525eac6d29349e3cf8ef73d99cec9d5c59191d43e3812dfd7610",
+        "0cf5211506b7563880cba6fa2d65832677ac4cfbe59d8501cc976923496645b5",
+        "45f7478a20a311e2dfdb2b96ee2915446394cedffccf6e5c289d8e4a796d0913",
+        "741c213f83e9d8e86fd088eac6d74449c463226753f2e9700e99e9ae7d3e996f",
+        "c873808758ce4c4587b9153da1c79915ef86268916b741197d3c25f2f56b9203",
+        "3a126f4c32b6056a2f3fa71a8cb34d21ac8b74bfe7f58565afa4479721780f8e",
+        "a678304f5deaed9fd5aba9d2356055e5b3d5be0bdae2247205ede74d4795372c"
+      ],
+      "sha": "73825c066fd295d12fb69e0142297481caf4cb0958204a89a6ff54011f4833bc",
+      "weights": {
+        "6": "44f7070fa6420259855de45f2547d00b0088061a0460c3fcab9d8a03727aa688",
+        "7": "c94f668e6057936e771b2f72af48825b1452c8e44418bf8e15d042816d608727"
+      },
+      "prior": 11056,
+      "pools": [
+        "calibration",
+        "dev",
+        "formal",
+        "gradient",
+        "train1",
+        "train10",
+        "train2",
+        "train3",
+        "train4",
+        "train5",
+        "train6",
+        "train7",
+        "train8",
+        "train9",
+        "valid",
+        "warmup"
+      ]
+    }
+  }
+}

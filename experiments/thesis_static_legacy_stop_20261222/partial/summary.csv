@@ -1,0 +1,4 @@
+﻿name,changed,same_first_trip,done,pax,cargo,trips,rej,missing,missing_pax,inroute,at_depot_no_pickup,with_service_option,stays,dead,short,withdraw,withdraw_pax,retained,retained_pax,strict,after,km,late,ontime,score
+one_167,1,0,165,100,65,28,35,0,0,35,0,0,0,1,1,3,3,162,97,invalid rejection,ok,1441.8477529400682,1238.3886699295197,30,20258.529296875
+one_173,1,0,173,106,67,30,27,0,0,27,0,0,0,1,1,3,3,170,103,invalid rejection,ok,1526.7956094861033,992.9881530041695,39,15665.3564453125
+trip_173,3,1,173,106,67,31,27,0,0,27,0,0,0,1,1,3,3,170,103,invalid rejection,ok,1577.5503095330043,1081.9911964237986,34,15669.7197265625

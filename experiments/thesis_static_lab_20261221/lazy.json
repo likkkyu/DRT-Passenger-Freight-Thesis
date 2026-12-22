@@ -1,0 +1,185 @@
+{
+  "status": "passed",
+  "mode": "lazy",
+  "rows": [
+    {
+      "case": "tight_four",
+      "actions": [
+        4,
+        3,
+        2,
+        1,
+        8,
+        7,
+        6,
+        5,
+        0
+      ],
+      "stats": {
+        "calls": 9,
+        "candidates": 14,
+        "certified": 8,
+        "uncertified": 6,
+        "search_nodes": 56,
+        "verification_failures": 0,
+        "cache_hits": 0,
+        "fails_closed": 0,
+        "target_queries": 36,
+        "target_full_fallbacks": 0,
+        "target_verified": 0,
+        "lazy_queries": 15,
+        "lazy_certified": 9,
+        "lazy_uncertified": 6,
+        "lazy_proposals": 15
+      }
+    },
+    {
+      "case": "late_four",
+      "actions": [
+        4,
+        3,
+        2,
+        1,
+        8,
+        7,
+        6,
+        5,
+        0
+      ],
+      "stats": {
+        "calls": 9,
+        "candidates": 14,
+        "certified": 8,
+        "uncertified": 6,
+        "search_nodes": 62,
+        "verification_failures": 0,
+        "cache_hits": 0,
+        "fails_closed": 0,
+        "target_queries": 36,
+        "target_full_fallbacks": 0,
+        "target_verified": 0,
+        "lazy_queries": 15,
+        "lazy_certified": 9,
+        "lazy_uncertified": 6,
+        "lazy_proposals": 15
+      }
+    },
+    {
+      "case": "only_three_decline",
+      "actions": [
+        7,
+        7,
+        7
+      ],
+      "stats": {
+        "calls": 3,
+        "candidates": 0,
+        "certified": 0,
+        "uncertified": 0,
+        "search_nodes": 0,
+        "verification_failures": 0,
+        "cache_hits": 0,
+        "fails_closed": 0,
+        "target_queries": 0,
+        "target_full_fallbacks": 0,
+        "target_verified": 0,
+        "lazy_queries": 3,
+        "lazy_certified": 3,
+        "lazy_uncertified": 0,
+        "lazy_proposals": 3
+      }
+    },
+    {
+      "case": "two_plus_two",
+      "actions": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "stats": {
+        "calls": 4,
+        "candidates": 4,
+        "certified": 0,
+        "uncertified": 4,
+        "search_nodes": 32,
+        "verification_failures": 0,
+        "cache_hits": 0,
+        "fails_closed": 0,
+        "target_queries": 0,
+        "target_full_fallbacks": 0,
+        "target_verified": 0,
+        "lazy_queries": 8,
+        "lazy_certified": 4,
+        "lazy_uncertified": 4,
+        "lazy_proposals": 8
+      }
+    },
+    {
+      "case": "eight_two_trips",
+      "actions": [
+        8,
+        7,
+        6,
+        5,
+        16,
+        15,
+        14,
+        13,
+        0,
+        4,
+        3,
+        2,
+        1,
+        12,
+        11,
+        10,
+        9,
+        0
+      ],
+      "stats": {
+        "calls": 18,
+        "candidates": 28,
+        "certified": 16,
+        "uncertified": 12,
+        "search_nodes": 118,
+        "verification_failures": 0,
+        "cache_hits": 0,
+        "fails_closed": 0,
+        "target_queries": 72,
+        "target_full_fallbacks": 0,
+        "target_verified": 0,
+        "lazy_queries": 30,
+        "lazy_certified": 18,
+        "lazy_uncertified": 12,
+        "lazy_proposals": 30
+      }
+    },
+    {
+      "case": "capacity_impossible",
+      "actions": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "stats": {
+        "calls": 4,
+        "candidates": 0,
+        "certified": 0,
+        "uncertified": 0,
+        "search_nodes": 0,
+        "verification_failures": 0,
+        "cache_hits": 0,
+        "fails_closed": 0,
+        "target_queries": 0,
+        "target_full_fallbacks": 0,
+        "target_verified": 0,
+        "lazy_queries": 4,
+        "lazy_certified": 4,
+        "lazy_uncertified": 0,
+        "lazy_proposals": 4
+      }
+    }
+  ]
+}

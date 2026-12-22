@@ -1,0 +1,5 @@
+﻿n,e,trajectories,passed,done,pending,rejected,passengers,forced_depot,forced_way,station_option,depot_option
+100,9,36,6,2732,0,868,483,64,804,0,0
+100,10,36,5,3045,0,555,305,52,503,0,0
+200,6,36,2,5948,11,1241,573,46,1195,0,0
+200,7,36,4,5569,0,1631,718,63,1568,0,0

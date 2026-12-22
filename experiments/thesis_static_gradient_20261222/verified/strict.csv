@@ -1,0 +1,13 @@
+﻿n,e,reason,count
+100,9,invalid rejection,30
+100,9,pass,6
+100,10,invalid rejection,30
+100,10,pass,5
+100,10,depot loop,1
+200,6,pass,2
+200,6,invalid rejection,27
+200,6,depot loop,6
+200,6,passenger detour,1
+200,7,passenger detour,1
+200,7,invalid rejection,31
+200,7,pass,4

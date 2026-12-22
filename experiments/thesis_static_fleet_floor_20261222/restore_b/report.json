@@ -1,0 +1,7 @@
+{
+ "same_inputs": 32,
+ "same_pool": 256,
+ "same_plan": 222,
+ "same_steps": 116,
+ "same_coverage": 222
+}

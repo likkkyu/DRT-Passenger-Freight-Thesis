@@ -1,0 +1,26 @@
+from scan import *
+def main(out,budget):
+    with tempfile.TemporaryDirectory() as tmp:
+        exe=Path(tmp)/'cut'
+        subprocess.run(['clang++','-std=c++17','-Wall','-Wextra','-O3',str(D/'cut.cpp'),'-o',str(exe)],check=True)
+        rows=[]
+        for s,b,plans in sorted(data(),key=lambda r:(r[0].i not in [26,32],-r[0].i)):
+            if s.i not in [26,32,12,20,22]:continue
+            order=sorted(b['limits'])
+            n=len(order)
+            nodes=[0]+order+[k+50 for k in order]
+            vals=[s.i,n,budget,0,360001]
+            for k in nodes[1:]:
+                l,h=s.e.s['time_windows'][k-1]
+                vals.extend([math.floor((60*l-600)*1000)-1,math.ceil((60*h-600+b['limits'].get(k-50,0))*1000)+1])
+            vals.extend(max(0,math.floor(2400*s.e.distance[a][c])-1) for a in nodes for c in nodes)
+            t=time.monotonic()
+            r=subprocess.run([str(exe)],input=' '.join(map(str,vals)),text=True,capture_output=True,check=True)
+            i,m,work,left,num,*cuts=map(int,r.stdout.split())
+            check(i==s.i and n==m and len(cuts)==num,'result')
+            print(i,work,left,num,round(time.monotonic()-t,2),flush=True)
+            write(out/f'obstructions_{i}.json',dict(i=i,orders=order,cuts=cuts,remaining=left,nodes=work,budget=budget))
+            rows.append(dict(i=i,n=n,budget=budget,nodes=work,left=left,cuts=num,elapsed=time.monotonic()-t))
+        table(out/'summary.csv',rows)
+if __name__=='__main__':main(outdir(sys.argv[1]),int(sys.argv[2]))
+

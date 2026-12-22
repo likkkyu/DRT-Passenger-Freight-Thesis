@@ -1,0 +1,39 @@
+{
+ "n": 200,
+ "archived": {
+  "graph_size": 200,
+  "energy_cost_raw": 391.7165250778198,
+  "passenger_delivery_delay_cost_raw": 2635.802686691284,
+  "cargo_delay_cost_raw": 1017.049578666687,
+  "vehicle_cost_norm": 680.0,
+  "num_samples": 64,
+  "seed": 1234,
+  "num_vehicles": 34
+ },
+ "computed": {
+  "graph_size": 200,
+  "energy_cost_raw": 391.7165274620056,
+  "passenger_delivery_delay_cost_raw": 2635.8026790618896,
+  "cargo_delay_cost_raw": 1017.0495758056641,
+  "vehicle_cost_norm": 680.0,
+  "num_samples": 64,
+  "seed": 1234,
+  "num_vehicles": 34
+ },
+ "delta": {
+  "graph_size": 0,
+  "energy_cost_raw": 2.384185791015625e-06,
+  "passenger_delivery_delay_cost_raw": -7.62939453125e-06,
+  "cargo_delay_cost_raw": -2.86102294921875e-06,
+  "vehicle_cost_norm": 0.0,
+  "num_samples": 0,
+  "seed": 0,
+  "num_vehicles": 0
+ },
+ "n_match": 64,
+ "same_prefix": true,
+ "train1_val": 0,
+ "train1_cal": 0,
+ "seconds": 276.8087654170231,
+ "sha": "44f7070fa6420259855de45f2547d00b0088061a0460c3fcab9d8a03727aa688"
+}

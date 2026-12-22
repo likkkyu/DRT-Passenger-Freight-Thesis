@@ -1,0 +1,24 @@
+{
+  "complete_cases": {
+    "25": 200,
+    "50": 200,
+    "100": 200,
+    "200": 164
+  },
+  "drl_comparison": {
+    "archive": 526,
+    "embedded": 251
+  },
+  "late_candidates": 7707,
+  "missing": 346,
+  "no_submit": 0,
+  "pairs": 3852,
+  "records": 8489,
+  "scip_cases": 45,
+  "scip_plans": 91,
+  "scip_status": {
+    "memlimit": 8,
+    "timelimit": 37
+  },
+  "snapshot": "progress_1222_1055"
+}

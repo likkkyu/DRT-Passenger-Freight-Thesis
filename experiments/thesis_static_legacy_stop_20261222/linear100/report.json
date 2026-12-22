@@ -1,0 +1,33 @@
+{
+ "archived": {
+  "graph_size": 100,
+  "energy_cost_raw": 195.56175100803375,
+  "passenger_delivery_delay_cost_raw": 1305.5798658132553,
+  "cargo_delay_cost_raw": 90.26225509494543,
+  "vehicle_cost_norm": 340.0,
+  "num_samples": 256,
+  "seed": 1234,
+  "num_vehicles": 17
+ },
+ "computed": {
+  "graph_size": 100,
+  "energy_cost_raw": 195.56174951791763,
+  "passenger_delivery_delay_cost_raw": 1305.5798605680466,
+  "cargo_delay_cost_raw": 90.26225508004427,
+  "vehicle_cost_norm": 340.0,
+  "num_samples": 256,
+  "seed": 1234,
+  "num_vehicles": 17
+ },
+ "delta": {
+  "graph_size": 0,
+  "energy_cost_raw": -1.4901161193847656e-06,
+  "passenger_delivery_delay_cost_raw": -5.245208740234375e-06,
+  "cargo_delay_cost_raw": -1.4901161193847656e-08,
+  "vehicle_cost_norm": 0.0,
+  "num_samples": 0,
+  "seed": 0,
+  "num_vehicles": 0
+ },
+ "seconds": 117.36444779101294
+}
