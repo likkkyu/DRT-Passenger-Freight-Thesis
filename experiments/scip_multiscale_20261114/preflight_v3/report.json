@@ -1,0 +1,331 @@
+{
+  "status": "completed_with_failures",
+  "scope": "development-only one-instance compatibility and scaling preflight; not formal evidence",
+  "seed": 2026111401,
+  "sizes": [
+    25,
+    50,
+    100,
+    200
+  ],
+  "checkpoints": [
+    {
+      "graph_size": 25,
+      "path": "outputs_cloud/n25_sr_s1_warmup0_20260724_201223/pomo_n25_optimized/model_best_service.pt",
+      "sha256": "7a1aeae3cd1dfd3ec67a6f0ddfbc76b5c7094e103c25acb7319c41f9a9c2abe3",
+      "epoch": 8,
+      "training_seed": 1234,
+      "checkpoint_role": "best_service",
+      "business_clean": true,
+      "training_architecture_version": 2,
+      "training_cost_semantics_version": null,
+      "training_dispatch_clock_version": null,
+      "normalization_profile": {
+        "graph_size": 25,
+        "energy_cost_raw": 49.729427292943,
+        "passenger_delivery_delay_cost_raw": 233.19402625784278,
+        "cargo_delay_cost_raw": 84.39554656163091,
+        "vehicle_cost_norm": 100.0,
+        "num_samples": 256,
+        "seed": 1234,
+        "num_vehicles": 5
+      }
+    },
+    {
+      "graph_size": 50,
+      "path": "artifacts/cloud_audit_20261029/n50_short_train_candidate_v3_rw0_cleanrepair_plus8_lr1e5/pomo_n50_optimized/model_best_service.pt",
+      "sha256": "9d0ab10541a9369348002c0dd405c0622b321ce2a6a2610fcad6738f990cbfeb",
+      "epoch": 5,
+      "training_seed": 1234,
+      "checkpoint_role": "best_service",
+      "business_clean": true,
+      "training_architecture_version": 2,
+      "training_cost_semantics_version": null,
+      "training_dispatch_clock_version": null,
+      "normalization_profile": {
+        "graph_size": 50,
+        "energy_cost_raw": 98.93025535345078,
+        "passenger_delivery_delay_cost_raw": 576.4865581989288,
+        "cargo_delay_cost_raw": 42.86428897175938,
+        "vehicle_cost_norm": 180.0,
+        "num_samples": 256,
+        "seed": 1234,
+        "num_vehicles": 9
+      }
+    },
+    {
+      "graph_size": 100,
+      "path": "outputs_cmp/n100_ours_rw1_fixed/pomo_n100_optimized/model_best_service.pt",
+      "sha256": "87d8029a23155349d102b8683fce5d3e6b8e0153247ea35aa6171c1ab22e7235",
+      "epoch": 10,
+      "training_seed": 1234,
+      "checkpoint_role": "best_service",
+      "business_clean": false,
+      "training_architecture_version": 2,
+      "training_cost_semantics_version": null,
+      "training_dispatch_clock_version": null,
+      "normalization_profile": {
+        "graph_size": 100,
+        "energy_cost_raw": 195.56175100803375,
+        "passenger_delivery_delay_cost_raw": 1305.5798658132553,
+        "cargo_delay_cost_raw": 90.26225509494543,
+        "vehicle_cost_norm": 340.0,
+        "num_samples": 256,
+        "seed": 1234,
+        "num_vehicles": 17
+      }
+    },
+    {
+      "graph_size": 200,
+      "path": "outputs_n200_phaseC_rw1_e10/pomo_n200_optimized/model_best_service.pt",
+      "sha256": "44f7070fa6420259855de45f2547d00b0088061a0460c3fcab9d8a03727aa688",
+      "epoch": 6,
+      "training_seed": 1234,
+      "checkpoint_role": "best_service",
+      "business_clean": false,
+      "training_architecture_version": 2,
+      "training_cost_semantics_version": null,
+      "training_dispatch_clock_version": null,
+      "normalization_profile": {
+        "graph_size": 200,
+        "energy_cost_raw": 391.7165250778198,
+        "passenger_delivery_delay_cost_raw": 2635.802686691284,
+        "cargo_delay_cost_raw": 1017.049578666687,
+        "vehicle_cost_norm": 680.0,
+        "num_samples": 64,
+        "seed": 1234,
+        "num_vehicles": 34
+      }
+    }
+  ],
+  "scip_seconds": {
+    "25": 3,
+    "50": 3,
+    "100": 3,
+    "200": 3
+  },
+  "threads": 1,
+  "hard_minimum_completed_orders_per_trip": 4,
+  "cost_semantics_version": 4,
+  "exclusions": "none; any failure is retained",
+  "rows": [
+    {
+      "graph_size": 25,
+      "scenario_sha256": "a22f1dcbdf3306286e113621e821e43d4f119b05f1786b08e78699381cb69a58",
+      "checkpoint": {
+        "graph_size": 25,
+        "path": "outputs_cloud/n25_sr_s1_warmup0_20260724_201223/pomo_n25_optimized/model_best_service.pt",
+        "sha256": "7a1aeae3cd1dfd3ec67a6f0ddfbc76b5c7094e103c25acb7319c41f9a9c2abe3",
+        "epoch": 8,
+        "training_seed": 1234,
+        "checkpoint_role": "best_service",
+        "business_clean": true,
+        "training_architecture_version": 2,
+        "training_cost_semantics_version": null,
+        "training_dispatch_clock_version": null,
+        "normalization_profile": {
+          "graph_size": 25,
+          "energy_cost_raw": 49.729427292943,
+          "passenger_delivery_delay_cost_raw": 233.19402625784278,
+          "cargo_delay_cost_raw": 84.39554656163091,
+          "vehicle_cost_norm": 100.0,
+          "num_samples": 256,
+          "seed": 1234,
+          "num_vehicles": 5
+        }
+      },
+      "DRL": {
+        "actions": [
+          15,
+          21,
+          20,
+          40,
+          46,
+          45,
+          11,
+          36,
+          4,
+          16,
+          29,
+          41,
+          0,
+          7,
+          25,
+          32,
+          50,
+          22,
+          17,
+          47,
+          42,
+          18,
+          43,
+          0,
+          2,
+          27,
+          13,
+          9,
+          8,
+          38,
+          34,
+          33,
+          24,
+          49,
+          6,
+          31,
+          0,
+          12,
+          37,
+          5,
+          23,
+          48,
+          30,
+          19,
+          44,
+          14,
+          39,
+          0,
+          51,
+          51,
+          51
+        ],
+        "objective": 1728.1610107421875,
+        "inference_seconds": 4.631564249997609,
+        "admission_stats": {
+          "calls": 51,
+          "candidates": 216,
+          "certified": 206,
+          "uncertified": 10,
+          "search_nodes": 7033,
+          "verification_failures": 0,
+          "cache_hits": 35,
+          "fails_closed": 0,
+          "target_queries": 925,
+          "target_full_fallbacks": 0,
+          "target_verified": 0
+        },
+        "guard_stats": {
+          "recoveries": 0,
+          "failed_recoveries": 0
+        },
+        "audit": {
+          "violations": [],
+          "completed": 22,
+          "rejected": 3,
+          "unfulfilled": 0,
+          "vehicles": 4
+        },
+        "cost": {
+          "objective": 1728.1609758475397,
+          "raw_cost": 1842.8428930819105,
+          "energy": 37.842893081910375,
+          "distance": 208.97326305552284,
+          "passenger_delay_cost": 0.0,
+          "cargo_delay_cost": 0.0,
+          "vehicle_cost": 80.0,
+          "reject_penalty": 1725.0,
+          "completed": 22,
+          "vehicles": 4
+        },
+        "completed_per_trip": [
+          6,
+          5,
+          6,
+          5
+        ]
+      },
+      "SCIP_error": "NameError(\"name 'lists' is not defined\")",
+      "SCIP_traceback": "Traceback (most recent call last):\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/run_preflight.py\", line 102, in main\n    row['SCIP']=baseline(sample,n,c,p,protocol['scip_seconds'][n])\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/run_preflight.py\", line 59, in baseline\n    begin = time.monotonic(); start = insertion_module.make_start(sample); init_seconds = time.monotonic()-begin\n                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/min_dispatch_hard_20261106/strict_insertion.py\", line 6, in make_start\n    s=lists(sample);n=len(s['loc'])//2;k=(n+5)//6\n      ^^^^^\nNameError: name 'lists' is not defined. Did you mean: 'list'?\n"
+    },
+    {
+      "graph_size": 50,
+      "scenario_sha256": "68b77a0e5436238801a26a5c14c3cdb363613173e43ebb1818d1430ff1bd6204",
+      "checkpoint": {
+        "graph_size": 50,
+        "path": "artifacts/cloud_audit_20261029/n50_short_train_candidate_v3_rw0_cleanrepair_plus8_lr1e5/pomo_n50_optimized/model_best_service.pt",
+        "sha256": "9d0ab10541a9369348002c0dd405c0622b321ce2a6a2610fcad6738f990cbfeb",
+        "epoch": 5,
+        "training_seed": 1234,
+        "checkpoint_role": "best_service",
+        "business_clean": true,
+        "training_architecture_version": 2,
+        "training_cost_semantics_version": null,
+        "training_dispatch_clock_version": null,
+        "normalization_profile": {
+          "graph_size": 50,
+          "energy_cost_raw": 98.93025535345078,
+          "passenger_delivery_delay_cost_raw": 576.4865581989288,
+          "cargo_delay_cost_raw": 42.86428897175938,
+          "vehicle_cost_norm": 180.0,
+          "num_samples": 256,
+          "seed": 1234,
+          "num_vehicles": 9
+        }
+      },
+      "DRL_error": "OSError('could not get source code')",
+      "DRL_traceback": "Traceback (most recent call last):\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/run_preflight.py\", line 97, in main\n    row['DRL']=neural(sample,n,c,p,record)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/run_preflight.py\", line 29, in neural\n    install_deployment_patches()\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/common.py\", line 81, in install_deployment_patches\n    install_clock(); install_timing(); install_guard(); install_admission(); install_noop()\n                     ^^^^^^^^^^^^^^^^\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/sensitivity_20261030/timing_candidate.py\", line 8, in install\n    source=textwrap.dedent(inspect.getsource(cls._compute_time_and_delay)).replace('@staticmethod\\n','')\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/lib/python3.12/inspect.py\", line 1285, in getsource\n    lines, lnum = getsourcelines(object)\n                  ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/lib/python3.12/inspect.py\", line 1267, in getsourcelines\n    lines, lnum = findsource(object)\n                  ^^^^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/lib/python3.12/inspect.py\", line 1096, in findsource\n    raise OSError('could not get source code')\nOSError: could not get source code\n",
+      "SCIP_error": "NameError(\"name 'lists' is not defined\")",
+      "SCIP_traceback": "Traceback (most recent call last):\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/run_preflight.py\", line 102, in main\n    row['SCIP']=baseline(sample,n,c,p,protocol['scip_seconds'][n])\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/run_preflight.py\", line 59, in baseline\n    begin = time.monotonic(); start = insertion_module.make_start(sample); init_seconds = time.monotonic()-begin\n                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/min_dispatch_hard_20261106/strict_insertion.py\", line 6, in make_start\n    s=lists(sample);n=len(s['loc'])//2;k=(n+5)//6\n      ^^^^^\nNameError: name 'lists' is not defined. Did you mean: 'list'?\n"
+    },
+    {
+      "graph_size": 100,
+      "scenario_sha256": "5f2867a039526b8c6e98c6a8d194909c2e0fa34b2c136645d52fe0f48201305c",
+      "checkpoint": {
+        "graph_size": 100,
+        "path": "outputs_cmp/n100_ours_rw1_fixed/pomo_n100_optimized/model_best_service.pt",
+        "sha256": "87d8029a23155349d102b8683fce5d3e6b8e0153247ea35aa6171c1ab22e7235",
+        "epoch": 10,
+        "training_seed": 1234,
+        "checkpoint_role": "best_service",
+        "business_clean": false,
+        "training_architecture_version": 2,
+        "training_cost_semantics_version": null,
+        "training_dispatch_clock_version": null,
+        "normalization_profile": {
+          "graph_size": 100,
+          "energy_cost_raw": 195.56175100803375,
+          "passenger_delivery_delay_cost_raw": 1305.5798658132553,
+          "cargo_delay_cost_raw": 90.26225509494543,
+          "vehicle_cost_norm": 340.0,
+          "num_samples": 256,
+          "seed": 1234,
+          "num_vehicles": 17
+        }
+      },
+      "DRL_error": "OSError('could not get source code')",
+      "DRL_traceback": "Traceback (most recent call last):\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/run_preflight.py\", line 97, in main\n    row['DRL']=neural(sample,n,c,p,record)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/run_preflight.py\", line 29, in neural\n    install_deployment_patches()\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/common.py\", line 81, in install_deployment_patches\n    install_clock(); install_timing(); install_guard(); install_admission(); install_noop()\n                     ^^^^^^^^^^^^^^^^\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/sensitivity_20261030/timing_candidate.py\", line 8, in install\n    source=textwrap.dedent(inspect.getsource(cls._compute_time_and_delay)).replace('@staticmethod\\n','')\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/lib/python3.12/inspect.py\", line 1285, in getsource\n    lines, lnum = getsourcelines(object)\n                  ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/lib/python3.12/inspect.py\", line 1267, in getsourcelines\n    lines, lnum = findsource(object)\n                  ^^^^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/lib/python3.12/inspect.py\", line 1096, in findsource\n    raise OSError('could not get source code')\nOSError: could not get source code\n",
+      "SCIP_error": "NameError(\"name 'lists' is not defined\")",
+      "SCIP_traceback": "Traceback (most recent call last):\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/run_preflight.py\", line 102, in main\n    row['SCIP']=baseline(sample,n,c,p,protocol['scip_seconds'][n])\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/run_preflight.py\", line 59, in baseline\n    begin = time.monotonic(); start = insertion_module.make_start(sample); init_seconds = time.monotonic()-begin\n                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/min_dispatch_hard_20261106/strict_insertion.py\", line 6, in make_start\n    s=lists(sample);n=len(s['loc'])//2;k=(n+5)//6\n      ^^^^^\nNameError: name 'lists' is not defined. Did you mean: 'list'?\n"
+    },
+    {
+      "graph_size": 200,
+      "scenario_sha256": "b1a33d81eed0dee69bf96fdfcdbe3d254a6d190fb36a448ee58ad3efca9f4be4",
+      "checkpoint": {
+        "graph_size": 200,
+        "path": "outputs_n200_phaseC_rw1_e10/pomo_n200_optimized/model_best_service.pt",
+        "sha256": "44f7070fa6420259855de45f2547d00b0088061a0460c3fcab9d8a03727aa688",
+        "epoch": 6,
+        "training_seed": 1234,
+        "checkpoint_role": "best_service",
+        "business_clean": false,
+        "training_architecture_version": 2,
+        "training_cost_semantics_version": null,
+        "training_dispatch_clock_version": null,
+        "normalization_profile": {
+          "graph_size": 200,
+          "energy_cost_raw": 391.7165250778198,
+          "passenger_delivery_delay_cost_raw": 2635.802686691284,
+          "cargo_delay_cost_raw": 1017.049578666687,
+          "vehicle_cost_norm": 680.0,
+          "num_samples": 64,
+          "seed": 1234,
+          "num_vehicles": 34
+        }
+      },
+      "DRL_error": "OSError('could not get source code')",
+      "DRL_traceback": "Traceback (most recent call last):\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/run_preflight.py\", line 97, in main\n    row['DRL']=neural(sample,n,c,p,record)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/run_preflight.py\", line 29, in neural\n    install_deployment_patches()\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/common.py\", line 81, in install_deployment_patches\n    install_clock(); install_timing(); install_guard(); install_admission(); install_noop()\n                     ^^^^^^^^^^^^^^^^\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/sensitivity_20261030/timing_candidate.py\", line 8, in install\n    source=textwrap.dedent(inspect.getsource(cls._compute_time_and_delay)).replace('@staticmethod\\n','')\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/lib/python3.12/inspect.py\", line 1285, in getsource\n    lines, lnum = getsourcelines(object)\n                  ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/lib/python3.12/inspect.py\", line 1267, in getsourcelines\n    lines, lnum = findsource(object)\n                  ^^^^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/lib/python3.12/inspect.py\", line 1096, in findsource\n    raise OSError('could not get source code')\nOSError: could not get source code\n",
+      "SCIP_error": "NameError(\"name 'lists' is not defined\")",
+      "SCIP_traceback": "Traceback (most recent call last):\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/run_preflight.py\", line 102, in main\n    row['SCIP']=baseline(sample,n,c,p,protocol['scip_seconds'][n])\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/run_preflight.py\", line 59, in baseline\n    begin = time.monotonic(); start = insertion_module.make_start(sample); init_seconds = time.monotonic()-begin\n                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/min_dispatch_hard_20261106/strict_insertion.py\", line 6, in make_start\n    s=lists(sample);n=len(s['loc'])//2;k=(n+5)//6\n      ^^^^^\nNameError: name 'lists' is not defined. Did you mean: 'list'?\n"
+    }
+  ],
+  "wall_seconds": 7.311181292010588
+}

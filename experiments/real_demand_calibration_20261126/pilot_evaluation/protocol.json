@@ -1,0 +1,36 @@
+{
+  "scope": "aggregate-calibrated semi-synthetic transfer; not real request replay",
+  "pilot": true,
+  "cases_sha256": "335083a6d6ee406a580d0a2d7768e36f2d8eb5fa8b17279f2f39d18daca7ebd7",
+  "n": 2,
+  "static_total_seconds": 3.0,
+  "static_model_hashes": {
+    "1234": "559f588a9e6eca194d99780f871663ea4e2bf171c5b949e692d1a3f6de771d22",
+    "4321": "be41623d998eba1afd5b3a0b521b4d25f3cbd584746c90ca93737c637ae1c79e",
+    "8765": "ce2dcd779f25d4e1a5b3adc41f9f2f615040b22219d83925dfa1723eded17da1"
+  },
+  "dynamic_cap": 5,
+  "dynamic_share": 0.5,
+  "answer_window_minutes": 45,
+  "release_lead_minutes": [
+    60,
+    150
+  ],
+  "turnaround_minutes": 5,
+  "source_sha256": {
+    "experiments/real_demand_calibration_20261126/evaluate_calibrated_road_cases.py": "5b6d5d82696560fa3a653dd3d261815493b9d56edb1d2dbd642c2aa5c906fa0b",
+    "experiments/shenzhen_real_road_20261112/road_route_engine.py": "c2b56d41fa5c1a410d36102096ba6cef2f70e1a1a5b67a70e914bc5060511a05",
+    "experiments/shenzhen_real_road_20261112/greedy_hard4.py": "016c183c881d148907d748ed41228295002890a3644c5ed9cdc5e834efad3c1c",
+    "experiments/shenzhen_real_road_20261112/smoke_matrix_aware_decode.py": "3c9bb0310179f712b48547cf9207e32938b97b050ba8e6f6d039dde16ff17cc7",
+    "experiments/shenzhen_real_road_20261112/train_matrix_aware_finetune.py": "31c788f34605a6b804aa7b7df323d55ba4ba63d34a1bfa98012e42b0342e337a",
+    "nets/attention_model.py": "68835c63e5700f07900a19f987df1379da97ec276fe0d9efce5619458074a95a",
+    "problem_mcvrptw_v2.py": "7e2577e87f66924fc993f6ca78ecc27581df57491cdf7b72388303f210eea97c",
+    "state_mcvrptw_v2.py": "8f378b9dced0cf4311d97a17ec9b1e08312e54e371c350aca30d04ac4d57c0b4",
+    "experiments/hard4_lns_20261106/search.py": "ae50a644aba55b0b9d78a790ec6cbd9cef5d9f0226171e62636c9c4b427a75a7",
+    "experiments/audit_v2_20261126/validated_audit.py": "9c5e25c345c8ed95269b7e74285710da743bb77ae350224a3af2fab9088d489e",
+    "thesis_research_20261107/dynamic_events.py": "a51dded4e0bfd0141e80a46cfdf28452cb848fd16465abd5658126dbd56a79f2",
+    "thesis_research_20261107/dynamic_suffix.py": "ed38867a14ba6eff0afa582d5a8c467e02d366aca5d9fc48fb399cf0e2a7fad4",
+    "thesis_research_20261107/dynamic_pilot.py": "eef93d25f80a2e9c08b1989cf769568a2806626a4440fc21492bd136d14acf6b",
+    "thesis_research_20261107/audit_dynamic_events.py": "d7aed663d98e8032cd3f58eecb724a76779fd3783a56b7ead1e68a6b81c03236"
+  }
+}

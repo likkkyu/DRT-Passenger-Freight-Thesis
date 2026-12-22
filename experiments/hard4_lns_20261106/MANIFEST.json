@@ -1,0 +1,39 @@
+{
+  "scope": "local isolated implementation and development evidence; no GPU, weights or original State changed",
+  "original_state_sha256": {
+    "state_mcvrptw_v2.py": "bb5668b2aa65c70558293b61fe9d596f942fd827207c023a15e8f57b00f90e96",
+    "experiments/evaluation_alignment_20261103/snapshot/state_mcvrptw_v2.py": "bb5668b2aa65c70558293b61fe9d596f942fd827207c023a15e8f57b00f90e96"
+  },
+  "files": {
+    "NEXT_PROTOCOL.md": "0a9b1c7c79623af19993423a3749d9440c514f41990b62965e14b61d49aa63f7",
+    "README.md": "fdda86671f25c2373c8e27edb00fac048546b65f72fc9b8426bb3d8743730a16",
+    "SUMMARY.json": "9ea014569268d990d78291f2b8c283b2f9b0f4ea99ed95bd2456188883d872ab",
+    "bootstrap.py": "5e5febd218bd7da07c77a8b4de91d56b5c36da21fae8963b13c9ba88fd049447",
+    "boundary_v1/report.json": "5da8afcca543a654e4d914971324b31a7d6f426233727c91279dc976a22e0b8c",
+    "development_paired_instances.csv": "19ecc731878b78446c51685a4971a599d2789502f6b21d63911dc640fbe72a75",
+    "development_v1/initial_0.json": "e38bfc6a892a32afcf19ff9c4ecbc828fb85a73d5aa5142b507239247ee8146c",
+    "development_v1/plan.json": "979f47123a2dce60d2069e517581220a17a3ba6404b18dac5c6774e7c548ef5c",
+    "development_v1/report.json": "5ec14e6e7bac664cf00a857a5edb9c33cce471565c9b5edca372ed75ecec48b0",
+    "development_v2/initial_0.json": "fe8af96aa2210e225c924d54ecced98febe31bc2b36ea1bafed8d1c26b88a759",
+    "development_v2/initial_1.json": "cdef3c7713cb57c37e4460d738ab434f3da36c9832d3c6f7edb477853c305e07",
+    "development_v2/initial_2.json": "274621ecd78cf1e2350cbd5913150b9e4cfd18a3c3ac6c9bc5135729b2eaf47e",
+    "development_v2/initial_3.json": "ad7e73d6e17ed51cd86beb3252641f65022bc94e155a5f6557b7384f267e7c51",
+    "development_v2/plan.json": "da7ad77fc10932cf9482cc79b8b12fa266ccb661a6b008d78e5db4782cb059a1",
+    "development_v2/report.json": "981971141e65e2077aea3b0eb4511c41906523bc0ff23ed60c64b8189e7134b7",
+    "development_v2/runner_frozen.py": "094fcb78fdc762ac6dcc4b02f95484f0a656eaad42c4ffac583a799c9b041d7c",
+    "followup_dev4_v1/initial_0.json": "823c5a17c8d32279cb9fd6def4059db437c8721be2dc37b156b4b5575a26a3a8",
+    "followup_dev4_v1/initial_1.json": "78478f8fd3af3ccc1249a815ce1f762c9581e3557e0794b44ed3d19a8f38c7c6",
+    "followup_dev4_v1/initial_2.json": "d70fd071e5065f41c0f65d65e282fcf51681ad1410baf6f86b40c4bdcdd723fa",
+    "followup_dev4_v1/initial_3.json": "51e3e523f52f4e0c85192df1f759ce48f13e15f8183b4d5f5877f548c8423bb0",
+    "followup_dev4_v1/plan.json": "3e6d72701a5df760d6e92528166ddabaec65b0e07d19945c806b640cc5683d48",
+    "followup_dev4_v1/report.json": "15b1e44144ac13fc8b75334fce33edffd55c03d8eaa30e6d64929f154071a572",
+    "followup_dev4_v1/runner_frozen.py": "1aced1d24e0c3f8d6ff552d3c1915516fe8eb11f5cef341636d74cba23233871",
+    "route_engine.py": "0a9d1977f19dbc4bfad7c2a0eb83eba4a00e00ee01f066335c521dcc39bc034f",
+    "run_development.py": "1aced1d24e0c3f8d6ff552d3c1915516fe8eb11f5cef341636d74cba23233871",
+    "search.py": "ae50a644aba55b0b9d78a790ec6cbd9cef5d9f0226171e62636c9c4b427a75a7",
+    "summarize.py": "a2dd5f410b908662205d1afb0c2997f182d3db01c4048451d090480c91146587",
+    "validate_boundaries.py": "21c7ccf7b1b2b2daee0b8d11e8d9da953d600be2bf7e7efb7ea64c4482e2e684",
+    "validate_engine.py": "73ca784654b3087650099df8f22a9700a3cd231ca0a9234971991d3bdd178c31",
+    "validation_v1/report.json": "e26938426831469213de6264ddad85b666b603190ce8464f150e0c7248faea1a"
+  }
+}

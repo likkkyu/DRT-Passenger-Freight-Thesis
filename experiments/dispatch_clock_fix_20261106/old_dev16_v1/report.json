@@ -1,0 +1,139 @@
+{
+  "status": "completed",
+  "scope": "paired development diagnostic with unchanged six weights; not formal test or training",
+  "mode": "old",
+  "clock_patch_version": 0,
+  "cost_version": 4,
+  "guard_version": 1,
+  "scenario": "/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/dispatch_clock_fix_20261106/development_n50_seed660611.pt",
+  "scenario_sha256": "affb732f64c343a2a042efa095146e4edffa7e48cab29b47c6a0f53800088750",
+  "samples": 16,
+  "batch_size": 4,
+  "profile": {
+    "graph_size": 50,
+    "energy_cost_raw": 98.93025535345078,
+    "passenger_delivery_delay_cost_raw": 576.4865581989288,
+    "cargo_delay_cost_raw": 42.86428897175938,
+    "vehicle_cost_norm": 180.0,
+    "num_samples": 256,
+    "seed": 1234,
+    "num_vehicles": 9
+  },
+  "state_kwargs": {
+    "max_concurrent_open_orders": 6,
+    "min_orders_per_dispatch": 4,
+    "enable_delivery_viability": true,
+    "enable_viability_fallback": false,
+    "relax_pickup_commitment_trip_time": false
+  },
+  "models": [
+    {
+      "model": "learned_1234",
+      "seed": 1234,
+      "policy": "learned",
+      "checkpoint_sha256": "116e9b67cdd8cc5c1464d54b466693ddbfe7f4475625ca4350744201be8125f1",
+      "samples": 16,
+      "service_rate": 0.9575,
+      "objective": 1225.7935127019882,
+      "raw_cost": 1483.142017364502,
+      "hard_invalid": 0,
+      "unfulfilled": 0,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      },
+      "seconds": 3.1346407920354977
+    },
+    {
+      "model": "service_first_1234",
+      "seed": 1234,
+      "policy": "service_first",
+      "checkpoint_sha256": "39e5f97dc9038b75eab258d5a92a3c75082e2a6dbf869205250e5d5f5b588701",
+      "samples": 16,
+      "service_rate": 0.90625,
+      "objective": 2699.6705322265625,
+      "raw_cost": 2945.8763427734375,
+      "hard_invalid": 0,
+      "unfulfilled": 0,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      },
+      "seconds": 2.383152541005984
+    },
+    {
+      "model": "learned_4321",
+      "seed": 4321,
+      "policy": "learned",
+      "checkpoint_sha256": "a87c248c4fd4b9933c690da4c3edbd1bd9208822e5ca101da04091b99e075a01",
+      "samples": 16,
+      "service_rate": 0.90375,
+      "objective": 2771.18696975708,
+      "raw_cost": 3015.5906295776367,
+      "hard_invalid": 0,
+      "unfulfilled": 0,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      },
+      "seconds": 3.245640540961176
+    },
+    {
+      "model": "service_first_4321",
+      "seed": 4321,
+      "policy": "service_first",
+      "checkpoint_sha256": "347c8fea88d1e7f2be62e084f1ff62253c3a7b259a82cf3b110eaeb0380be227",
+      "samples": 16,
+      "service_rate": 0.9325,
+      "objective": 1944.4297676086426,
+      "raw_cost": 2190.927734375,
+      "hard_invalid": 0,
+      "unfulfilled": 0,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      },
+      "seconds": 2.184153625043109
+    },
+    {
+      "model": "learned_8765",
+      "seed": 8765,
+      "policy": "learned",
+      "checkpoint_sha256": "99f83d2410aa6c305796cc3b712bbc8c60050a24c3a39ea8eb9464948e1b1472",
+      "samples": 16,
+      "service_rate": 0.9375,
+      "objective": 1800.5492451190948,
+      "raw_cost": 2040.2847518920898,
+      "hard_invalid": 0,
+      "unfulfilled": 0,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      },
+      "seconds": 2.731736749992706
+    },
+    {
+      "model": "service_first_8765",
+      "seed": 8765,
+      "policy": "service_first",
+      "checkpoint_sha256": "36d5dcb15c3f500322986b437f9263f9af5f95715e4f881b5a1fa609bf911f1c",
+      "samples": 16,
+      "service_rate": 0.9275,
+      "objective": 2088.413188934326,
+      "raw_cost": 2335.8598289489746,
+      "hard_invalid": 0,
+      "unfulfilled": 0,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      },
+      "seconds": 2.612863790942356
+    }
+  ],
+  "source_hashes": {
+    "experiments/evaluation_alignment_20261103/snapshot/state_mcvrptw_v2.py": "bb5668b2aa65c70558293b61fe9d596f942fd827207c023a15e8f57b00f90e96",
+    "experiments/dispatch_clock_fix_20261106/clock_patch.py": "9b9fa308db5068523c3e011945d56c46eca1f623c7c51432fd170b14bd859297",
+    "experiments/dispatch_clock_fix_20261106/evaluate_frozen.py": "6c057c27621fca270ef72d573030b5a2b1d314404e360ed52b5b903f2fec9c69"
+  },
+  "seconds": 17.320962582947686
+}

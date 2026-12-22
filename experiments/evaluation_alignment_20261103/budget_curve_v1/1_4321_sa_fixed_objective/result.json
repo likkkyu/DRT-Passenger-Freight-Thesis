@@ -1,0 +1,117 @@
+{
+  "instance": 1,
+  "search_seed": 4321,
+  "method": "sa_fixed_objective",
+  "status": "completed",
+  "evaluations": 1000,
+  "maximum_evaluations": 1000,
+  "timeout_seconds": 600,
+  "threads": 1,
+  "cost_version": 4,
+  "guard_version": 1,
+  "scenario_sha256": "c24dc68a205650982a25d40b231bb08434d03d39c492052d6a52e4ba04f95645",
+  "effective_normalization": {
+    "graph_size": 50,
+    "energy_cost_raw": 98.93025535345078,
+    "passenger_delivery_delay_cost_raw": 576.4865581989288,
+    "cargo_delay_cost_raw": 42.86428897175938,
+    "vehicle_cost_norm": 180.0,
+    "num_samples": 256,
+    "seed": 1234,
+    "num_vehicles": 9
+  },
+  "solver_parameters": {
+    "iterations": 999,
+    "initial_temperature": 50,
+    "cooling_rate": 0.995,
+    "scoring_mode": "objective"
+  },
+  "common_parameters": {
+    "num_vehicles": 9,
+    "eval_protocol": "drl_aligned_v1",
+    "hard_constraint_mode": "strict",
+    "semantic_mode": "drl_aligned",
+    "state_kwargs": {
+      "max_concurrent_open_orders": 6,
+      "min_orders_per_dispatch": 4,
+      "enable_delivery_viability": true,
+      "enable_viability_fallback": false,
+      "relax_pickup_commitment_trip_time": false
+    },
+    "allow_reject": true,
+    "fill_missing_orders": false,
+    "seed": 4321
+  },
+  "budget_points": [
+    {
+      "evaluations": 100,
+      "seconds": 17.927337541943416,
+      "best_objective": 15527.12109375,
+      "best_raw_cost": 15668.2724609375,
+      "completed": 23,
+      "best_evaluation": 88,
+      "audit": {
+        "violations": [],
+        "completed": 23,
+        "rejected": 27,
+        "unfulfilled": 0,
+        "vehicles": 5,
+        "hard_valid": true
+      }
+    },
+    {
+      "evaluations": 300,
+      "seconds": 65.72362233290914,
+      "best_objective": 5178.72802734375,
+      "best_raw_cost": 5427.02392578125,
+      "completed": 41,
+      "best_evaluation": 221,
+      "audit": {
+        "violations": [
+          {
+            "kind": "min_dispatch",
+            "step": 101,
+            "value": 3
+          }
+        ],
+        "completed": 41,
+        "rejected": 9,
+        "unfulfilled": 0,
+        "vehicles": 9,
+        "hard_valid": true
+      }
+    },
+    {
+      "evaluations": 1000,
+      "seconds": 241.5426712919725,
+      "best_objective": 4603.7822265625,
+      "best_raw_cost": 4857.3994140625,
+      "completed": 42,
+      "best_evaluation": 951,
+      "audit": {
+        "violations": [],
+        "completed": 42,
+        "rejected": 8,
+        "unfulfilled": 0,
+        "vehicles": 9,
+        "hard_valid": true
+      }
+    }
+  ],
+  "prefix_100_reproduced": true,
+  "final_audit": {
+    "violations": [],
+    "completed": 42,
+    "rejected": 8,
+    "unfulfilled": 0,
+    "vehicles": 9,
+    "hard_valid": true
+  },
+  "guard_stats": {
+    "recoveries": 0,
+    "failed_recoveries": 0
+  },
+  "unique_proposals": 892,
+  "unique_actions": 564,
+  "elapsed_seconds": 241.55664462491404
+}

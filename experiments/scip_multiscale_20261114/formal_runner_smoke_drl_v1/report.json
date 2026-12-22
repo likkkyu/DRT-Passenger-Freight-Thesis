@@ -1,0 +1,132 @@
+{
+  "status": "completed",
+  "method": "frozen_historical_DRL_greedy",
+  "graph_size": 25,
+  "device": "cpu",
+  "host": "macOS-14.5-arm64-arm-64bit",
+  "scenario_sha256": "a22f1dcbdf3306286e113621e821e43d4f119b05f1786b08e78699381cb69a58",
+  "checkpoint": {
+    "graph_size": 25,
+    "path": "outputs_cloud/n25_sr_s1_warmup0_20260724_201223/pomo_n25_optimized/model_best_service.pt",
+    "sha256": "7a1aeae3cd1dfd3ec67a6f0ddfbc76b5c7094e103c25acb7319c41f9a9c2abe3"
+  },
+  "rows": [
+    {
+      "instance": 0,
+      "actions": [
+        15,
+        21,
+        20,
+        40,
+        46,
+        45,
+        11,
+        36,
+        4,
+        16,
+        29,
+        41,
+        0,
+        7,
+        25,
+        32,
+        50,
+        22,
+        17,
+        47,
+        42,
+        18,
+        43,
+        0,
+        2,
+        27,
+        13,
+        9,
+        8,
+        38,
+        34,
+        33,
+        24,
+        49,
+        6,
+        31,
+        0,
+        12,
+        37,
+        5,
+        23,
+        48,
+        30,
+        19,
+        44,
+        14,
+        39,
+        0,
+        51,
+        51,
+        51
+      ],
+      "model_objective": 1728.1610107421875,
+      "inference_seconds": 1.4121671659959247,
+      "audit_seconds": 0.014105374997598119,
+      "admission_stats": {
+        "calls": 51,
+        "candidates": 216,
+        "certified": 206,
+        "uncertified": 10,
+        "search_nodes": 7033,
+        "verification_failures": 0,
+        "cache_hits": 35,
+        "fails_closed": 0,
+        "target_queries": 925,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      },
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      },
+      "audit": {
+        "violations": [],
+        "completed": 22,
+        "rejected": 3,
+        "unfulfilled": 0,
+        "vehicles": 4
+      },
+      "cost": {
+        "objective": 1728.1609758475397,
+        "raw_cost": 1842.8428930819105,
+        "energy": 37.842893081910375,
+        "distance": 208.97326305552284,
+        "passenger_delay_cost": 0.0,
+        "cargo_delay_cost": 0.0,
+        "vehicle_cost": 80.0,
+        "reject_penalty": 1725.0,
+        "completed": 22,
+        "vehicles": 4
+      },
+      "scalar_cost": {
+        "objective": 1728.1609758475397,
+        "raw_cost": 1842.8428930819105,
+        "energy": 37.84289308191038,
+        "distance": 208.9732630555229,
+        "passenger_delay_cost": 0.0,
+        "cargo_delay_cost": 0.0,
+        "vehicle_cost": 80.0,
+        "reject_penalty": 1725.0
+      },
+      "cost_errors": {
+        "scalar_vs_route_objective": 0.0,
+        "tensor_vs_route_objective": 3.4894647797045764e-05,
+        "tensor_vs_route_raw": 2.4259020392491948e-06
+      },
+      "completed_per_trip": [
+        6,
+        5,
+        6,
+        5
+      ]
+    }
+  ],
+  "wall_seconds": 1.776328249994549
+}

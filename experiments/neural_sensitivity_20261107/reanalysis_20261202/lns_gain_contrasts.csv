@@ -1,0 +1,4 @@
+﻿contrast,label,lns_gain_difference_pp,ci95_low,ci95_high,scope
+cap_6_to_9,派遣上限6→9趟,-3.0208333333333286,-4.166666666666657,-1.8958333333333286,exploratory pointwise contrast
+cap_9_to_12,派遣上限9→12趟,0.1458333333333428,-0.2708333333333286,0.5416666666666572,exploratory pointwise contrast
+ratio_30_to_90,乘客生成概率30%→90%,2.6041666666666856,1.7500000000000142,3.437499999999986,exploratory pointwise contrast

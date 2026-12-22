@@ -1,0 +1,20 @@
+{
+  "learned": {
+    "status": "completed",
+    "service_rate": 0.893,
+    "raw_cost_old_semantics": 3328.7835173339845,
+    "hard_valid": 500,
+    "samples": 500,
+    "unfulfilled": 0
+  },
+  "service_first": {
+    "status": "completed",
+    "service_rate": 0.91416,
+    "raw_cost_old_semantics": 2729.6063764953615,
+    "hard_valid": 500,
+    "samples": 500,
+    "unfulfilled": 0
+  },
+  "service_difference_percentage_points": -2.1159999999999957,
+  "scope": "One paired training seed only; old cost semantics; not final paper evidence"
+}

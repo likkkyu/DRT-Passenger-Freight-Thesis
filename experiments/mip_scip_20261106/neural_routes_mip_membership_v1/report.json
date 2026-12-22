@@ -1,0 +1,1423 @@
+{
+  "status": "completed",
+  "scope": "membership of 192 archived neural routes in original SCIP MILP; no reoptimization, no new performance values",
+  "rows": [
+    {
+      "instance": 0,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 0,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 0,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 0,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 0,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 0,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 1,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 1,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 1,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 1,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 1,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 1,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 2,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 2,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 2,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 2,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 2,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 2,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 3,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 3,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 3,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 3,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 3,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 3,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 4,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 4,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 4,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 4,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 4,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 4,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 5,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 5,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 5,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 5,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 5,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 5,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 6,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 6,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 6,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 6,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 6,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 6,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 7,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 7,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 7,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 7,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 7,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 7,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 8,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 8,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 8,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 8,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 8,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 8,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 9,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 9,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 9,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 9,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 9,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 9,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 10,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 10,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 10,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 10,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 10,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 10,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 11,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 11,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 11,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 11,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 11,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 11,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 12,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 12,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 12,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 12,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 12,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 12,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 13,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 13,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 13,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 13,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 13,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 13,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 14,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 14,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 14,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 14,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 14,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 14,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 15,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 15,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 15,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 15,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 15,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 15,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 16,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 16,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 16,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 16,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 16,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 16,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 17,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 17,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 17,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 17,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 17,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 17,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 18,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 18,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 18,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 18,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 18,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 18,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 19,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 19,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 19,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 19,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 19,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 19,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 20,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 20,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 20,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 20,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 20,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 20,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 21,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 21,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 21,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 21,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 21,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 21,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 22,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 22,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 22,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 22,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 22,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 22,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 23,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 23,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 23,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 23,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 23,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 23,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 24,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 24,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 24,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 24,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 24,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 24,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 25,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 25,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 25,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 25,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 25,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 25,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 26,
+      "model": "learned_1234",
+      "mip_feasible": false,
+      "error": "SCIP rejected complete route start"
+    },
+    {
+      "instance": 26,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 26,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 26,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 26,
+      "model": "learned_8765",
+      "mip_feasible": false,
+      "error": "SCIP rejected complete route start"
+    },
+    {
+      "instance": 26,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 27,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 27,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 27,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 27,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 27,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 27,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 28,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 28,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 28,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 28,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 28,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 28,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 29,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 29,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 29,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 29,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 29,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 29,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 30,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 30,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 30,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 30,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 30,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 30,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 31,
+      "model": "learned_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 31,
+      "model": "service_first_1234",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 31,
+      "model": "learned_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 31,
+      "model": "service_first_4321",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 31,
+      "model": "learned_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    },
+    {
+      "instance": 31,
+      "model": "service_first_8765",
+      "mip_feasible": true,
+      "stored_as_improving_solution": true
+    }
+  ],
+  "domain": [
+    {
+      "instance": 0,
+      "max_window_start": 14.324662208557129,
+      "min_window_start": 10.151632308959961,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 1,
+      "max_window_start": 14.653251647949219,
+      "min_window_start": 10.132808685302734,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 2,
+      "max_window_start": 13.957625389099121,
+      "min_window_start": 10.255258560180664,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 3,
+      "max_window_start": 14.259182929992676,
+      "min_window_start": 10.208356857299805,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 4,
+      "max_window_start": 14.431713104248047,
+      "min_window_start": 10.191805839538574,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 5,
+      "max_window_start": 14.818244934082031,
+      "min_window_start": 10.177505493164062,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 6,
+      "max_window_start": 14.841325759887695,
+      "min_window_start": 10.097565650939941,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 7,
+      "max_window_start": 14.370600700378418,
+      "min_window_start": 10.220076560974121,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 8,
+      "max_window_start": 14.865628242492676,
+      "min_window_start": 10.158387184143066,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 9,
+      "max_window_start": 14.684748649597168,
+      "min_window_start": 10.176431655883789,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 10,
+      "max_window_start": 14.533653259277344,
+      "min_window_start": 10.197309494018555,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 11,
+      "max_window_start": 14.805415153503418,
+      "min_window_start": 10.105353355407715,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 12,
+      "max_window_start": 14.310544967651367,
+      "min_window_start": 10.098392486572266,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 13,
+      "max_window_start": 14.6478271484375,
+      "min_window_start": 10.195592880249023,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 14,
+      "max_window_start": 14.60950756072998,
+      "min_window_start": 10.144194602966309,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 15,
+      "max_window_start": 14.681456565856934,
+      "min_window_start": 10.345020294189453,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 16,
+      "max_window_start": 14.564852714538574,
+      "min_window_start": 10.219256401062012,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 17,
+      "max_window_start": 14.525552749633789,
+      "min_window_start": 10.265584945678711,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 18,
+      "max_window_start": 14.59521198272705,
+      "min_window_start": 10.108570098876953,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 19,
+      "max_window_start": 14.631698608398438,
+      "min_window_start": 10.103074073791504,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 20,
+      "max_window_start": 14.650402069091797,
+      "min_window_start": 10.254815101623535,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 21,
+      "max_window_start": 14.28273868560791,
+      "min_window_start": 10.244998931884766,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 22,
+      "max_window_start": 14.020172119140625,
+      "min_window_start": 10.247061729431152,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 23,
+      "max_window_start": 14.111379623413086,
+      "min_window_start": 10.123640060424805,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 24,
+      "max_window_start": 14.630765914916992,
+      "min_window_start": 10.248815536499023,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 25,
+      "max_window_start": 14.622291564941406,
+      "min_window_start": 10.164783477783203,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 26,
+      "max_window_start": 14.926188468933105,
+      "min_window_start": 10.26018238067627,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 27,
+      "max_window_start": 13.802007675170898,
+      "min_window_start": 10.231297492980957,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 28,
+      "max_window_start": 14.512771606445312,
+      "min_window_start": 10.198473930358887,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 29,
+      "max_window_start": 14.46760082244873,
+      "min_window_start": 10.12475872039795,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 30,
+      "max_window_start": 14.351603507995605,
+      "min_window_start": 10.185032844543457,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    },
+    {
+      "instance": 31,
+      "max_window_start": 14.670923233032227,
+      "min_window_start": 10.092735290527344,
+      "all_node_windows_start_before_end_minus_service": true,
+      "capacity_normalization_passenger_15": true,
+      "capacity_normalization_cargo_20": true
+    }
+  ],
+  "elapsed_seconds": 71.15957062493544,
+  "summary": {
+    "checked": 192,
+    "mip_feasible": 190,
+    "mip_infeasible": 2,
+    "domain_checks_passed": 32
+  }
+}

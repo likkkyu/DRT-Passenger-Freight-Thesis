@@ -1,0 +1,23 @@
+{
+  "destination": "development review; provisional, not journal submission",
+  "source": "eight candidates.jsonl traces and plan.json",
+  "transformation": "running minimum by search_score; no smoothing, exclusions, aggregation, confidence intervals, or hypothesis tests",
+  "replication": "two development instances, two nested search seeds per method",
+  "matplotlib_version": "3.10.0",
+  "size_inches": [
+    10,
+    6
+  ],
+  "dpi": 200,
+  "caption": "Development diagnostic only. Each line is one complete search on a development instance, not a population mean. SA/GA use cost v4, guard v1 and explicit common checkpoint normalization. Lines show the lowest-objective incumbent at each observed evaluation, without smoothing; service rate belongs to that same incumbent. Two instances and two nested search seeds are not four independent traffic scenarios. All 8 runs are shown. X-axis begins at evaluation 100; incumbents include evaluations 1\u2013100. Evaluation counts do not imply equal runtime or optimal hyperparameters. These samples must be excluded from the final holdout.",
+  "source_sha256": {
+    "1_4321_sa_fixed_objective/candidates.jsonl": "2825cbff75dee0c4e231c9772653aa07b5d239c760c731c9926d48068288a1a3",
+    "0_1234_sa_fixed_objective/candidates.jsonl": "1a3241dff0c26d28f8fe8be51d2287e5f99ddf0953d9210c46cf3c7ea8b192c0",
+    "0_4321_ga_objective/candidates.jsonl": "e967f99db1d9f78e168890649d2cd8184f654cc4f7b0cf957b7bf514a3df60d1",
+    "1_4321_ga_objective/candidates.jsonl": "c2e8b229739dab0a339971c19721d9c6f1b7592ec74ce06f5c9f3ea1ab6cdf0b",
+    "0_1234_ga_objective/candidates.jsonl": "4c404a4d4c722e4faf446d42ee51956d9ee357cad139c9555666939c9078a55d",
+    "0_4321_sa_fixed_objective/candidates.jsonl": "6e76e92e00c3d770ef5d120149c27e9a88ee8c9d7e4c971d90edd6bb9b3c701e",
+    "1_1234_ga_objective/candidates.jsonl": "7dc72e8507f64f9b18bfc322768e2378a046bf0ee6781b094e39536222729c16",
+    "1_1234_sa_fixed_objective/candidates.jsonl": "2516a8cdb62f341c28c75a822f8a5247774c58b9ccb543c2dac88effa8d7e212"
+  }
+}

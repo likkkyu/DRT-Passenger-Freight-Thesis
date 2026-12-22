@@ -1,0 +1,635 @@
+{
+  "status": "passed",
+  "boundary_cases": [
+    {
+      "case": "early_feasible",
+      "old_mask": [
+        [
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "new_mask": [
+        [
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "late_feasible",
+      "old_mask": [
+        [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "new_mask": [
+        [
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "expired_pickup",
+      "old_mask": [
+        [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "new_mask": [
+        [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "beyond_operation_end",
+      "old_mask": [
+        [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "new_mask": [
+        [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "capacity_violation",
+      "old_mask": [
+        [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "new_mask": [
+        [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "passenger_ride_violation",
+      "old_mask": [
+        [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "new_mask": [
+        [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "cargo_trip_violation",
+      "old_mask": [
+        [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "new_mask": [
+        [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "inroute",
+      "old_mask": [
+        [
+          [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      ],
+      "new_mask": [
+        [
+          [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "trip_already_exhausted",
+      "status": "passed",
+      "guard_fail_closed": true
+    },
+    {
+      "case": "open_limit",
+      "old_mask": [
+        [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      ],
+      "new_mask": [
+        [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ]
+        ]
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "mixed_early_late",
+      "old_mask": [
+        [
+          [
+            true,
+            false,
+            true,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "new_mask": [
+        [
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "mixed_batch",
+      "old_mask": [
+        [
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "new_mask": [
+        [
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ],
+        [
+          [
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false
+          ]
+        ]
+      ],
+      "status": "passed"
+    }
+  ],
+  "recorded_counterexamples": [
+    {
+      "instance": 0,
+      "step": 0,
+      "node": 1,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 1,
+      "step": 32,
+      "node": 22,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 2,
+      "step": 47,
+      "node": 33,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 3,
+      "step": 66,
+      "node": 42,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 4,
+      "step": 28,
+      "node": 17,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 5,
+      "step": 0,
+      "node": 2,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 6,
+      "step": 56,
+      "node": 23,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 7,
+      "step": 30,
+      "node": 26,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 8,
+      "step": 39,
+      "node": 31,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 9,
+      "step": 0,
+      "node": 6,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 10,
+      "step": 17,
+      "node": 12,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 11,
+      "step": 51,
+      "node": 16,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 12,
+      "step": 15,
+      "node": 7,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 13,
+      "step": 49,
+      "node": 15,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 14,
+      "step": 0,
+      "node": 1,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 15,
+      "step": 47,
+      "node": 25,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 16,
+      "step": 0,
+      "node": 9,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 17,
+      "step": 53,
+      "node": 21,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 18,
+      "step": 17,
+      "node": 15,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 19,
+      "step": 45,
+      "node": 15,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 20,
+      "step": 0,
+      "node": 4,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 21,
+      "step": 0,
+      "node": 8,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 22,
+      "step": 49,
+      "node": 32,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 23,
+      "step": 49,
+      "node": 18,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 24,
+      "step": 0,
+      "node": 5,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 25,
+      "step": 47,
+      "node": 28,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 26,
+      "step": 30,
+      "node": 12,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 27,
+      "step": 0,
+      "node": 8,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 28,
+      "step": 79,
+      "node": 37,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 29,
+      "step": 0,
+      "node": 3,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 30,
+      "step": 83,
+      "node": 44,
+      "corrected_action_allowed": true
+    },
+    {
+      "instance": 31,
+      "step": 15,
+      "node": 10,
+      "corrected_action_allowed": true
+    }
+  ],
+  "unblocked_counterexamples": 32,
+  "production_snapshot_unchanged": true,
+  "clock_patch_version": 1,
+  "cost_version": 4,
+  "guard_version": 1,
+  "min_orders_per_dispatch": 4,
+  "scope": "boundary regressions and recorded-prefix checks; no claim of full corrected-model performance"
+}

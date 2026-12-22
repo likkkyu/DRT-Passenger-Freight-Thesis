@@ -1,0 +1,2 @@
+graph_size,instance,drl_completed,insertion_completed,scip_completed,drl_objective,insertion_objective,scip_objective,drl_inference_seconds,insertion_seconds,scip_build_seconds,scip_solve_seconds,scip_external_seconds,scip_pipeline_seconds,scip_status,scip_nodes,scip_dual_bound,scip_gap
+25,0,22,23,23,1728.1609758475397,1153.1205138344085,1153.1205138344085,1.4121671659959247,0.3673182500060648,0.5686339579988271,1.004426041006809,1.583000416008872,1.9503186660149368,timelimit,0,-1e+20,1e+20

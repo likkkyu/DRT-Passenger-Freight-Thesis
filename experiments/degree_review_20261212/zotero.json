@@ -1,0 +1,218 @@
+[
+ {
+  "id": 13,
+  "key": "9PRFCFMP",
+  "title": "Optimization of a rural bus service integrated with e-commerce deliveries guided by a new sustainable policy in China",
+  "doi": "10.1016/j.tre.2023.103069",
+  "year": "04/2023"
+ },
+ {
+  "id": 237,
+  "key": "EYVKJZRK",
+  "title": "A survey of dial-a-ride problems: Literature review and recent developments",
+  "doi": "10.1016/j.trb.2018.02.001",
+  "year": "05/2018"
+ },
+ {
+  "id": 384,
+  "key": "FFYT56JD",
+  "title": "Optimization of a city logistics transportation system with mixed passengers and goods",
+  "doi": "10.1007/s13676-015-0085-5",
+  "year": "03/2017"
+ },
+ {
+  "id": 614,
+  "key": "KP2XFT9Y",
+  "title": "The Share-a-Ride problem with stochastic travel times and stochastic delivery locations",
+  "doi": "10.1016/j.trc.2016.01.014",
+  "year": "06/2016"
+ },
+ {
+  "id": 851,
+  "key": "6JIHZHH4",
+  "title": "The Share-a-Ride Problem: People and parcels sharing taxis",
+  "doi": "10.1016/j.ejor.2014.03.003",
+  "year": "10/2014"
+ },
+ {
+  "id": 904,
+  "key": "XD6ZWZPX",
+  "title": "Solving the Dynamic Dial-a-Ride Problem Using a Rolling-Horizon Event-Based Graph",
+  "doi": "10.4230/OASIcs.ATMOS.2021.8",
+  "year": "2021"
+ },
+ {
+  "id": 906,
+  "key": "TVHHJ6YY",
+  "title": "Multiple plan approach for a dynamic dial-a-ride problem",
+  "doi": "10.1007/s00291-025-00809-y",
+  "year": "2025"
+ },
+ {
+  "id": 907,
+  "key": "F3NLPZ3L",
+  "title": "Efficient insertion and reoptimization algorithms for a customer-oriented dynamic dial-a-ride problem",
+  "doi": "10.1007/s00291-026-00847-0",
+  "year": "2026"
+ },
+ {
+  "id": 910,
+  "key": "Z97RI7R4",
+  "title": "The dial-a-ride problem: models and algorithms",
+  "doi": "10.1007/s10479-007-0170-8",
+  "year": "2007"
+ },
+ {
+  "id": 912,
+  "key": "2WXI3FYT",
+  "title": "An Adaptive Large Neighborhood Search Heuristic for the Pickup and Delivery Problem with Time Windows",
+  "doi": "10.1287/trsc.1050.0135",
+  "year": "2006"
+ },
+ {
+  "id": 929,
+  "key": "I8EP9J3P",
+  "title": "On the stochastic vehicle routing problem with time windows, correlated travel times, and time dependency",
+  "doi": "10.1007/s10288-021-00476-z",
+  "year": "2022"
+ },
+ {
+  "id": 935,
+  "key": "4CR3QZML",
+  "title": "OpenStreetMap road network data",
+  "doi": ""
+ },
+ {
+  "id": 936,
+  "key": "4683NHJJ",
+  "title": "TransBigData: A Python package for transportation spatio-temporal big data processing, analysis and visualization",
+  "doi": "10.21105/joss.04021",
+  "year": "2022"
+ },
+ {
+  "id": 938,
+  "key": "GNQEFAWG",
+  "title": "关于加快推进农村客货邮融合发展的指导意见",
+  "doi": "",
+  "year": "2023"
+ },
+ {
+  "id": 947,
+  "key": "IS69YF4A",
+  "title": "Guidelines for the computational testing of machine learning approaches to vehicle routing problems",
+  "doi": "10.1016/j.orl.2022.01.018",
+  "year": "2022"
+ },
+ {
+  "id": 948,
+  "key": "4SQLGYBM",
+  "title": "A Data-Driven Method for Energy Consumption Prediction and Energy-Efficient Routing of Electric Vehicles in Real-World Conditions",
+  "doi": "10.3390/en10050608",
+  "year": "2017"
+ },
+ {
+  "id": 949,
+  "key": "X8P4F6C9",
+  "title": "A matheuristic for the electric vehicle routing problem with time windows and a realistic energy consumption model",
+  "doi": "10.1016/j.cor.2023.106261",
+  "year": "2023"
+ },
+ {
+  "id": 952,
+  "key": "SQJDNQ5J",
+  "title": "Dynamic Confirmation, Compensation and Routing for Combined Urban Transportation of Passengers and Parcels",
+  "doi": "10.1287/trsc.2024.0827",
+  "year": "2025"
+ },
+ {
+  "id": 997,
+  "key": "VI9HEKGT",
+  "title": "Integrated people-and-goods transportation systems: from a literature review to a general framework for future research",
+  "doi": "10.1080/01441647.2023.2189322",
+  "year": "2023-3-16"
+ },
+ {
+  "id": 1003,
+  "key": "ZEV5EZEN",
+  "title": "Flexible-route integrated passenger–freight transport in rural areas",
+  "doi": "10.1016/j.tra.2023.103604",
+  "year": "2023-3"
+ },
+ {
+  "id": 1005,
+  "key": "A6D6TJGK",
+  "title": "Dynamic priority rules for combining on-demand passenger transportation and transportation of goods",
+  "doi": "10.1016/j.ejor.2023.01.010",
+  "year": "2023-8"
+ },
+ {
+  "id": 1007,
+  "key": "NTMKLCXB",
+  "title": "Integrating parcel deliveries into a ride-pooling service—An agent-based simulation study",
+  "doi": "10.1016/j.tra.2022.103580",
+  "year": "2023-3"
+ },
+ {
+  "id": 1013,
+  "key": "NJ3JE9GG",
+  "title": "Integrated flexible transport service for passenger and freight under stochastic demand and service time",
+  "doi": "10.1016/j.trb.2025.103313",
+  "year": "2025-10"
+ },
+ {
+  "id": 1015,
+  "key": "X2GMGKZN",
+  "title": "Optimizing integrated passenger-freight transport in demand-responsive services: System efficiency and policy insights",
+  "doi": "10.1016/j.tra.2026.105275",
+  "year": "2026-12"
+ },
+ {
+  "id": 1017,
+  "key": "49YBPS8J",
+  "title": "Integrating Passenger and Freight Transport in Demand-Responsive Systems: A Novel Agent-Based Modelling Approach",
+  "doi": "10.1016/j.trpro.2026.02.095",
+  "year": "2026"
+ },
+ {
+  "id": 1021,
+  "key": "KLSC2YJZ",
+  "title": "Optimizing robust routes of demand-responsive freight–passenger bus trailers with a cyclic drop-and-pull strategy",
+  "doi": "10.1080/0305215x.2026.2657412",
+  "year": "2026-5-4"
+ },
+ {
+  "id": 1029,
+  "key": "KGKYHG6C",
+  "title": "Demand responsive transit scheduling method considering passenger travel choice",
+  "doi": "10.3724/sp.j.1249.2025.02192",
+  "year": "2025-3-1"
+ },
+ {
+  "id": 1031,
+  "key": "DIJSEQSV",
+  "title": "需求响应式公交关键技术综述、挑战与发展路径",
+  "doi": "10.16511/j.cnki.qhdxxb.2026.26.045",
+  "year": "2026"
+ },
+ {
+  "id": 1033,
+  "key": "46KSDVXG",
+  "title": "考虑需求不确定的响应式接驳公交自适应发车策略优化",
+  "doi": "10.19961/j.cnki.1672-4747.2024.02.001",
+  "year": "2024"
+ },
+ {
+  "id": 1041,
+  "key": "AYTBSLKF",
+  "title": "What Teachers Should Know About the Bootstrap: Resampling in the Undergraduate Statistics Curriculum",
+  "doi": "10.1080/00031305.2015.1089789",
+  "year": "2015"
+ },
+ {
+  "id": 1043,
+  "key": "PCVTLTX6",
+  "title": "Attention, Learn to Solve Routing Problems!",
+  "doi": "",
+  "year": "2019"
+ }
+]

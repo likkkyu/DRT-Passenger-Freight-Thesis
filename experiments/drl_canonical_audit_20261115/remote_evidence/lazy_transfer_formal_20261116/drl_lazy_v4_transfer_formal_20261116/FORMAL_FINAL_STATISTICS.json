@@ -1,0 +1,130 @@
+{
+  "status": "completed",
+  "claim_boundary": "fine-tuning-seed variability conditional on one fixed legacy source checkpoint",
+  "experimental_unit": "100 paired N100 instances; three adaptation-seed predictions are averaged within instance before bootstrap resampling",
+  "dataset_seed": 2026111901,
+  "adaptation_seeds": [
+    314159,
+    271828,
+    161803
+  ],
+  "bootstrap": {
+    "seed": 20261116,
+    "replicates": 20000,
+    "method": "nonparametric percentile bootstrap over paired instances"
+  },
+  "metrics": {
+    "service_rate": {
+      "mean": 0.9603333333333333,
+      "paired_instance_bootstrap_95pct_ci": [
+        0.9570000000000001,
+        0.9636333333333333
+      ],
+      "per_seed_means": [
+        0.9721,
+        0.9595999999999999,
+        0.9492999999999999
+      ],
+      "instance_count": 100
+    },
+    "objective": {
+      "mean": 2285.6408446919068,
+      "paired_instance_bootstrap_95pct_ci": [
+        2096.004804457148,
+        2475.4111754552505
+      ],
+      "per_seed_means": [
+        1609.5405810628008,
+        2327.230048723633,
+        2920.151904289287
+      ],
+      "instance_count": 100
+    },
+    "raw_cost_cny": {
+      "mean": 2808.1321569875317,
+      "paired_instance_bootstrap_95pct_ci": [
+        2622.287160710126,
+        3004.475982498996
+      ],
+      "per_seed_means": [
+        2145.759551217015,
+        2831.615803239364,
+        3447.0211165062174
+      ],
+      "instance_count": 100
+    },
+    "energy_cost_cny": {
+      "mean": 154.35137766643155,
+      "paired_instance_bootstrap_95pct_ci": [
+        153.5730861513809,
+        155.13606895865524
+      ],
+      "per_seed_means": [
+        154.9023497830075,
+        155.33663392646775,
+        152.81514928981937
+      ],
+      "instance_count": 100
+    },
+    "cargo_delay_cost_cny": {
+      "mean": 38.54744598776725,
+      "paired_instance_bootstrap_95pct_ci": [
+        34.98155705573901,
+        42.27430594485111
+      ],
+      "per_seed_means": [
+        57.60720143400731,
+        16.87916931289642,
+        41.15596721639801
+      ],
+      "instance_count": 100
+    },
+    "vehicle_cost_cny": {
+      "mean": 334.4,
+      "paired_instance_bootstrap_95pct_ci": [
+        333.1333333333334,
+        335.6
+      ],
+      "per_seed_means": [
+        329.0,
+        336.4,
+        337.8
+      ],
+      "instance_count": 100
+    },
+    "distance_km": {
+      "mean": 850.279335391596,
+      "paired_instance_bootstrap_95pct_ci": [
+        845.9319570037726,
+        854.5759009590209
+      ],
+      "per_seed_means": [
+        853.1656338323816,
+        855.7975199800883,
+        841.8748523623182
+      ],
+      "instance_count": 100
+    },
+    "inference_seconds": {
+      "mean": 8.428878965101516,
+      "paired_instance_bootstrap_95pct_ci": [
+        8.30802237250555,
+        8.556774708031522
+      ],
+      "per_seed_means": [
+        8.895697718905286,
+        8.061123466314747,
+        8.329815710084512
+      ],
+      "instance_count": 100
+    }
+  },
+  "per_seed_audit_overhead_seconds_per_instance": [
+    0.16886338156647981,
+    0.16671068403869868,
+    0.16345420267432928
+  ],
+  "hard_violations": 0,
+  "unfulfilled": 0,
+  "all_trips_at_least_four": true
+}

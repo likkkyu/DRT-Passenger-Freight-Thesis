@@ -1,0 +1,59 @@
+{
+  "status": "diagnostic_completed_business_constraint_decision_pending",
+  "patch_regression": "passed",
+  "clock_version": 1,
+  "physical_and_cost_versions": [
+    4,
+    1
+  ],
+  "boundary_cases": 12,
+  "recorded_prefixes_unblocked": 32,
+  "mask_scope": {
+    "status": "passed",
+    "states_checked": 729,
+    "inroute_states": 376,
+    "depot_states": 353,
+    "all_observed_inroute_masks_identical": true,
+    "no_previously_legal_service_removed_at_depot": true,
+    "old_and_fixed_development_traces_executable_in_fixed_environment": true,
+    "seconds": 10.892705208039843,
+    "scope": "observed trajectories and sampled states; not proof for all inputs"
+  },
+  "paired_model_instance_evaluations": 240,
+  "distinct_base_instances": 20,
+  "new_development_instances": 16,
+  "hard_invalid": 0,
+  "unfulfilled": 0,
+  "groups_on_new_dev16": [
+    {
+      "policy": "learned",
+      "independent_training_seeds": 3,
+      "old_mean_pct": 93.29166666666667,
+      "fixed_mean_pct": 55.0,
+      "difference_mean_pp": -38.291666666666664
+    },
+    {
+      "policy": "service_first",
+      "independent_training_seeds": 3,
+      "old_mean_pct": 92.20833333333333,
+      "fixed_mean_pct": 58.375,
+      "difference_mean_pp": -33.83333333333333
+    }
+  ],
+  "rejection_diagnosis": {
+    "rejected": 2079,
+    "forced_only_reject": 2079,
+    "inroute_below4_no_service": 2064,
+    "unused_vehicle_could_serve": 1782
+  },
+  "baseline_smoke": {
+    "SA_evaluations": 96,
+    "GA_evaluations": 96,
+    "scope": "functional gate only, not final ranking"
+  },
+  "production_root_and_snapshot_unchanged": true,
+  "no_weight_update": true,
+  "no_gpu": true,
+  "no_automation": true,
+  "next_decision": "clarify four-order construction target vs business hard constraint before changing its mask; no automatic retraining"
+}

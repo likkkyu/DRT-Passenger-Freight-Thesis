@@ -1,0 +1,175 @@
+{
+  "status": "completed",
+  "samples": 500,
+  "seed": 928631,
+  "settings": [
+    [
+      0.6,
+      1.0,
+      1.0
+    ],
+    [
+      0.3,
+      1.0,
+      1.0
+    ],
+    [
+      0.5,
+      1.0,
+      1.0
+    ],
+    [
+      0.7,
+      1.0,
+      1.0
+    ],
+    [
+      0.9,
+      1.0,
+      1.0
+    ],
+    [
+      0.6,
+      0.5,
+      1.0
+    ],
+    [
+      0.6,
+      0.75,
+      1.0
+    ],
+    [
+      0.6,
+      1.25,
+      1.0
+    ],
+    [
+      0.6,
+      1.5,
+      1.0
+    ],
+    [
+      0.6,
+      1.0,
+      0.5
+    ],
+    [
+      0.6,
+      1.0,
+      0.75
+    ],
+    [
+      0.6,
+      1.0,
+      1.25
+    ],
+    [
+      0.6,
+      1.0,
+      1.5
+    ],
+    [
+      0.3,
+      0.75,
+      1.0
+    ],
+    [
+      0.3,
+      1.25,
+      1.0
+    ],
+    [
+      0.9,
+      0.75,
+      1.0
+    ],
+    [
+      0.9,
+      1.25,
+      1.0
+    ]
+  ],
+  "checkpoint_sha256": "d4d35886100c64604d592be3353563748d3fadb364f684a73444bf077230370c",
+  "scope": "single-model frozen-policy sensitivity; multi-seed comparison pending",
+  "started": 1793363431.3245625,
+  "completed": [
+    {
+      "scenario": "r0.6_tw1_ex1",
+      "seconds": 652.6674067974091
+    },
+    {
+      "scenario": "r0.3_tw1_ex1",
+      "seconds": 2136.805298805237
+    },
+    {
+      "scenario": "r0.5_tw1_ex1",
+      "seconds": 1022.2870302200317
+    },
+    {
+      "scenario": "r0.7_tw1_ex1",
+      "seconds": 433.9689791202545
+    },
+    {
+      "scenario": "r0.9_tw1_ex1",
+      "seconds": 301.77026987075806
+    },
+    {
+      "scenario": "r0.6_tw0.5_ex1",
+      "seconds": 548.4511539936066
+    },
+    {
+      "scenario": "r0.6_tw0.75_ex1",
+      "seconds": 594.33513712883
+    },
+    {
+      "scenario": "r0.6_tw1.25_ex1",
+      "seconds": 673.1296226978302
+    },
+    {
+      "scenario": "r0.6_tw1.5_ex1",
+      "seconds": 695.888774394989
+    },
+    {
+      "scenario": "r0.6_tw1_ex0.5",
+      "seconds": 785.0410840511322
+    },
+    {
+      "scenario": "r0.6_tw1_ex0.75",
+      "seconds": 693.3143105506897
+    },
+    {
+      "scenario": "r0.6_tw1_ex1.25",
+      "seconds": 624.7913868427277
+    },
+    {
+      "scenario": "r0.6_tw1_ex1.5",
+      "seconds": 710.0433015823364
+    },
+    {
+      "scenario": "r0.3_tw0.75_ex1",
+      "seconds": 1925.4839651584625
+    },
+    {
+      "scenario": "r0.3_tw1.25_ex1",
+      "seconds": 2166.9450631141663
+    },
+    {
+      "scenario": "r0.9_tw0.75_ex1",
+      "seconds": 285.5719187259674
+    },
+    {
+      "scenario": "r0.9_tw1.25_ex1",
+      "seconds": 317.77573561668396
+    }
+  ],
+  "source_sha256": {
+    "evaluate_model.py": "151277b33128a094061fb953657612a41f35518607910eabacc4b42d56bebdb1",
+    "state_mcvrptw_v2.py": "bb5668b2aa65c70558293b61fe9d596f942fd827207c023a15e8f57b00f90e96",
+    "problem_mcvrptw_v2.py": "d003d1bb87a89e414df4c5921f275f97ff5d586dbf5174140e1bc29a8033cc43",
+    "experiments/sensitivity_20261030/scenarios.py": "7b3021d0e2fe6af58fc7256e76f31df7105b768ba8f9c72d8acad2549b16259a",
+    "experiments/sensitivity_20261030/batch.py": "5ad9fe3a55ce7e597fc6b6f25582ce141bbb0e3390d459ac022b5c916896c9dc",
+    "experiments/sensitivity_20261030/test_scenarios.py": "f004c27afbaac191ba13ce4eae5bfe27a3018436a9a13bdbd307850e2a78f36e",
+    "experiments/sensitivity_20261030/evaluate.py": "3d277abd3afc4383167e9f74b9ac0b95889f9ae8d129ff9b611be5821dc06e3c"
+  },
+  "ended": 1793378154.860111
+}

@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "audit_every_cache_hit": true,
+  "seconds": 13.784563332912512,
+  "reference_seconds": 12.829064749996178,
+  "identical_actions": true,
+  "objective_error": 0.0,
+  "audit": {
+    "violations": [],
+    "completed": 23,
+    "rejected": 27,
+    "unfulfilled": 0,
+    "vehicles": 5,
+    "hard_valid": true
+  },
+  "stats": {
+    "calls": 78,
+    "candidates": 1006,
+    "certified": 911,
+    "uncertified": 95,
+    "search_nodes": 107753,
+    "verification_failures": 0,
+    "cache_hits": 41,
+    "fails_closed": 0,
+    "base_cache_hits": 0,
+    "base_cache_misses": 6310,
+    "base_cache_verified": 0
+  },
+  "source_sha256": "a87bd940d82f47d9d63f3cf4ff39fab0a11ed1d149a81a0d5c79a5bf33ab0d48",
+  "scope": "single fixed candidate, cache-only optimization; timing preliminary, not algorithm speed comparison"
+}

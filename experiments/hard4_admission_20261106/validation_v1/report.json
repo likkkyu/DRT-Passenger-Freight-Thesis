@@ -1,0 +1,186 @@
+{
+  "status": "passed",
+  "scope": "bounded constructive suffix validation; not completeness or model quality proof",
+  "rows": [
+    {
+      "case": "tight_four",
+      "audit": {
+        "violations": [],
+        "completed": 4,
+        "rejected": 0,
+        "unfulfilled": 0,
+        "vehicles": 1
+      },
+      "actions": [
+        4,
+        3,
+        2,
+        1,
+        8,
+        7,
+        6,
+        5,
+        0
+      ],
+      "stats": {
+        "calls": 9,
+        "candidates": 26,
+        "certified": 20,
+        "uncertified": 6,
+        "search_nodes": 92,
+        "verification_failures": 0,
+        "cache_hits": 7,
+        "fails_closed": 0
+      }
+    },
+    {
+      "case": "late_four",
+      "audit": {
+        "violations": [],
+        "completed": 4,
+        "rejected": 0,
+        "unfulfilled": 0,
+        "vehicles": 1
+      },
+      "actions": [
+        4,
+        3,
+        2,
+        1,
+        8,
+        7,
+        6,
+        5,
+        0
+      ],
+      "stats": {
+        "calls": 9,
+        "candidates": 26,
+        "certified": 20,
+        "uncertified": 6,
+        "search_nodes": 98,
+        "verification_failures": 0,
+        "cache_hits": 7,
+        "fails_closed": 0
+      }
+    },
+    {
+      "case": "only_three_decline",
+      "audit": {
+        "violations": [],
+        "completed": 0,
+        "rejected": 3,
+        "unfulfilled": 0,
+        "vehicles": 0
+      },
+      "actions": [
+        7,
+        7,
+        7
+      ],
+      "stats": {
+        "calls": 3,
+        "candidates": 0,
+        "certified": 0,
+        "uncertified": 0,
+        "search_nodes": 0,
+        "verification_failures": 0,
+        "cache_hits": 0,
+        "fails_closed": 0
+      }
+    },
+    {
+      "case": "two_plus_two_cannot_dispatch",
+      "audit": {
+        "violations": [],
+        "completed": 0,
+        "rejected": 4,
+        "unfulfilled": 0,
+        "vehicles": 0
+      },
+      "actions": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "stats": {
+        "calls": 4,
+        "candidates": 4,
+        "certified": 0,
+        "uncertified": 4,
+        "search_nodes": 32,
+        "verification_failures": 0,
+        "cache_hits": 0,
+        "fails_closed": 0
+      }
+    },
+    {
+      "case": "eight_two_trips",
+      "audit": {
+        "violations": [],
+        "completed": 8,
+        "rejected": 0,
+        "unfulfilled": 0,
+        "vehicles": 2
+      },
+      "actions": [
+        8,
+        7,
+        6,
+        5,
+        16,
+        15,
+        14,
+        13,
+        0,
+        4,
+        3,
+        2,
+        1,
+        12,
+        11,
+        10,
+        9,
+        0
+      ],
+      "stats": {
+        "calls": 18,
+        "candidates": 56,
+        "certified": 44,
+        "uncertified": 12,
+        "search_nodes": 222,
+        "verification_failures": 0,
+        "cache_hits": 14,
+        "fails_closed": 0
+      }
+    },
+    {
+      "case": "capacity_impossible",
+      "audit": {
+        "violations": [],
+        "completed": 0,
+        "rejected": 4,
+        "unfulfilled": 0,
+        "vehicles": 0
+      },
+      "actions": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "stats": {
+        "calls": 4,
+        "candidates": 0,
+        "certified": 0,
+        "uncertified": 0,
+        "search_nodes": 0,
+        "verification_failures": 0,
+        "cache_hits": 0,
+        "fails_closed": 0
+      }
+    }
+  ],
+  "mixed_rows_initial_dispatch_certified": true
+}

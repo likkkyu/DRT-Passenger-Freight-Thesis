@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "identity_fields": [
+    "loc",
+    "depot",
+    "node_type",
+    "demand_passenger",
+    "demand_cargo"
+  ],
+  "confirmation_unique": 32,
+  "overlap_with_known_frozen_sets": {
+    "development": 0,
+    "reference": 0,
+    "smoke": 0,
+    "window_low": 0,
+    "window_high": 0
+  },
+  "paired_window_base_orders_equal": true,
+  "source_sha256": {
+    "confirmation": "ac16cb998c5f294e840d19122795657887b3c1ada49d41d397207b6027766a81",
+    "development": "30600463ef15a97b2c32ef71e724e8c99c01770cc0c56547d0cf328620a6b2f0",
+    "reference": "509d9439c5fbb8101cfe53713e1dadbb354f199c7a73bf37e593c1bb33ce3656",
+    "smoke": "c24dc68a205650982a25d40b231bb08434d03d39c492052d6a52e4ba04f95645",
+    "window_low": "1a1599563f11c02662b8fcb5e048f286114d5727eb6a5613cd14cb201d40ab93",
+    "window_high": "955414fb5cf9be06505070247f885b2a300865fc04eec7eeda1e845bf7d867c2"
+  },
+  "scope": "known local frozen sets only; no claim of exhaustive comparison to all historical/on-the-fly training examples"
+}

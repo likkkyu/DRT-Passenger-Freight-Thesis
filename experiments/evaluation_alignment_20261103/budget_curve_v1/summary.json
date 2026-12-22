@@ -1,0 +1,140 @@
+{
+  "scope": "development budget diagnosis only; same two previously inspected instances; not final paper benchmark",
+  "counts": {
+    "candidate_evaluations": 8000,
+    "hard_failures": 0,
+    "residual_cases": 0,
+    "dispatch_shortfall_cases": 4618
+  },
+  "runs": [
+    {
+      "instance": 0,
+      "search_seed": 1234,
+      "method": "sa_fixed_objective",
+      "last_objective_improvement_evaluation": 552,
+      "improvement_100_to_300": 3449.896484375,
+      "improvement_300_to_1000": 2874.660400390625,
+      "completed_gain_100_to_1000": 11,
+      "elapsed_seconds": 240.31265662505757,
+      "unique_actions": 593
+    },
+    {
+      "instance": 0,
+      "search_seed": 1234,
+      "method": "ga_objective",
+      "last_objective_improvement_evaluation": 507,
+      "improvement_100_to_300": 0.0,
+      "improvement_300_to_1000": 574.99462890625,
+      "completed_gain_100_to_1000": 1,
+      "elapsed_seconds": 273.8909262920497,
+      "unique_actions": 135
+    },
+    {
+      "instance": 0,
+      "search_seed": 4321,
+      "method": "sa_fixed_objective",
+      "last_objective_improvement_evaluation": 674,
+      "improvement_100_to_300": 4023.921875,
+      "improvement_300_to_1000": 1724.718505859375,
+      "completed_gain_100_to_1000": 10,
+      "elapsed_seconds": 230.3253031669883,
+      "unique_actions": 693
+    },
+    {
+      "instance": 0,
+      "search_seed": 4321,
+      "method": "ga_objective",
+      "last_objective_improvement_evaluation": 377,
+      "improvement_100_to_300": 4024.57958984375,
+      "improvement_300_to_1000": 0.015625,
+      "completed_gain_100_to_1000": 7,
+      "elapsed_seconds": 287.40390670800116,
+      "unique_actions": 171
+    },
+    {
+      "instance": 1,
+      "search_seed": 1234,
+      "method": "sa_fixed_objective",
+      "last_objective_improvement_evaluation": 886,
+      "improvement_100_to_300": 6898.7587890625,
+      "improvement_300_to_1000": 2874.486572265625,
+      "completed_gain_100_to_1000": 17,
+      "elapsed_seconds": 243.42853304196615,
+      "unique_actions": 505
+    },
+    {
+      "instance": 1,
+      "search_seed": 1234,
+      "method": "ga_objective",
+      "last_objective_improvement_evaluation": 737,
+      "improvement_100_to_300": 4024.5751953125,
+      "improvement_300_to_1000": 575.0234375,
+      "completed_gain_100_to_1000": 8,
+      "elapsed_seconds": 280.07804070797283,
+      "unique_actions": 139
+    },
+    {
+      "instance": 1,
+      "search_seed": 4321,
+      "method": "sa_fixed_objective",
+      "last_objective_improvement_evaluation": 951,
+      "improvement_100_to_300": 10348.39306640625,
+      "improvement_300_to_1000": 574.94580078125,
+      "completed_gain_100_to_1000": 19,
+      "elapsed_seconds": 241.55664462491404,
+      "unique_actions": 564
+    },
+    {
+      "instance": 1,
+      "search_seed": 4321,
+      "method": "ga_objective",
+      "last_objective_improvement_evaluation": 547,
+      "improvement_100_to_300": 1724.59912109375,
+      "improvement_300_to_1000": 0.48779296875,
+      "completed_gain_100_to_1000": 3,
+      "elapsed_seconds": 261.54120679199696,
+      "unique_actions": 152
+    }
+  ],
+  "method_summaries": {
+    "sa_fixed_objective": {
+      "budgets": {
+        "100": {
+          "mean_service_rate": 0.595,
+          "mean_objective": 11646.21484375
+        },
+        "300": {
+          "mean_service_rate": 0.8099999999999999,
+          "mean_objective": 5465.9722900390625
+        },
+        "1000": {
+          "mean_service_rate": 0.88,
+          "mean_objective": 3453.7694702148438
+        }
+      },
+      "runs_improving_after_300_by_more_than_002": 4,
+      "runs_with_final_improvement_after_900": 1,
+      "median_seconds_per_1000": 240.9346506249858
+    },
+    "ga_objective": {
+      "budgets": {
+        "100": {
+          "mean_service_rate": 0.675,
+          "mean_objective": 9346.998046875
+        },
+        "300": {
+          "mean_service_rate": 0.76,
+          "mean_objective": 6903.5595703125
+        },
+        "1000": {
+          "mean_service_rate": 0.77,
+          "mean_objective": 6615.92919921875
+        }
+      },
+      "runs_improving_after_300_by_more_than_002": 3,
+      "runs_with_final_improvement_after_900": 0,
+      "median_seconds_per_1000": 276.98448350001127
+    }
+  },
+  "total_wall_seconds": 555.4327523750253
+}

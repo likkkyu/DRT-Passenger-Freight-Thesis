@@ -1,0 +1,45 @@
+{
+  "pilot": true,
+  "scope": "aggregate-calibrated fixed-speed real-road semi-synthetic dynamic transfer",
+  "input_sha256": "335083a6d6ee406a580d0a2d7768e36f2d8eb5fa8b17279f2f39d18daca7ebd7",
+  "indices": [
+    0,
+    1
+  ],
+  "excluded_development": [],
+  "cap": 5,
+  "dynamic_share": 0.5,
+  "answer_window": 45.0,
+  "release_lead_minutes": [
+    60,
+    150
+  ],
+  "turnaround": 5.0,
+  "admission": "hold_50",
+  "policies": [
+    [
+      "D0",
+      "locked",
+      1
+    ],
+    [
+      "D1-SP",
+      "insertion",
+      1
+    ],
+    [
+      "D2-MP",
+      "resequence",
+      4
+    ]
+  ],
+  "source_sha256": {
+    "thesis_research_20261107/run_shenzhen_calibrated_dynamic.py": "86dffdee92a08186271dffb93da5aa024208b7e73dbf8e006bd91a9617d54e3f",
+    "thesis_research_20261107/dynamic_pilot.py": "eef93d25f80a2e9c08b1989cf769568a2806626a4440fc21492bd136d14acf6b",
+    "thesis_research_20261107/dynamic_events.py": "a51dded4e0bfd0141e80a46cfdf28452cb848fd16465abd5658126dbd56a79f2",
+    "thesis_research_20261107/dynamic_suffix.py": "ed38867a14ba6eff0afa582d5a8c467e02d366aca5d9fc48fb399cf0e2a7fad4",
+    "thesis_research_20261107/audit_dynamic_events.py": "d7aed663d98e8032cd3f58eecb724a76779fd3783a56b7ead1e68a6b81c03236",
+    "experiments/shenzhen_real_road_20261112/road_route_engine.py": "c2b56d41fa5c1a410d36102096ba6cef2f70e1a1a5b67a70e914bc5060511a05",
+    "experiments/audit_v2_20261126/validated_audit.py": "9c5e25c345c8ed95269b7e74285710da743bb77ae350224a3af2fab9088d489e"
+  }
+}

@@ -1,0 +1,708 @@
+{
+  "status": "completed",
+  "scope": "same-instance passenger-only plus cargo-only counterfactual on frozen Shenzhen road test",
+  "interpretation": "scenario analysis, not observed fleet operation",
+  "test_pool_sha256": "600e11131f8de7c0c3d6a356c6ff5438e59075e1955dc23884a76ab188ca7711",
+  "test_manifest_sha256": "27fa3c0339a9ac39decd1f3f96910e9a17c7dd052c937512d86060ed7d8debdf",
+  "model_lock_sha256": "32c815445a9de1697aa159d83c4190edd0cbb677bab4082097cc732736bac62e",
+  "plan_sha256": "5999809e7d54952fd5e2b40fa55f31d161c4f5e2a8c8161c56efc0a36208f06b",
+  "lns_seconds_per_subproblem": 0.1,
+  "total_lns_seconds_per_separated_instance": 0.2,
+  "lns_seed": 1234,
+  "hard_four_applied_to_both_subproblems": true,
+  "energy_model": {
+    "matched_electric_counterfactual": true,
+    "energy_base_kwh_per_km": 0.18,
+    "weight_reference_kg": 10000.0,
+    "note": "Cargo-vehicle intensity sensitivity is postprocessed on fixed routes."
+  },
+  "source_sha256": {
+    "experiments/shenzhen_low_carbon_20261119/run_counterfactual.py": "7513f689a560c11bc6998cb0507eecca6e4146dee81614a9106d91b1112f9d0f",
+    "experiments/shenzhen_real_road_20261112/road_route_engine.py": "c2b56d41fa5c1a410d36102096ba6cef2f70e1a1a5b67a70e914bc5060511a05",
+    "experiments/shenzhen_real_road_20261112/road_audit.py": "a6437f41d8b1ea1d7a18b987c68af8571f0e74833b82b329d11d42b89f427cf1",
+    "experiments/shenzhen_real_road_20261112/greedy_hard4.py": "016c183c881d148907d748ed41228295002890a3644c5ed9cdc5e834efad3c1c",
+    "experiments/hard4_lns_20261106/search.py": "ae50a644aba55b0b9d78a790ec6cbd9cef5d9f0226171e62636c9c4b427a75a7"
+  },
+  "rows": [
+    {
+      "test_index": 0,
+      "passenger_orders": 26,
+      "cargo_orders": 24,
+      "passenger_only": {
+        "orders": 26,
+        "vehicle_limit": 5,
+        "insertion": {
+          "cost": {
+            "objective": 1151.701530734005,
+            "raw_cost": 1266.4258628689201,
+            "energy": 36.425862868920134,
+            "distance": 199.646882802248,
+            "passenger_delay_cost": 0.0,
+            "cargo_delay_cost": 0.0,
+            "vehicle_cost": 80.0,
+            "reject_penalty": 1150.0,
+            "completed": 24,
+            "vehicles": 4
+          },
+          "audit": {
+            "valid": true,
+            "violations": [],
+            "completed": 24,
+            "vehicles": 4,
+            "minimum_completed_per_trip": 5
+          },
+          "seconds": 0.02447658299934119
+        },
+        "lns": {
+          "cost": {
+            "objective": 576.713668191181,
+            "raw_cost": 692.6266246066897,
+            "energy": 37.626624606689674,
+            "distance": 206.01978209614754,
+            "passenger_delay_cost": 0.0,
+            "cargo_delay_cost": 0.0,
+            "vehicle_cost": 80.0,
+            "reject_penalty": 575.0,
+            "completed": 25,
+            "vehicles": 4
+          },
+          "audit": {
+            "valid": true,
+            "violations": [],
+            "completed": 25,
+            "vehicles": 4,
+            "minimum_completed_per_trip": 5
+          },
+          "routes": [
+            [
+              11,
+              9,
+              35,
+              8,
+              37,
+              19,
+              15,
+              12,
+              34,
+              45,
+              41,
+              21,
+              38,
+              3,
+              47,
+              29
+            ],
+            [
+              13,
+              39,
+              20,
+              22,
+              25,
+              46,
+              51,
+              48,
+              5,
+              31
+            ],
+            [
+              4,
+              23,
+              1,
+              30,
+              49,
+              18,
+              27,
+              44,
+              2,
+              28,
+              17,
+              43
+            ],
+            [
+              14,
+              26,
+              10,
+              40,
+              52,
+              16,
+              36,
+              42,
+              6,
+              24,
+              32,
+              50
+            ]
+          ],
+          "search_seconds": 0.10001470899442211,
+          "search_wall_seconds": 0.10003800000413321,
+          "integrated_seconds": 0.1245145830034744,
+          "iterations": 3,
+          "partial_last_iteration_discarded": true,
+          "route_evaluations": 18655
+        }
+      },
+      "cargo_only": {
+        "orders": 24,
+        "vehicle_limit": 4,
+        "insertion": {
+          "cost": {
+            "objective": 1726.8365208638716,
+            "raw_cost": 1824.2965568789818,
+            "energy": 30.185247857567628,
+            "distance": 167.62150239944458,
+            "passenger_delay_cost": 0.0,
+            "cargo_delay_cost": 9.111309021414154,
+            "vehicle_cost": 60.0,
+            "reject_penalty": 1725.0,
+            "completed": 21,
+            "vehicles": 3
+          },
+          "audit": {
+            "valid": true,
+            "violations": [],
+            "completed": 21,
+            "vehicles": 3,
+            "minimum_completed_per_trip": 6
+          },
+          "seconds": 0.028071332984836772
+        },
+        "lns": {
+          "cost": {
+            "objective": 1726.2753529171293,
+            "raw_cost": 1812.2407344039264,
+            "energy": 27.24073440392626,
+            "distance": 151.27738445997238,
+            "passenger_delay_cost": 0.0,
+            "cargo_delay_cost": 0.0,
+            "vehicle_cost": 60.0,
+            "reject_penalty": 1725.0,
+            "completed": 21,
+            "vehicles": 3
+          },
+          "audit": {
+            "valid": true,
+            "violations": [],
+            "completed": 21,
+            "vehicles": 3,
+            "minimum_completed_per_trip": 6
+          },
+          "routes": [
+            [
+              4,
+              20,
+              8,
+              19,
+              43,
+              24,
+              48,
+              44,
+              32,
+              28,
+              23,
+              47
+            ],
+            [
+              2,
+              3,
+              10,
+              1,
+              7,
+              31,
+              27,
+              18,
+              25,
+              34,
+              5,
+              26,
+              29,
+              42
+            ],
+            [
+              15,
+              39,
+              13,
+              37,
+              16,
+              9,
+              21,
+              17,
+              22,
+              40,
+              46,
+              33,
+              41,
+              45,
+              11,
+              35
+            ]
+          ],
+          "search_seconds": 0.10001716698752716,
+          "search_wall_seconds": 0.10003341600531712,
+          "integrated_seconds": 0.1281047489901539,
+          "iterations": 1,
+          "partial_last_iteration_discarded": true,
+          "route_evaluations": 16265
+        }
+      }
+    },
+    {
+      "test_index": 1,
+      "passenger_orders": 35,
+      "cargo_orders": 15,
+      "passenger_only": {
+        "orders": 35,
+        "vehicle_limit": 6,
+        "insertion": {
+          "cost": {
+            "objective": 4027.13978786669,
+            "raw_cost": 4171.806001131419,
+            "energy": 46.80600113141921,
+            "distance": 257.10619980096817,
+            "passenger_delay_cost": 0.0,
+            "cargo_delay_cost": 0.0,
+            "vehicle_cost": 100.0,
+            "reject_penalty": 4025.0,
+            "completed": 28,
+            "vehicles": 5
+          },
+          "audit": {
+            "valid": true,
+            "violations": [],
+            "completed": 28,
+            "vehicles": 5,
+            "minimum_completed_per_trip": 4
+          },
+          "seconds": 0.04156845799298026
+        },
+        "lns": {
+          "cost": {
+            "objective": 2302.538636348301,
+            "raw_cost": 2473.2874314801097,
+            "energy": 53.28743148010972,
+            "distance": 293.40471190214157,
+            "passenger_delay_cost": 0.0,
+            "cargo_delay_cost": 0.0,
+            "vehicle_cost": 120.0,
+            "reject_penalty": 2300.0,
+            "completed": 31,
+            "vehicles": 6
+          },
+          "audit": {
+            "valid": true,
+            "violations": [],
+            "completed": 31,
+            "vehicles": 6,
+            "minimum_completed_per_trip": 4
+          },
+          "routes": [
+            [
+              14,
+              49,
+              20,
+              26,
+              34,
+              55,
+              69,
+              61,
+              27,
+              62
+            ],
+            [
+              24,
+              59,
+              30,
+              13,
+              65,
+              48,
+              28,
+              25,
+              63,
+              60,
+              31,
+              6,
+              66,
+              41
+            ],
+            [
+              7,
+              2,
+              11,
+              46,
+              42,
+              37,
+              4,
+              33,
+              39,
+              68
+            ],
+            [
+              17,
+              52,
+              29,
+              35,
+              70,
+              64,
+              18,
+              19,
+              53,
+              54
+            ],
+            [
+              16,
+              10,
+              51,
+              45,
+              21,
+              56,
+              5,
+              40
+            ],
+            [
+              32,
+              67,
+              9,
+              3,
+              44,
+              23,
+              38,
+              12,
+              58,
+              47
+            ]
+          ],
+          "search_seconds": 0.10001120800734498,
+          "search_wall_seconds": 0.10002895901561715,
+          "integrated_seconds": 0.1415974170085974,
+          "iterations": 1,
+          "partial_last_iteration_discarded": true,
+          "route_evaluations": 20742
+        }
+      },
+      "cargo_only": {
+        "orders": 15,
+        "vehicle_limit": 3,
+        "insertion": {
+          "cost": {
+            "objective": 1150.8536990163072,
+            "raw_cost": 1208.5031581093028,
+            "energy": 18.503158109302838,
+            "distance": 102.74641934037209,
+            "passenger_delay_cost": 0.0,
+            "cargo_delay_cost": 0.0,
+            "vehicle_cost": 40.0,
+            "reject_penalty": 1150.0,
+            "completed": 13,
+            "vehicles": 2
+          },
+          "audit": {
+            "valid": true,
+            "violations": [],
+            "completed": 13,
+            "vehicles": 2,
+            "minimum_completed_per_trip": 6
+          },
+          "seconds": 0.010486125014722347
+        },
+        "lns": {
+          "cost": {
+            "objective": 1.2449539418292228,
+            "raw_cost": 84.23335601499934,
+            "energy": 24.23335601499934,
+            "distance": 134.57482343912125,
+            "passenger_delay_cost": 0.0,
+            "cargo_delay_cost": 0.0,
+            "vehicle_cost": 60.0,
+            "reject_penalty": 0.0,
+            "completed": 15,
+            "vehicles": 3
+          },
+          "audit": {
+            "valid": true,
+            "violations": [],
+            "completed": 15,
+            "vehicles": 3,
+            "minimum_completed_per_trip": 4
+          },
+          "routes": [
+            [
+              9,
+              14,
+              11,
+              4,
+              15,
+              19,
+              26,
+              24,
+              29,
+              30
+            ],
+            [
+              10,
+              8,
+              23,
+              1,
+              13,
+              16,
+              28,
+              25
+            ],
+            [
+              7,
+              2,
+              22,
+              6,
+              5,
+              3,
+              20,
+              17,
+              21,
+              12,
+              18,
+              27
+            ]
+          ],
+          "search_seconds": 0.10001087500131689,
+          "search_wall_seconds": 0.10002545799943618,
+          "integrated_seconds": 0.11051158301415853,
+          "iterations": 10,
+          "partial_last_iteration_discarded": true,
+          "route_evaluations": 16120
+        }
+      }
+    },
+    {
+      "test_index": 2,
+      "passenger_orders": 28,
+      "cargo_orders": 22,
+      "passenger_only": {
+        "orders": 28,
+        "vehicle_limit": 5,
+        "insertion": {
+          "cost": {
+            "objective": 2.1508116825212147,
+            "raw_cost": 147.89659004659092,
+            "energy": 47.8965900465909,
+            "distance": 263.2507296204567,
+            "passenger_delay_cost": 0.0,
+            "cargo_delay_cost": 0.0,
+            "vehicle_cost": 100.0,
+            "reject_penalty": 0.0,
+            "completed": 28,
+            "vehicles": 5
+          },
+          "audit": {
+            "valid": true,
+            "violations": [],
+            "completed": 28,
+            "vehicles": 5,
+            "minimum_completed_per_trip": 5
+          },
+          "seconds": 0.02542162500321865
+        },
+        "lns": {
+          "cost": {
+            "objective": 2.1508116825212147,
+            "raw_cost": 147.89659004659092,
+            "energy": 47.8965900465909,
+            "distance": 263.2507296204567,
+            "passenger_delay_cost": 0.0,
+            "cargo_delay_cost": 0.0,
+            "vehicle_cost": 100.0,
+            "reject_penalty": 0.0,
+            "completed": 28,
+            "vehicles": 5
+          },
+          "audit": {
+            "valid": true,
+            "violations": [],
+            "completed": 28,
+            "vehicles": 5,
+            "minimum_completed_per_trip": 5
+          },
+          "routes": [
+            [
+              17,
+              8,
+              45,
+              36,
+              12,
+              1,
+              7,
+              35,
+              40,
+              29,
+              25,
+              6,
+              34,
+              53
+            ],
+            [
+              27,
+              3,
+              31,
+              55,
+              19,
+              4,
+              32,
+              47,
+              2,
+              18,
+              30,
+              46
+            ],
+            [
+              10,
+              21,
+              49,
+              38,
+              13,
+              23,
+              51,
+              41,
+              5,
+              33
+            ],
+            [
+              9,
+              37,
+              15,
+              11,
+              39,
+              43,
+              16,
+              44,
+              20,
+              48
+            ],
+            [
+              22,
+              14,
+              50,
+              26,
+              42,
+              54,
+              28,
+              24,
+              52,
+              56
+            ]
+          ],
+          "search_seconds": 0.1000094169867225,
+          "search_wall_seconds": 0.10002474999055266,
+          "integrated_seconds": 0.12544637499377131,
+          "iterations": 3,
+          "partial_last_iteration_discarded": true,
+          "route_evaluations": 19398
+        }
+      },
+      "cargo_only": {
+        "orders": 22,
+        "vehicle_limit": 4,
+        "insertion": {
+          "cost": {
+            "objective": 1726.2794371177058,
+            "raw_cost": 1812.6447854098656,
+            "energy": 27.644785409865506,
+            "distance": 153.52271610498428,
+            "passenger_delay_cost": 0.0,
+            "cargo_delay_cost": 0.0,
+            "vehicle_cost": 60.0,
+            "reject_penalty": 1725.0,
+            "completed": 19,
+            "vehicles": 3
+          },
+          "audit": {
+            "valid": true,
+            "violations": [],
+            "completed": 19,
+            "vehicles": 3,
+            "minimum_completed_per_trip": 5
+          },
+          "seconds": 0.02361633299733512
+        },
+        "lns": {
+          "cost": {
+            "objective": 1.6497803350377251,
+            "raw_cost": 110.53354395290484,
+            "energy": 30.371564146183605,
+            "distance": 168.6764270067215,
+            "passenger_delay_cost": 0.0,
+            "cargo_delay_cost": 0.1619798067212386,
+            "vehicle_cost": 80.0,
+            "reject_penalty": 0.0,
+            "completed": 22,
+            "vehicles": 4
+          },
+          "audit": {
+            "valid": true,
+            "violations": [],
+            "completed": 22,
+            "vehicles": 4,
+            "minimum_completed_per_trip": 4
+          },
+          "routes": [
+            [
+              15,
+              21,
+              7,
+              10,
+              8,
+              32,
+              37,
+              12,
+              29,
+              4,
+              26,
+              30,
+              34,
+              43
+            ],
+            [
+              6,
+              18,
+              28,
+              40,
+              1,
+              23,
+              5,
+              27
+            ],
+            [
+              16,
+              13,
+              14,
+              9,
+              31,
+              35,
+              2,
+              36,
+              17,
+              39,
+              24,
+              20,
+              38,
+              42
+            ],
+            [
+              19,
+              41,
+              22,
+              11,
+              3,
+              25,
+              44,
+              33
+            ]
+          ],
+          "search_seconds": 0.10001249998458661,
+          "search_wall_seconds": 0.10002716700546443,
+          "integrated_seconds": 0.12364350000279956,
+          "iterations": 3,
+          "partial_last_iteration_discarded": true,
+          "route_evaluations": 15574
+        }
+      }
+    }
+  ],
+  "elapsed_seconds": 0.7668693750165403
+}

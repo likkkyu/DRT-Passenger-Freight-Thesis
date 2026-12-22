@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "seed": 314159,
+  "failures": [],
+  "checkpoint": "/root/autodl-tmp/drl_lazy_v4_transfer_formal_20261116/seed_314159/outputs/pomo_n100_optimized/model_best.pt",
+  "validation_summary": {
+    "instances": 64,
+    "mean_service_rate": 0.96859375,
+    "mean_objective": 1811.024968163284,
+    "hard_violations": 0,
+    "unfulfilled": 0,
+    "all_trips_at_least_four": true,
+    "all_objectives_finite": true,
+    "max_model_common_objective_error": 0.0001801423895813059
+  },
+  "optimizer_state_entries": 89,
+  "optimizer_step_range": [
+    64.0,
+    64.0
+  ]
+}

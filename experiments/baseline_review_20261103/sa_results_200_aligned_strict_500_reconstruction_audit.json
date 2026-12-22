@@ -1,0 +1,5724 @@
+{
+  "file": "sa_results_200_aligned_strict_500.json",
+  "samples": 500,
+  "assumed_seed": 99999,
+  "max_distance_reconstruction_error_km": 0.0001959245309990365,
+  "distance_alignment_within_0_001km": true,
+  "hard_valid_reconstructed": 500,
+  "reconstructed_unfulfilled_total": 23,
+  "saved_unfulfilled_total": 23.0,
+  "rows": [
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 273,
+          "value": 2
+        }
+      ],
+      "completed": 125,
+      "rejected": 75,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 0,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 135,
+      "rejected": 65,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 1,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 137,
+      "rejected": 63,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 2,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 134,
+      "rejected": 66,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 3,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 160,
+      "rejected": 40,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 4,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 316,
+          "value": 3
+        }
+      ],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 5,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 6,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 169,
+      "rejected": 31,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 7,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 148,
+      "rejected": 52,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 8,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 153,
+      "rejected": 47,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 9,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 283,
+          "value": 3
+        }
+      ],
+      "completed": 131,
+      "rejected": 69,
+      "unfulfilled": 0,
+      "vehicles": 21,
+      "instance_id": 10,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 275,
+          "value": 3
+        }
+      ],
+      "completed": 126,
+      "rejected": 74,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 11,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 319,
+          "value": 3
+        }
+      ],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 12,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 125,
+      "rejected": 75,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 13,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 282,
+          "value": 3
+        }
+      ],
+      "completed": 129,
+      "rejected": 71,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 14,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 132,
+      "rejected": 68,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 15,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 148,
+      "rejected": 52,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 16,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 306,
+          "value": 2
+        }
+      ],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 17,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 137,
+      "rejected": 63,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 18,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 19,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 131,
+      "rejected": 69,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 20,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 328,
+          "value": 2
+        }
+      ],
+      "completed": 151,
+      "rejected": 49,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 21,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 150,
+      "rejected": 50,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 22,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 151,
+      "rejected": 49,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 23,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 159,
+      "rejected": 41,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 24,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 128,
+      "rejected": 72,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 25,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 168,
+      "rejected": 32,
+      "unfulfilled": 0,
+      "vehicles": 32,
+      "instance_id": 26,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 302,
+          "value": 2
+        }
+      ],
+      "completed": 138,
+      "rejected": 62,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 27,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 125,
+      "rejected": 75,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 28,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 296,
+          "value": 3
+        }
+      ],
+      "completed": 136,
+      "rejected": 64,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 29,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 138,
+      "rejected": 62,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 30,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 120,
+      "rejected": 80,
+      "unfulfilled": 0,
+      "vehicles": 21,
+      "instance_id": 31,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 32,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 33,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 268,
+          "value": 3
+        }
+      ],
+      "completed": 122,
+      "rejected": 78,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 34,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 156,
+      "rejected": 44,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 35,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 36,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 37,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 116,
+      "rejected": 84,
+      "unfulfilled": 0,
+      "vehicles": 19,
+      "instance_id": 38,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 39,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 151,
+      "rejected": 49,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 40,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 41,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 271,
+          "value": 3
+        }
+      ],
+      "completed": 124,
+      "rejected": 76,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 42,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 124,
+      "rejected": 76,
+      "unfulfilled": 0,
+      "vehicles": 21,
+      "instance_id": 43,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 275,
+          "value": 2
+        }
+      ],
+      "completed": 126,
+      "rejected": 74,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 44,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 278,
+          "value": 2
+        }
+      ],
+      "completed": 127,
+      "rejected": 73,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 45,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 350,
+          "value": 3
+        }
+      ],
+      "completed": 161,
+      "rejected": 39,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 46,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 155,
+      "rejected": 45,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 47,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 153,
+      "rejected": 47,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 48,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 134,
+      "rejected": 66,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 49,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 314,
+          "value": 3
+        }
+      ],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 50,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 333,
+          "value": 3
+        }
+      ],
+      "completed": 153,
+      "rejected": 47,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 51,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 321,
+          "value": 3
+        }
+      ],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 52,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 173,
+      "rejected": 27,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 53,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 268,
+          "value": 2
+        }
+      ],
+      "completed": 123,
+      "rejected": 77,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 54,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 308,
+          "value": 2
+        }
+      ],
+      "completed": 141,
+      "rejected": 59,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 55,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 133,
+      "rejected": 67,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 56,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 133,
+      "rejected": 67,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 57,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 127,
+      "rejected": 73,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 58,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 59,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 150,
+      "rejected": 50,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 60,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 306,
+          "value": 3
+        }
+      ],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 61,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 62,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 291,
+          "value": 2
+        }
+      ],
+      "completed": 132,
+      "rejected": 68,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 63,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 134,
+      "rejected": 66,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 64,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 65,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 152,
+      "rejected": 48,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 66,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 150,
+      "rejected": 50,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 67,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 68,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 69,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 154,
+      "rejected": 46,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 70,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 154,
+      "rejected": 46,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 71,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 131,
+      "rejected": 69,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 72,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 127,
+      "rejected": 73,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 73,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 360,
+          "value": 2
+        }
+      ],
+      "completed": 165,
+      "rejected": 35,
+      "unfulfilled": 0,
+      "vehicles": 30,
+      "instance_id": 74,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 310,
+          "value": 2
+        }
+      ],
+      "completed": 142,
+      "rejected": 58,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 75,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 287,
+          "value": 3
+        }
+      ],
+      "completed": 131,
+      "rejected": 69,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 76,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 160,
+      "rejected": 40,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 77,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 293,
+          "value": 3
+        }
+      ],
+      "completed": 134,
+      "rejected": 66,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 78,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 142,
+      "rejected": 58,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 79,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 153,
+      "rejected": 47,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 80,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 81,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 269,
+          "value": 2
+        }
+      ],
+      "completed": 124,
+      "rejected": 76,
+      "unfulfilled": 0,
+      "vehicles": 21,
+      "instance_id": 82,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 284,
+          "value": 2
+        }
+      ],
+      "completed": 130,
+      "rejected": 70,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 83,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 293,
+          "value": 3
+        }
+      ],
+      "completed": 135,
+      "rejected": 65,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 84,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 254,
+          "value": 2
+        }
+      ],
+      "completed": 116,
+      "rejected": 84,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 85,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 291,
+          "value": 3
+        }
+      ],
+      "completed": 134,
+      "rejected": 66,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 86,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 167,
+      "rejected": 33,
+      "unfulfilled": 0,
+      "vehicles": 31,
+      "instance_id": 87,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 135,
+      "rejected": 65,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 88,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 136,
+      "rejected": 64,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 89,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 285,
+          "value": 2
+        }
+      ],
+      "completed": 131,
+      "rejected": 69,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 90,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 130,
+      "rejected": 70,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 91,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 260,
+          "value": 2
+        }
+      ],
+      "completed": 119,
+      "rejected": 81,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 92,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 155,
+      "rejected": 45,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 93,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 94,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 142,
+      "rejected": 58,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 95,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 270,
+          "value": 3
+        }
+      ],
+      "completed": 123,
+      "rejected": 77,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 96,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 97,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 320,
+          "value": 3
+        }
+      ],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 98,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 297,
+          "value": 3
+        }
+      ],
+      "completed": 136,
+      "rejected": 64,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 99,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 130,
+      "rejected": 70,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 100,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 141,
+      "rejected": 59,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 101,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 102,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 266,
+          "value": 3
+        }
+      ],
+      "completed": 122,
+      "rejected": 78,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 103,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 137,
+      "rejected": 63,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 104,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 138,
+      "rejected": 62,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 105,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 136,
+      "rejected": 64,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 106,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 149,
+      "rejected": 51,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 107,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 139,
+      "rejected": 61,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 108,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 141,
+      "rejected": 59,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 109,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 139,
+      "rejected": 61,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 110,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 300,
+          "value": 2
+        }
+      ],
+      "completed": 138,
+      "rejected": 62,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 111,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 323,
+          "value": 3
+        }
+      ],
+      "completed": 148,
+      "rejected": 52,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 112,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 158,
+      "rejected": 42,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 113,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 283,
+          "value": 3
+        }
+      ],
+      "completed": 130,
+      "rejected": 70,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 114,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 286,
+          "value": 2
+        }
+      ],
+      "completed": 131,
+      "rejected": 69,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 115,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 148,
+      "rejected": 52,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 116,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 293,
+          "value": 3
+        }
+      ],
+      "completed": 135,
+      "rejected": 65,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 117,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 324,
+          "value": 3
+        }
+      ],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 30,
+      "instance_id": 118,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 286,
+          "value": 2
+        }
+      ],
+      "completed": 131,
+      "rejected": 69,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 119,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 157,
+      "rejected": 43,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 120,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 149,
+      "rejected": 51,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 121,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 307,
+          "value": 2
+        }
+      ],
+      "completed": 141,
+      "rejected": 59,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 122,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 151,
+      "rejected": 49,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 123,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 141,
+      "rejected": 59,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 124,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 125,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 126,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 316,
+          "value": 2
+        }
+      ],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 127,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 325,
+          "value": 3
+        }
+      ],
+      "completed": 149,
+      "rejected": 51,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 128,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 295,
+          "value": 2
+        }
+      ],
+      "completed": 135,
+      "rejected": 65,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 129,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 284,
+          "value": 2
+        }
+      ],
+      "completed": 130,
+      "rejected": 70,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 130,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 347,
+          "value": 2
+        }
+      ],
+      "completed": 159,
+      "rejected": 41,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 131,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 139,
+      "rejected": 61,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 132,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 302,
+          "value": 2
+        }
+      ],
+      "completed": 139,
+      "rejected": 61,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 133,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 282,
+          "value": 3
+        }
+      ],
+      "completed": 130,
+      "rejected": 70,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 134,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 135,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 136,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 158,
+      "rejected": 42,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 137,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 148,
+      "rejected": 52,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 138,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 121,
+      "rejected": 79,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 139,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 282,
+          "value": 2
+        }
+      ],
+      "completed": 130,
+      "rejected": 70,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 140,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 138,
+      "rejected": 62,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 141,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 148,
+      "rejected": 52,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 142,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 143,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 144,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 160,
+      "rejected": 40,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 145,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 257,
+          "value": 3
+        }
+      ],
+      "completed": 118,
+      "rejected": 82,
+      "unfulfilled": 0,
+      "vehicles": 21,
+      "instance_id": 146,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 282,
+          "value": 2
+        }
+      ],
+      "completed": 129,
+      "rejected": 71,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 147,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 149,
+      "rejected": 51,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 148,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 151,
+      "rejected": 49,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 149,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 153,
+      "rejected": 47,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 150,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 274,
+          "value": 2
+        }
+      ],
+      "completed": 125,
+      "rejected": 75,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 151,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 122,
+      "rejected": 78,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 152,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 111,
+      "rejected": 89,
+      "unfulfilled": 0,
+      "vehicles": 21,
+      "instance_id": 153,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 142,
+      "rejected": 58,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 154,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 308,
+          "value": 3
+        }
+      ],
+      "completed": 142,
+      "rejected": 58,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 155,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 292,
+          "value": 2
+        }
+      ],
+      "completed": 135,
+      "rejected": 65,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 156,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 153,
+      "rejected": 47,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 157,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 319,
+          "value": 3
+        }
+      ],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 158,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 141,
+      "rejected": 59,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 159,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 138,
+      "rejected": 62,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 160,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 161,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 148,
+      "rejected": 52,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 162,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 154,
+      "rejected": 46,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 163,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 164,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 135,
+      "rejected": 65,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 165,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 151,
+      "rejected": 49,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 166,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 148,
+      "rejected": 52,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 167,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 168,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 296,
+          "value": 3
+        }
+      ],
+      "completed": 136,
+      "rejected": 64,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 169,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 142,
+      "rejected": 58,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 170,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 171,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 150,
+      "rejected": 50,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 172,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 150,
+      "rejected": 50,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 173,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 163,
+      "rejected": 37,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 174,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 175,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 294,
+          "value": 3
+        }
+      ],
+      "completed": 135,
+      "rejected": 65,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 176,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 177,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 178,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 179,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 153,
+      "rejected": 47,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 180,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 269,
+          "value": 3
+        }
+      ],
+      "completed": 123,
+      "rejected": 77,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 181,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 328,
+          "value": 3
+        }
+      ],
+      "completed": 151,
+      "rejected": 49,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 182,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 125,
+      "rejected": 75,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 183,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 157,
+      "rejected": 43,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 184,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 185,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 302,
+          "value": 3
+        }
+      ],
+      "completed": 138,
+      "rejected": 62,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 186,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 277,
+          "value": 2
+        }
+      ],
+      "completed": 128,
+      "rejected": 72,
+      "unfulfilled": 0,
+      "vehicles": 21,
+      "instance_id": 187,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 323,
+          "value": 2
+        }
+      ],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 188,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 329,
+          "value": 2
+        }
+      ],
+      "completed": 151,
+      "rejected": 49,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 189,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 113,
+      "rejected": 87,
+      "unfulfilled": 0,
+      "vehicles": 19,
+      "instance_id": 190,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 162,
+      "rejected": 38,
+      "unfulfilled": 0,
+      "vehicles": 30,
+      "instance_id": 191,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 292,
+          "value": 2
+        }
+      ],
+      "completed": 134,
+      "rejected": 66,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 192,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 319,
+          "value": 3
+        }
+      ],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 193,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 335,
+          "value": 3
+        }
+      ],
+      "completed": 154,
+      "rejected": 46,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 194,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 283,
+          "value": 3
+        }
+      ],
+      "completed": 130,
+      "rejected": 70,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 195,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 272,
+          "value": 2
+        }
+      ],
+      "completed": 124,
+      "rejected": 76,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 196,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 156,
+      "rejected": 44,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 197,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 301,
+          "value": 3
+        }
+      ],
+      "completed": 138,
+      "rejected": 62,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 198,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 199,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 325,
+          "value": 3
+        }
+      ],
+      "completed": 150,
+      "rejected": 50,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 200,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 317,
+          "value": 3
+        }
+      ],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 201,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 332,
+          "value": 3
+        }
+      ],
+      "completed": 151,
+      "rejected": 49,
+      "unfulfilled": 0,
+      "vehicles": 30,
+      "instance_id": 202,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 203,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 115,
+      "rejected": 85,
+      "unfulfilled": 0,
+      "vehicles": 20,
+      "instance_id": 204,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 130,
+      "rejected": 70,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 205,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 268,
+          "value": 2
+        }
+      ],
+      "completed": 123,
+      "rejected": 77,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 206,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 207,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 296,
+          "value": 3
+        }
+      ],
+      "completed": 137,
+      "rejected": 63,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 208,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 153,
+      "rejected": 47,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 209,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 155,
+      "rejected": 45,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 210,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 329,
+          "value": 3
+        }
+      ],
+      "completed": 150,
+      "rejected": 50,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 211,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 149,
+      "rejected": 51,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 212,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 284,
+          "value": 2
+        }
+      ],
+      "completed": 131,
+      "rejected": 69,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 213,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 214,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 163,
+      "rejected": 37,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 215,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 240,
+          "value": 2
+        }
+      ],
+      "completed": 110,
+      "rejected": 90,
+      "unfulfilled": 0,
+      "vehicles": 20,
+      "instance_id": 216,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 139,
+      "rejected": 61,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 217,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 129,
+      "rejected": 71,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 218,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 312,
+          "value": 3
+        }
+      ],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 219,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 109,
+      "rejected": 91,
+      "unfulfilled": 0,
+      "vehicles": 21,
+      "instance_id": 220,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 303,
+          "value": 3
+        }
+      ],
+      "completed": 139,
+      "rejected": 61,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 221,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 289,
+          "value": 2
+        }
+      ],
+      "completed": 132,
+      "rejected": 68,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 222,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 142,
+      "rejected": 58,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 223,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 311,
+          "value": 2
+        }
+      ],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 224,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 225,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 268,
+          "value": 3
+        }
+      ],
+      "completed": 124,
+      "rejected": 76,
+      "unfulfilled": 0,
+      "vehicles": 20,
+      "instance_id": 226,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 227,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 228,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 159,
+      "rejected": 41,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 229,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 159,
+      "rejected": 41,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 230,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 122,
+      "rejected": 78,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 231,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 158,
+      "rejected": 42,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 232,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 153,
+      "rejected": 47,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 233,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 290,
+          "value": 2
+        }
+      ],
+      "completed": 133,
+      "rejected": 67,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 234,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 153,
+      "rejected": 47,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 235,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 266,
+          "value": 2
+        }
+      ],
+      "completed": 122,
+      "rejected": 78,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 236,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 131,
+      "rejected": 69,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 237,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 281,
+          "value": 3
+        }
+      ],
+      "completed": 130,
+      "rejected": 70,
+      "unfulfilled": 0,
+      "vehicles": 21,
+      "instance_id": 238,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 157,
+      "rejected": 43,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 239,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 151,
+      "rejected": 49,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 240,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 149,
+      "rejected": 51,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 241,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 150,
+      "rejected": 50,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 242,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 128,
+      "rejected": 72,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 243,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 131,
+      "rejected": 69,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 244,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 157,
+      "rejected": 43,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 245,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 305,
+          "value": 3
+        }
+      ],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 246,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 247,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 154,
+      "rejected": 46,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 248,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 128,
+      "rejected": 72,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 249,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 138,
+      "rejected": 62,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 250,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 160,
+      "rejected": 40,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 251,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 319,
+          "value": 2
+        }
+      ],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 252,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 125,
+      "rejected": 75,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 253,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 133,
+      "rejected": 67,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 254,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 153,
+      "rejected": 47,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 255,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 281,
+          "value": 3
+        }
+      ],
+      "completed": 129,
+      "rejected": 71,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 256,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 152,
+      "rejected": 48,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 257,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 260,
+          "value": 3
+        }
+      ],
+      "completed": 119,
+      "rejected": 81,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 258,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 116,
+      "rejected": 84,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 259,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 319,
+          "value": 3
+        }
+      ],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 260,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 166,
+      "rejected": 34,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 261,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 152,
+      "rejected": 48,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 262,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 271,
+          "value": 2
+        }
+      ],
+      "completed": 124,
+      "rejected": 76,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 263,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 320,
+          "value": 2
+        }
+      ],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 264,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 310,
+          "value": 2
+        }
+      ],
+      "completed": 142,
+      "rejected": 58,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 265,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 161,
+      "rejected": 39,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 266,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 267,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 148,
+      "rejected": 42,
+      "unfulfilled": 10,
+      "vehicles": 27,
+      "instance_id": 268,
+      "saved_unfulfilled": 10.0
+    },
+    {
+      "violations": [],
+      "completed": 150,
+      "rejected": 50,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 269,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 270,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 271,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 148,
+      "rejected": 52,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 272,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 148,
+      "rejected": 52,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 273,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 136,
+      "rejected": 64,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 274,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 256,
+          "value": 3
+        }
+      ],
+      "completed": 117,
+      "rejected": 83,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 275,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 301,
+          "value": 3
+        }
+      ],
+      "completed": 138,
+      "rejected": 62,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 276,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 278,
+          "value": 3
+        }
+      ],
+      "completed": 128,
+      "rejected": 72,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 277,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 124,
+      "rejected": 76,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 278,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 313,
+          "value": 3
+        }
+      ],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 279,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 300,
+          "value": 2
+        }
+      ],
+      "completed": 138,
+      "rejected": 62,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 280,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 281,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 310,
+          "value": 2
+        }
+      ],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 282,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 120,
+      "rejected": 80,
+      "unfulfilled": 0,
+      "vehicles": 20,
+      "instance_id": 283,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 137,
+      "rejected": 63,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 284,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 263,
+          "value": 2
+        }
+      ],
+      "completed": 121,
+      "rejected": 79,
+      "unfulfilled": 0,
+      "vehicles": 21,
+      "instance_id": 285,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 255,
+          "value": 3
+        }
+      ],
+      "completed": 116,
+      "rejected": 84,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 286,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 287,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 288,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 309,
+          "value": 2
+        }
+      ],
+      "completed": 142,
+      "rejected": 58,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 289,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 149,
+      "rejected": 51,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 290,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 133,
+      "rejected": 67,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 291,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 159,
+      "rejected": 41,
+      "unfulfilled": 0,
+      "vehicles": 31,
+      "instance_id": 292,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 325,
+          "value": 2
+        }
+      ],
+      "completed": 149,
+      "rejected": 51,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 293,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 294,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 159,
+      "rejected": 41,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 295,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 331,
+          "value": 3
+        }
+      ],
+      "completed": 152,
+      "rejected": 48,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 296,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 133,
+      "rejected": 67,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 297,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 269,
+          "value": 2
+        }
+      ],
+      "completed": 123,
+      "rejected": 77,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 298,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 137,
+      "rejected": 63,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 299,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 307,
+          "value": 3
+        }
+      ],
+      "completed": 141,
+      "rejected": 59,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 300,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 153,
+      "rejected": 47,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 301,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 302,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 261,
+          "value": 2
+        }
+      ],
+      "completed": 119,
+      "rejected": 81,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 303,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 355,
+          "value": 2
+        }
+      ],
+      "completed": 163,
+      "rejected": 37,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 304,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 129,
+      "rejected": 71,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 305,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 306,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 307,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 160,
+      "rejected": 40,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 308,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 312,
+          "value": 2
+        }
+      ],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 309,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 141,
+      "rejected": 59,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 310,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 319,
+          "value": 2
+        }
+      ],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 311,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 299,
+          "value": 3
+        }
+      ],
+      "completed": 137,
+      "rejected": 63,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 312,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 157,
+      "rejected": 43,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 313,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 150,
+      "rejected": 50,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 314,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 317,
+          "value": 2
+        }
+      ],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 315,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 314,
+          "value": 2
+        }
+      ],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 316,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 260,
+          "value": 3
+        }
+      ],
+      "completed": 119,
+      "rejected": 81,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 317,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 280,
+          "value": 3
+        }
+      ],
+      "completed": 129,
+      "rejected": 71,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 318,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 149,
+      "rejected": 51,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 319,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 142,
+      "rejected": 58,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 320,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 321,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 114,
+      "rejected": 86,
+      "unfulfilled": 0,
+      "vehicles": 21,
+      "instance_id": 322,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 293,
+          "value": 2
+        }
+      ],
+      "completed": 134,
+      "rejected": 66,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 323,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 313,
+          "value": 3
+        }
+      ],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 324,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 325,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 302,
+          "value": 2
+        }
+      ],
+      "completed": 139,
+      "rejected": 61,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 326,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 311,
+          "value": 3
+        }
+      ],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 327,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 284,
+          "value": 3
+        }
+      ],
+      "completed": 130,
+      "rejected": 70,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 328,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 313,
+          "value": 3
+        }
+      ],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 329,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 330,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 322,
+          "value": 3
+        }
+      ],
+      "completed": 148,
+      "rejected": 52,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 331,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 130,
+      "rejected": 70,
+      "unfulfilled": 0,
+      "vehicles": 21,
+      "instance_id": 332,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 132,
+      "rejected": 68,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 333,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 138,
+      "rejected": 62,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 334,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 313,
+          "value": 2
+        }
+      ],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 335,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 336,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 155,
+      "rejected": 45,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 337,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 268,
+          "value": 2
+        }
+      ],
+      "completed": 123,
+      "rejected": 77,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 338,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 149,
+      "rejected": 51,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 339,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 141,
+      "rejected": 59,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 340,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 342,
+          "value": 2
+        }
+      ],
+      "completed": 157,
+      "rejected": 43,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 341,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 273,
+          "value": 3
+        }
+      ],
+      "completed": 125,
+      "rejected": 75,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 342,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 291,
+          "value": 3
+        }
+      ],
+      "completed": 134,
+      "rejected": 66,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 343,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 312,
+          "value": 3
+        }
+      ],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 344,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 151,
+      "rejected": 49,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 345,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 154,
+      "rejected": 46,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 346,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 155,
+      "rejected": 45,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 347,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 326,
+          "value": 3
+        }
+      ],
+      "completed": 149,
+      "rejected": 51,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 348,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 163,
+      "rejected": 37,
+      "unfulfilled": 0,
+      "vehicles": 30,
+      "instance_id": 349,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 306,
+          "value": 3
+        }
+      ],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 350,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 333,
+          "value": 3
+        }
+      ],
+      "completed": 154,
+      "rejected": 46,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 351,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 310,
+          "value": 2
+        }
+      ],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 352,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 266,
+          "value": 3
+        }
+      ],
+      "completed": 122,
+      "rejected": 78,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 353,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 137,
+      "rejected": 63,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 354,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 152,
+      "rejected": 48,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 355,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 302,
+          "value": 3
+        }
+      ],
+      "completed": 138,
+      "rejected": 62,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 356,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 316,
+          "value": 3
+        }
+      ],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 357,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 134,
+      "rejected": 66,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 358,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 359,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 356,
+          "value": 2
+        }
+      ],
+      "completed": 163,
+      "rejected": 37,
+      "unfulfilled": 0,
+      "vehicles": 30,
+      "instance_id": 360,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 320,
+          "value": 3
+        }
+      ],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 361,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 127,
+      "rejected": 73,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 362,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 127,
+      "rejected": 73,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 363,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 112,
+      "rejected": 88,
+      "unfulfilled": 0,
+      "vehicles": 20,
+      "instance_id": 364,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 287,
+          "value": 3
+        }
+      ],
+      "completed": 132,
+      "rejected": 68,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 365,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 366,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 136,
+      "rejected": 64,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 367,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 159,
+      "rejected": 41,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 368,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 327,
+          "value": 3
+        }
+      ],
+      "completed": 150,
+      "rejected": 50,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 369,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 311,
+          "value": 3
+        }
+      ],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 370,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 136,
+      "rejected": 64,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 371,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 155,
+      "rejected": 45,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 372,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 156,
+      "rejected": 44,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 373,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 374,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 309,
+          "value": 3
+        }
+      ],
+      "completed": 142,
+      "rejected": 58,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 375,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 300,
+          "value": 2
+        }
+      ],
+      "completed": 137,
+      "rejected": 63,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 376,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 305,
+          "value": 3
+        }
+      ],
+      "completed": 141,
+      "rejected": 59,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 377,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 303,
+          "value": 2
+        }
+      ],
+      "completed": 139,
+      "rejected": 61,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 378,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 302,
+          "value": 2
+        }
+      ],
+      "completed": 138,
+      "rejected": 62,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 379,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 280,
+          "value": 2
+        }
+      ],
+      "completed": 128,
+      "rejected": 72,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 380,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 260,
+          "value": 3
+        }
+      ],
+      "completed": 119,
+      "rejected": 81,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 381,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 339,
+          "value": 2
+        }
+      ],
+      "completed": 155,
+      "rejected": 45,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 382,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 383,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 384,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 125,
+      "rejected": 75,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 385,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 155,
+      "rejected": 45,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 386,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 132,
+      "rejected": 68,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 387,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 149,
+      "rejected": 51,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 388,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 131,
+      "rejected": 69,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 389,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 130,
+      "rejected": 70,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 390,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 298,
+          "value": 3
+        }
+      ],
+      "completed": 137,
+      "rejected": 63,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 391,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 155,
+      "rejected": 45,
+      "unfulfilled": 0,
+      "vehicles": 30,
+      "instance_id": 392,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 126,
+      "rejected": 74,
+      "unfulfilled": 0,
+      "vehicles": 21,
+      "instance_id": 393,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 310,
+          "value": 3
+        }
+      ],
+      "completed": 141,
+      "rejected": 59,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 394,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 133,
+      "rejected": 67,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 395,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 311,
+          "value": 3
+        }
+      ],
+      "completed": 142,
+      "rejected": 58,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 396,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 311,
+          "value": 2
+        }
+      ],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 397,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 138,
+      "rejected": 62,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 398,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 138,
+      "rejected": 62,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 399,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 302,
+          "value": 3
+        }
+      ],
+      "completed": 139,
+      "rejected": 61,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 400,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 148,
+      "rejected": 52,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 401,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 125,
+      "rejected": 75,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 402,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 297,
+          "value": 2
+        }
+      ],
+      "completed": 136,
+      "rejected": 64,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 403,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 279,
+          "value": 3
+        }
+      ],
+      "completed": 128,
+      "rejected": 72,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 404,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 298,
+          "value": 3
+        }
+      ],
+      "completed": 136,
+      "rejected": 64,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 405,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 121,
+      "rejected": 79,
+      "unfulfilled": 0,
+      "vehicles": 21,
+      "instance_id": 406,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 170,
+      "rejected": 30,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 407,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 164,
+      "rejected": 36,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 408,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 156,
+      "rejected": 44,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 409,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 308,
+          "value": 3
+        }
+      ],
+      "completed": 141,
+      "rejected": 59,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 410,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 153,
+      "rejected": 47,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 411,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 412,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 130,
+      "rejected": 70,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 413,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 337,
+          "value": 3
+        }
+      ],
+      "completed": 155,
+      "rejected": 45,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 414,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 161,
+      "rejected": 39,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 415,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 416,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 153,
+      "rejected": 47,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 417,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 343,
+          "value": 2
+        }
+      ],
+      "completed": 157,
+      "rejected": 43,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 418,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 124,
+      "rejected": 76,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 419,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 130,
+      "rejected": 70,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 420,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 421,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 354,
+          "value": 2
+        }
+      ],
+      "completed": 163,
+      "rejected": 37,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 422,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 154,
+      "rejected": 46,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 423,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 315,
+          "value": 3
+        }
+      ],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 424,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 298,
+          "value": 2
+        }
+      ],
+      "completed": 137,
+      "rejected": 63,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 425,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 301,
+          "value": 2
+        }
+      ],
+      "completed": 137,
+      "rejected": 63,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 426,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 313,
+          "value": 3
+        }
+      ],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 427,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 305,
+          "value": 3
+        }
+      ],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 428,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 429,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 319,
+          "value": 2
+        }
+      ],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 430,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 142,
+      "rejected": 58,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 431,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 293,
+          "value": 3
+        }
+      ],
+      "completed": 135,
+      "rejected": 65,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 432,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 127,
+      "rejected": 73,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 433,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 434,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 286,
+          "value": 2
+        }
+      ],
+      "completed": 131,
+      "rejected": 69,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 435,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 436,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 140,
+      "rejected": 60,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 437,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 151,
+      "rejected": 49,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 438,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 296,
+          "value": 2
+        }
+      ],
+      "completed": 135,
+      "rejected": 65,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 439,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 155,
+      "rejected": 45,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 440,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 294,
+          "value": 3
+        }
+      ],
+      "completed": 134,
+      "rejected": 66,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 441,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 326,
+          "value": 3
+        }
+      ],
+      "completed": 149,
+      "rejected": 51,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 442,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 144,
+      "rejected": 56,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 443,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 141,
+      "rejected": 59,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 444,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 145,
+      "rejected": 42,
+      "unfulfilled": 13,
+      "vehicles": 27,
+      "instance_id": 445,
+      "saved_unfulfilled": 13.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 298,
+          "value": 2
+        }
+      ],
+      "completed": 137,
+      "rejected": 63,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 446,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 306,
+          "value": 2
+        }
+      ],
+      "completed": 141,
+      "rejected": 59,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 447,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 311,
+          "value": 2
+        }
+      ],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 448,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 279,
+          "value": 3
+        }
+      ],
+      "completed": 128,
+      "rejected": 72,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 449,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 323,
+          "value": 2
+        }
+      ],
+      "completed": 148,
+      "rejected": 52,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 450,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 451,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 154,
+      "rejected": 46,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 452,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 141,
+      "rejected": 59,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 453,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 294,
+          "value": 2
+        }
+      ],
+      "completed": 135,
+      "rejected": 65,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 454,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 295,
+          "value": 3
+        }
+      ],
+      "completed": 136,
+      "rejected": 64,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 455,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 127,
+      "rejected": 73,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 456,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 332,
+          "value": 3
+        }
+      ],
+      "completed": 152,
+      "rejected": 48,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 457,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 238,
+          "value": 3
+        }
+      ],
+      "completed": 110,
+      "rejected": 90,
+      "unfulfilled": 0,
+      "vehicles": 18,
+      "instance_id": 458,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 123,
+      "rejected": 77,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 459,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 151,
+      "rejected": 49,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 460,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 319,
+          "value": 2
+        }
+      ],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 461,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 323,
+          "value": 2
+        }
+      ],
+      "completed": 148,
+      "rejected": 52,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 462,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 136,
+      "rejected": 64,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 463,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 277,
+          "value": 2
+        }
+      ],
+      "completed": 127,
+      "rejected": 73,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 464,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 465,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 155,
+      "rejected": 45,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 466,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 346,
+          "value": 3
+        }
+      ],
+      "completed": 159,
+      "rejected": 41,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 467,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 288,
+          "value": 2
+        }
+      ],
+      "completed": 132,
+      "rejected": 68,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 468,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 316,
+          "value": 3
+        }
+      ],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 469,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 268,
+          "value": 3
+        }
+      ],
+      "completed": 124,
+      "rejected": 76,
+      "unfulfilled": 0,
+      "vehicles": 20,
+      "instance_id": 470,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 330,
+          "value": 3
+        }
+      ],
+      "completed": 151,
+      "rejected": 49,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 471,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 154,
+      "rejected": 46,
+      "unfulfilled": 0,
+      "vehicles": 29,
+      "instance_id": 472,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 148,
+      "rejected": 52,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 473,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 157,
+      "rejected": 43,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 474,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 128,
+      "rejected": 72,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 475,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 289,
+          "value": 3
+        }
+      ],
+      "completed": 133,
+      "rejected": 67,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 476,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 149,
+      "rejected": 51,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 477,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 317,
+          "value": 3
+        }
+      ],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 478,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 285,
+          "value": 3
+        }
+      ],
+      "completed": 131,
+      "rejected": 69,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 479,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 287,
+          "value": 3
+        }
+      ],
+      "completed": 131,
+      "rejected": 69,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 480,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 141,
+      "rejected": 59,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 481,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 482,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 132,
+      "rejected": 68,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 483,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 149,
+      "rejected": 51,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 484,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 485,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 279,
+          "value": 2
+        }
+      ],
+      "completed": 128,
+      "rejected": 72,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 486,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 125,
+      "rejected": 75,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 487,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 157,
+      "rejected": 43,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 488,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 310,
+          "value": 3
+        }
+      ],
+      "completed": 142,
+      "rejected": 58,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 489,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 146,
+      "rejected": 54,
+      "unfulfilled": 0,
+      "vehicles": 28,
+      "instance_id": 490,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 315,
+          "value": 2
+        }
+      ],
+      "completed": 145,
+      "rejected": 55,
+      "unfulfilled": 0,
+      "vehicles": 25,
+      "instance_id": 491,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 141,
+      "rejected": 59,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 492,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 337,
+          "value": 3
+        }
+      ],
+      "completed": 155,
+      "rejected": 45,
+      "unfulfilled": 0,
+      "vehicles": 27,
+      "instance_id": 493,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 147,
+      "rejected": 53,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 494,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 149,
+      "rejected": 51,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 495,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 297,
+          "value": 2
+        }
+      ],
+      "completed": 137,
+      "rejected": 63,
+      "unfulfilled": 0,
+      "vehicles": 23,
+      "instance_id": 496,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 143,
+      "rejected": 57,
+      "unfulfilled": 0,
+      "vehicles": 26,
+      "instance_id": 497,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 129,
+      "rejected": 71,
+      "unfulfilled": 0,
+      "vehicles": 24,
+      "instance_id": 498,
+      "saved_unfulfilled": 0.0
+    },
+    {
+      "violations": [],
+      "completed": 130,
+      "rejected": 70,
+      "unfulfilled": 0,
+      "vehicles": 22,
+      "instance_id": 499,
+      "saved_unfulfilled": 0.0
+    }
+  ],
+  "limitations": [
+    "sample regenerated, original raw sample hashes absent",
+    "synthetic rejection actions moved to end; original rejected identities unavailable",
+    "depot endpoints inferred from stored route lists; original full action trace absent",
+    "not a certificate of original full decoder trace"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "status": "failed",
+  "method": "strict_insertion_plus_SCIP",
+  "graph_size": 25,
+  "start": 0,
+  "end": 1,
+  "host": "macOS-14.5-arm64-arm-64bit",
+  "scenario_sha256": "a22f1dcbdf3306286e113621e821e43d4f119b05f1786b08e78699381cb69a58",
+  "solver_seconds": 1,
+  "threads": 1,
+  "feasibility_tolerance": 0.0001,
+  "rows": [],
+  "wall_seconds": 0.4003721249900991,
+  "error": "RuntimeError(('three-way cost mismatch', {'scalar_vs_route_objective': 0.0, 'tensor_vs_route_objective': 41.454803548404016, 'tensor_vs_route_raw': 41.02985536134656}, {'objective': 1153.1205138344085, 'raw_cost': 1265.8307403417784, 'energy': 35.83074034177839, 'distance': 197.61534712518713, 'passenger_delay_cost': 0.0, 'cargo_delay_cost': 0.0, 'vehicle_cost': 80.0, 'reject_penalty': 1150.0}, {'objective': 1153.1205138344085, 'raw_cost': 1265.8307403417784, 'energy': 35.830740341778395, 'distance': 197.61534712518716, 'passenger_delay_cost': 0.0, 'cargo_delay_cost': 0.0, 'vehicle_cost': 80.0, 'reject_penalty': 1150.0, 'completed': 23, 'vehicles': 4}))",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/evaluate_scip.py\", line 17, in main\n    sample=bundle['data'][i];begin=time.monotonic();initial=sm.make_start(sample);insertion_seconds=time.monotonic()-begin;initial_checked=verify_actions(sample,initial['actions'],n,c,p)\n                                                                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/scip_multiscale_20261114/common.py\", line 109, in verify_actions\n    raise RuntimeError(('three-way cost mismatch', errors, replay, independent))\nRuntimeError: ('three-way cost mismatch', {'scalar_vs_route_objective': 0.0, 'tensor_vs_route_objective': 41.454803548404016, 'tensor_vs_route_raw': 41.02985536134656}, {'objective': 1153.1205138344085, 'raw_cost': 1265.8307403417784, 'energy': 35.83074034177839, 'distance': 197.61534712518713, 'passenger_delay_cost': 0.0, 'cargo_delay_cost': 0.0, 'vehicle_cost': 80.0, 'reject_penalty': 1150.0}, {'objective': 1153.1205138344085, 'raw_cost': 1265.8307403417784, 'energy': 35.830740341778395, 'distance': 197.61534712518716, 'passenger_delay_cost': 0.0, 'cargo_delay_cost': 0.0, 'vehicle_cost': 80.0, 'reject_penalty': 1150.0, 'completed': 23, 'vehicles': 4})\n"
+}

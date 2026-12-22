@@ -1,0 +1,296 @@
+{
+  "status": "passed",
+  "rows": [
+    {
+      "case": "under_four_all_declined",
+      "result": {
+        "solver": "SCIP",
+        "version": "9.2.1",
+        "status": "optimal",
+        "build_seconds": 0.03158025105949491,
+        "solve_seconds": 0.025893541984260082,
+        "variables": 154,
+        "constraints": 671,
+        "nodes": 1,
+        "time_limit_seconds": 20,
+        "threads": 1,
+        "seed": 1234,
+        "relative_gap_limit": 0.0,
+        "all_reject_fallback_added": true,
+        "cost_version": 4,
+        "physical_constraints": "no residual; max_open6; min_dispatch4 reported only; earliest-service deterministic timing",
+        "search_space": "physical route MILP; no neural masks or one-step viability pruning; not identical to neural construction search space",
+        "dual_bound": 1725.0,
+        "warm_start_added": false,
+        "actions": [
+          7,
+          7,
+          7
+        ],
+        "routes": [],
+        "completed": 0,
+        "rejected": 3,
+        "service_rate": 0.0,
+        "objective": 1725.0,
+        "primal_bound": 1725.0,
+        "gap": 0.0,
+        "replayed": {
+          "objective": 1725.0,
+          "raw_cost": 1725.0,
+          "energy": 0.0,
+          "distance": 0.0,
+          "passenger_delay_cost": 0.0,
+          "cargo_delay_cost": 0.0,
+          "vehicle_cost": 0.0,
+          "reject_penalty": 1725.0
+        },
+        "relative_gap_to_primal": 0.0,
+        "objective_replay_error": 0.0,
+        "min_dispatch_is_hard": true,
+        "min_dispatch": 4,
+        "completed_per_trip": []
+      },
+      "audit": {
+        "violations": [],
+        "completed": 0,
+        "rejected": 3,
+        "unfulfilled": 0,
+        "vehicles": 0
+      }
+    },
+    {
+      "case": "exact_four",
+      "result": {
+        "solver": "SCIP",
+        "version": "9.2.1",
+        "status": "optimal",
+        "build_seconds": 0.012529749888926744,
+        "solve_seconds": 1.1437505829380825,
+        "variables": 253,
+        "constraints": 1213,
+        "nodes": 633,
+        "time_limit_seconds": 20,
+        "threads": 1,
+        "seed": 1234,
+        "relative_gap_limit": 0.0,
+        "all_reject_fallback_added": true,
+        "cost_version": 4,
+        "physical_constraints": "no residual; max_open6; min_dispatch4 reported only; earliest-service deterministic timing",
+        "search_space": "physical route MILP; no neural masks or one-step viability pruning; not identical to neural construction search space",
+        "dual_bound": 0.3406126434711041,
+        "warm_start_added": false,
+        "actions": [
+          3,
+          4,
+          2,
+          1,
+          6,
+          7,
+          5,
+          8,
+          0
+        ],
+        "routes": [
+          [
+            3,
+            4,
+            2,
+            1,
+            6,
+            7,
+            5,
+            8
+          ]
+        ],
+        "completed": 4,
+        "rejected": 0,
+        "service_rate": 1.0,
+        "objective": 0.3406126434711041,
+        "primal_bound": 0.3406126434711041,
+        "gap": 0.0,
+        "replayed": {
+          "objective": 0.3406126434711698,
+          "raw_cost": 20.720144010733126,
+          "energy": 0.7201440107331275,
+          "distance": 4.000000059604645,
+          "passenger_delay_cost": 0.0,
+          "cargo_delay_cost": 0.0,
+          "vehicle_cost": 20.0,
+          "reject_penalty": 0.0
+        },
+        "relative_gap_to_primal": 0.0,
+        "objective_replay_error": 6.572520305780927e-14,
+        "min_dispatch_is_hard": true,
+        "min_dispatch": 4,
+        "completed_per_trip": [
+          4
+        ]
+      },
+      "audit": {
+        "violations": [],
+        "completed": 4,
+        "rejected": 0,
+        "unfulfilled": 0,
+        "vehicles": 1
+      }
+    },
+    {
+      "case": "four_split_incompatible_two_plus_two",
+      "result": {
+        "solver": "SCIP",
+        "version": "9.2.1",
+        "status": "optimal",
+        "build_seconds": 0.01372391707263887,
+        "solve_seconds": 1.3039712080499157,
+        "variables": 253,
+        "constraints": 1213,
+        "nodes": 916,
+        "time_limit_seconds": 20,
+        "threads": 1,
+        "seed": 1234,
+        "relative_gap_limit": 0.0,
+        "all_reject_fallback_added": true,
+        "cost_version": 4,
+        "physical_constraints": "no residual; max_open6; min_dispatch4 reported only; earliest-service deterministic timing",
+        "search_space": "physical route MILP; no neural masks or one-step viability pruning; not identical to neural construction search space",
+        "dual_bound": 2300.0,
+        "warm_start_added": false,
+        "actions": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "routes": [],
+        "completed": 0,
+        "rejected": 4,
+        "service_rate": 0.0,
+        "objective": 2300.0,
+        "primal_bound": 2300.0,
+        "gap": 0.0,
+        "replayed": {
+          "objective": 2300.0,
+          "raw_cost": 2300.0,
+          "energy": 0.0,
+          "distance": 0.0,
+          "passenger_delay_cost": 0.0,
+          "cargo_delay_cost": 0.0,
+          "vehicle_cost": 0.0,
+          "reject_penalty": 2300.0
+        },
+        "relative_gap_to_primal": 0.0,
+        "objective_replay_error": 0.0,
+        "min_dispatch_is_hard": true,
+        "min_dispatch": 4,
+        "completed_per_trip": []
+      },
+      "audit": {
+        "violations": [],
+        "completed": 0,
+        "rejected": 4,
+        "unfulfilled": 0,
+        "vehicles": 0
+      }
+    },
+    {
+      "case": "eight_two_four_order_trips",
+      "result": {
+        "solver": "SCIP",
+        "version": "9.2.1",
+        "status": "timelimit",
+        "build_seconds": 0.05584370798896998,
+        "solve_seconds": 5.000316375051625,
+        "variables": 889,
+        "constraints": 4981,
+        "nodes": 153,
+        "time_limit_seconds": 5,
+        "threads": 1,
+        "seed": 1234,
+        "relative_gap_limit": 0.0,
+        "all_reject_fallback_added": true,
+        "cost_version": 4,
+        "physical_constraints": "no residual; max_open6; min_dispatch4 reported only; earliest-service deterministic timing",
+        "search_space": "physical route MILP; no neural masks or one-step viability pruning; not identical to neural construction search space",
+        "dual_bound": 0.0,
+        "warm_start_added": true,
+        "actions": [
+          1,
+          2,
+          3,
+          4,
+          9,
+          10,
+          11,
+          12,
+          0,
+          5,
+          6,
+          7,
+          8,
+          13,
+          14,
+          15,
+          16,
+          0
+        ],
+        "routes": [
+          [
+            1,
+            2,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            5,
+            6,
+            7,
+            8,
+            13,
+            14,
+            15,
+            16
+          ]
+        ],
+        "completed": 8,
+        "rejected": 0,
+        "service_rate": 1.0,
+        "objective": 0.6812252869422082,
+        "primal_bound": 0.6812252869422082,
+        "gap": 1e+20,
+        "replayed": {
+          "objective": 0.6812252869423396,
+          "raw_cost": 41.44028802146625,
+          "energy": 1.4402880214662548,
+          "distance": 8.00000011920929,
+          "passenger_delay_cost": 0.0,
+          "cargo_delay_cost": 0.0,
+          "vehicle_cost": 40.0,
+          "reject_penalty": 0.0
+        },
+        "relative_gap_to_primal": 1.0,
+        "objective_replay_error": 1.3145040611561853e-13,
+        "min_dispatch_is_hard": true,
+        "min_dispatch": 4,
+        "completed_per_trip": [
+          4,
+          4
+        ]
+      },
+      "audit": {
+        "violations": [],
+        "completed": 8,
+        "rejected": 0,
+        "unfulfilled": 0,
+        "vehicles": 2
+      }
+    },
+    {
+      "case": "three_plus_five_forbidden",
+      "status": "infeasible"
+    }
+  ]
+}

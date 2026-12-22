@@ -1,0 +1,326 @@
+{
+  "plan": {
+    "scope": "SCIP implementation and bounded-budget pilot on previously read common test instances; not tuning or fresh confirmation",
+    "instances": [
+      0,
+      1
+    ],
+    "time_limit_per_instance_seconds": 30,
+    "threads": 1,
+    "solver_seed": 1234,
+    "profile": {
+      "graph_size": 50,
+      "energy_cost_raw": 98.93025535345078,
+      "passenger_delivery_delay_cost_raw": 576.4865581989288,
+      "cargo_delay_cost_raw": 42.86428897175938,
+      "vehicle_cost_norm": 180.0,
+      "num_samples": 256,
+      "seed": 1234,
+      "num_vehicles": 9
+    },
+    "scenario_sha256": "ac16cb998c5f294e840d19122795657887b3c1ada49d41d397207b6027766a81",
+    "no_neural_warm_start": true
+  },
+  "status": "completed",
+  "rows": [
+    {
+      "solver": "SCIP",
+      "version": "9.2.1",
+      "status": "timelimit",
+      "build_seconds": 2.2552818750264123,
+      "solve_seconds": 30.05783445807174,
+      "variables": 30651,
+      "constraints": 179330,
+      "nodes": 1,
+      "time_limit_seconds": 30,
+      "threads": 1,
+      "seed": 1234,
+      "relative_gap_limit": 0.0,
+      "all_reject_fallback_added": true,
+      "cost_version": 4,
+      "physical_constraints": "no residual; max_open6; min_dispatch4 reported only; earliest-service deterministic timing",
+      "search_space": "physical route MILP; no neural masks or one-step viability pruning; not identical to neural construction search space",
+      "dual_bound": 0.1925810550492315,
+      "actions": [
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101
+      ],
+      "routes": [],
+      "completed": 0,
+      "rejected": 50,
+      "service_rate": 0.0,
+      "objective": 28750.0,
+      "primal_bound": 28750.0,
+      "gap": 149286.7894590947,
+      "replayed": {
+        "objective": 28750.0,
+        "raw_cost": 28750.0,
+        "energy": 0.0,
+        "distance": 0.0,
+        "passenger_delay_cost": 0.0,
+        "cargo_delay_cost": 0.0,
+        "vehicle_cost": 0.0,
+        "reject_penalty": 28750.0
+      },
+      "objective_replay_error": 0.0,
+      "audit": {
+        "violations": [],
+        "completed": 0,
+        "rejected": 50,
+        "unfulfilled": 0,
+        "vehicles": 0
+      },
+      "tensor_objective_error": 0.0,
+      "tensor_raw_error": 0.0,
+      "instance": 0
+    },
+    {
+      "solver": "SCIP",
+      "version": "9.2.1",
+      "status": "timelimit",
+      "build_seconds": 2.326787833007984,
+      "solve_seconds": 30.067055999999866,
+      "variables": 30651,
+      "constraints": 179333,
+      "nodes": 1,
+      "time_limit_seconds": 30,
+      "threads": 1,
+      "seed": 1234,
+      "relative_gap_limit": 0.0,
+      "all_reject_fallback_added": true,
+      "cost_version": 4,
+      "physical_constraints": "no residual; max_open6; min_dispatch4 reported only; earliest-service deterministic timing",
+      "search_space": "physical route MILP; no neural masks or one-step viability pruning; not identical to neural construction search space",
+      "dual_bound": 0.20025932945645764,
+      "actions": [
+        1,
+        51,
+        0,
+        2,
+        52,
+        0,
+        3,
+        53,
+        0,
+        4,
+        54,
+        0,
+        5,
+        55,
+        0,
+        6,
+        56,
+        0,
+        7,
+        57,
+        0,
+        8,
+        58,
+        0,
+        9,
+        59,
+        0,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101,
+        101
+      ],
+      "routes": [
+        [
+          1,
+          51
+        ],
+        [
+          2,
+          52
+        ],
+        [
+          3,
+          53
+        ],
+        [
+          4,
+          54
+        ],
+        [
+          5,
+          55
+        ],
+        [
+          6,
+          56
+        ],
+        [
+          7,
+          57
+        ],
+        [
+          8,
+          58
+        ],
+        [
+          9,
+          59
+        ]
+      ],
+      "completed": 9,
+      "rejected": 41,
+      "service_rate": 0.18,
+      "objective": 23578.21966088945,
+      "primal_bound": 23578.21966088945,
+      "gap": 117737.43308516649,
+      "replayed": {
+        "objective": 23578.21966088945,
+        "raw_cost": 23776.731107884378,
+        "energy": 21.731107884379497,
+        "distance": 120.29229702668425,
+        "passenger_delay_cost": 0.0,
+        "cargo_delay_cost": 0.0,
+        "vehicle_cost": 180.0,
+        "reject_penalty": 23575.0
+      },
+      "objective_replay_error": 0.0,
+      "audit": {
+        "violations": [
+          {
+            "kind": "min_dispatch",
+            "step": 2,
+            "value": 1
+          },
+          {
+            "kind": "min_dispatch",
+            "step": 5,
+            "value": 1
+          },
+          {
+            "kind": "min_dispatch",
+            "step": 8,
+            "value": 1
+          },
+          {
+            "kind": "min_dispatch",
+            "step": 11,
+            "value": 1
+          },
+          {
+            "kind": "min_dispatch",
+            "step": 14,
+            "value": 1
+          },
+          {
+            "kind": "min_dispatch",
+            "step": 17,
+            "value": 1
+          },
+          {
+            "kind": "min_dispatch",
+            "step": 20,
+            "value": 1
+          },
+          {
+            "kind": "min_dispatch",
+            "step": 23,
+            "value": 1
+          },
+          {
+            "kind": "min_dispatch",
+            "step": 26,
+            "value": 1
+          }
+        ],
+        "completed": 9,
+        "rejected": 41,
+        "unfulfilled": 0,
+        "vehicles": 9
+      },
+      "tensor_objective_error": 0.0009108894482778851,
+      "tensor_raw_error": 0.0006391343777067959,
+      "instance": 1
+    }
+  ]
+}

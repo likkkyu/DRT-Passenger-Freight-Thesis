@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "base_module": "/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/evaluation_alignment_20261103/snapshot/state_mcvrptw_v2.py",
+  "base_module_sha256": "bb5668b2aa65c70558293b61fe9d596f942fd827207c023a15e8f57b00f90e96",
+  "base_method_sha256": "b4a7561cdd562bb4118cd760d492e2e0c1f7b18aca45fdfb16b0ef5449f2e7cd",
+  "patched_method_sha256": "d0a7e31cdda2cd7f055385305f099b6dd5752d327d6647e5a8a23e4384eb4f60",
+  "scope": "get_mask candidate dispatch clock only; no update/cost/weights/min_dispatch/viability change"
+}

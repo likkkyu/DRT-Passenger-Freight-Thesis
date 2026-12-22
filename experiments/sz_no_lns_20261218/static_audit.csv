@@ -1,0 +1,7 @@
+N,method,cases,service_pct,cases_with_short_trips,excess_ride_violations,residual_orders,residual_pct
+100,DRL,10000,84.3879,,44,430,0.043
+100,GA,500,78.824,129,0,0,0.0
+100,SA,500,80.542,168,0,46,0.092
+200,DRL,10000,85.86165,,124,54416,2.7208
+200,GA,100,61.73,34,0,0,0.0
+200,SA,500,70.557,201,0,23,0.023

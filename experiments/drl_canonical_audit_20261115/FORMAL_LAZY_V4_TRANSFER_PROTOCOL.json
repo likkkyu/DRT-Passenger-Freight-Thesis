@@ -1,0 +1,79 @@
+{
+  "status": "predeclared_before_formal_run",
+  "created_date": "2026-11-16",
+  "purpose": "Evaluate reproducible v4 semantic fine-tuning from one fixed legacy N100 representation checkpoint",
+  "claim_boundary": "The three seeds quantify fine-tuning variability conditional on one fixed legacy source checkpoint; they are not three independent legacy pretraining runs.",
+  "fixed_source": {
+    "path": "outputs_cmp/n100_ours_rw1_fixed/pomo_n100_optimized/model_best.pt",
+    "sha256": "c1d89b56a86815a9fd7ff0d027ce1b39b1677d1a60b28fb4fc42a1c4ffebea3e",
+    "legacy_epoch": 9,
+    "legacy_optimizer_steps": 3078,
+    "use": "model weights only; optimizer state and legacy semantic metadata are not resumed"
+  },
+  "completed_development_evidence": {
+    "lazy_v4_speedup_vs_v3_same_checkpoint": 9.564460302554481,
+    "from_scratch_stage_a_service_rate_64": 0.88265625,
+    "legacy_source_under_v4_service_rate_64": 0.91625,
+    "fine_tuned_seed1234_service_rate_64": 0.94265625,
+    "fine_tuned_seed1234_mean_objective_64": 3301.727343844799,
+    "fine_tuned_vs_source_completed_delta_mean": 2.640625,
+    "fine_tuned_vs_source_paired_bootstrap_95pct_ci": [1.1875, 4.109375],
+    "fine_tuned_vs_source_wilcoxon_two_sided_p": 0.0009606643347100823,
+    "interpretation": "Development evidence only; the validation/test seed used here is excluded from final confirmation."
+  },
+  "formal_fine_tuning": {
+    "seeds": [314159, 271828, 161803],
+    "graph_size": 100,
+    "epochs": 1,
+    "epoch_size": 256,
+    "validation_size": 64,
+    "validation_seed": 2026111501,
+    "batch_size": 4,
+    "pomo_size": 1,
+    "learning_rate": 0.00001,
+    "amp_dtype": "bf16",
+    "checkpoint_encoder": true,
+    "reject_warmup_epochs": 0,
+    "rideshare_curriculum": false,
+    "hard_constraints": {
+      "min_orders_per_dispatch": 4,
+      "max_concurrent_open_orders": 6,
+      "delivery_viability": true,
+      "viability_fallback": false,
+      "postdecode_sanitizer": false
+    },
+    "selection": "one predeclared epoch; business-first checkpoint is retained only if validation is clean",
+    "per_seed_timeout_seconds": 4200
+  },
+  "final_confirmation": {
+    "dataset_seed": 2026111901,
+    "instances": 100,
+    "timing": "No model may evaluate this seed until all three formal checkpoints and their hashes are frozen.",
+    "evaluation_decode": "greedy",
+    "experimental_unit": "paired N100 problem instance",
+    "training_seed_handling": "Report every fine-tuning seed; average seed predictions within instance only for the primary paired method comparison.",
+    "required_outputs": [
+      "service rate and completed/rejected/unfulfilled counts",
+      "unified objective and raw cost components",
+      "inference time separated from independent audit time",
+      "hard violations, residuals and completed orders per trip",
+      "per-seed values and paired instance-level uncertainty intervals"
+    ]
+  },
+  "resource_budget": {
+    "measured_one_seed_training_plus_validation_seconds": 2304.5670368317515,
+    "measured_64_instance_audit_seconds_approx": 500,
+    "estimated_three_seed_training_and_100_instance_final_audit_hours": [2.4, 3.2],
+    "recommended_gpu": "one 32-GiB-class CUDA GPU; RTX 4080 SUPER or equivalent is sufficient",
+    "formal_total_timeout_hours": 4.5,
+    "rule": "Do not extend the budget after seeing final-test results."
+  },
+  "acceptance_gates": [
+    "all three manifests complete and source hashes match",
+    "all checkpoints contain finite parameters and 89 Adam states at exactly 64 steps",
+    "validation and final audit have zero hard violations and zero unexplained residuals",
+    "every dispatched trip completes at least four passenger-plus-cargo orders",
+    "model and independent objective differ by no more than 0.02",
+    "no final-test-driven checkpoint or hyperparameter selection"
+  ]
+}

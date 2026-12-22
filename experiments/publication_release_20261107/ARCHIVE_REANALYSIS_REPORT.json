@@ -1,0 +1,166 @@
+{
+  "status": "passed_archive_only_reanalysis",
+  "verified_archive_files": 310,
+  "table1": {
+    "LNS": {
+      "service_pct": 100.0,
+      "objective": 2.838431524872793,
+      "algorithm_seconds": 12.966600009152899
+    },
+    "SCIP": {
+      "service_pct": 97.875,
+      "objective": 613.9612258344437,
+      "algorithm_seconds": 15.738922730590275
+    },
+    "insertion": {
+      "service_pct": 97.875,
+      "objective": 613.9612258344437,
+      "algorithm_seconds": 2.9665406874992186
+    },
+    "learned": {
+      "service_pct": 95.85416666666667,
+      "objective": 1195.8678924575108,
+      "algorithm_seconds": 5.60899425998529
+    },
+    "service_first": {
+      "service_pct": 96.35416666666667,
+      "objective": 1052.2317314523907,
+      "algorithm_seconds": 5.202006163586096
+    }
+  },
+  "table2": {
+    "insertion_initial": {
+      "service_percent": 98.0625,
+      "mean_J": 560.001645732798,
+      "mean_algorithm_seconds": 2.586330861926399
+    },
+    "insertion_short": {
+      "service_percent": 99.0625,
+      "mean_J": 272.5369952039534,
+      "mean_algorithm_seconds": 3.0938086224050494
+    },
+    "insertion_strong": {
+      "service_percent": 100.0,
+      "mean_J": 2.794557468673246,
+      "mean_algorithm_seconds": 12.57453624862319
+    },
+    "learned_hybrid": {
+      "service_percent": 99.47916666666667,
+      "mean_J": 153.12679892803123,
+      "mean_algorithm_seconds": 2.365269062516745
+    },
+    "learned_raw": {
+      "service_percent": 96.5625,
+      "mean_J": 992.2837584167719,
+      "mean_algorithm_seconds": 1.861419223087675
+    },
+    "service_first_hybrid": {
+      "service_percent": 99.60416666666667,
+      "mean_J": 117.23780992752906,
+      "mean_algorithm_seconds": 2.1709187013887763
+    },
+    "service_first_raw": {
+      "service_percent": 96.95833333333333,
+      "mean_J": 878.524103221794,
+      "mean_algorithm_seconds": 1.6670388876045763
+    }
+  },
+  "table3": [
+    {
+      "window_multiplier": 0.5,
+      "passenger": 98.8517745302714,
+      "cargo": 99.5846313603323,
+      "vehicles": 8.416666666666666
+    },
+    {
+      "window_multiplier": 1.0,
+      "passenger": 99.51287404314544,
+      "cargo": 99.42886812045691,
+      "vehicles": 8.010416666666666
+    },
+    {
+      "window_multiplier": 1.5,
+      "passenger": 99.51287404314544,
+      "cargo": 99.79231568016614,
+      "vehicles": 7.75
+    }
+  ],
+  "window_means": {
+    "0.5": {
+      "LNS": {
+        "service_pct": 100.0,
+        "objective": 2.9828885489323604,
+        "energy_fee": 56.014761810288874,
+        "cargo_delay_fee": 0.000296984061873129,
+        "vehicles": 7.25
+      },
+      "learned_hybrid": {
+        "service_pct": 99.14583333333333,
+        "objective": 249.11161709787348,
+        "energy_fee": 70.46011041060616,
+        "cargo_delay_fee": 0.3587712833190547,
+        "vehicles": 8.416666666666666
+      },
+      "learned_raw": {
+        "service_pct": 95.14583333333333,
+        "objective": 1399.525114020553,
+        "energy_fee": 81.74521673240147,
+        "cargo_delay_fee": 3.0517541238847583,
+        "vehicles": 8.84375
+      }
+    },
+    "1.0": {
+      "LNS": {
+        "service_pct": 100.0,
+        "objective": 2.794557468673246,
+        "energy_fee": 52.78124188540635,
+        "cargo_delay_fee": 0.010648938821021336,
+        "vehicles": 6.78125
+      },
+      "learned_hybrid": {
+        "service_pct": 99.47916666666667,
+        "objective": 153.12679892803123,
+        "energy_fee": 68.7089259778588,
+        "cargo_delay_fee": 0.38677078803960685,
+        "vehicles": 8.010416666666666
+      },
+      "learned_raw": {
+        "service_pct": 96.5625,
+        "objective": 992.283751244005,
+        "energy_fee": 82.46502977142042,
+        "cargo_delay_fee": 4.861105920936064,
+        "vehicles": 8.65625
+      }
+    },
+    "1.5": {
+      "LNS": {
+        "service_pct": 100.0,
+        "objective": 2.717726755423572,
+        "energy_fee": 51.33330440396016,
+        "cargo_delay_fee": 0.015882304518523925,
+        "vehicles": 6.59375
+      },
+      "learned_hybrid": {
+        "service_pct": 99.625,
+        "objective": 111.1079533252481,
+        "energy_fee": 67.68639274768661,
+        "cargo_delay_fee": 0.47900078377726274,
+        "vehicles": 7.75
+      },
+      "learned_raw": {
+        "service_pct": 96.5,
+        "objective": 1010.3075524125143,
+        "energy_fee": 82.29400141557319,
+        "cargo_delay_fee": 6.668111004346202,
+        "vehicles": 8.510416666666666
+      }
+    }
+  },
+  "record_counts": [
+    352,
+    480,
+    672
+  ],
+  "scope": "All means/class rates rechecked against original analyses with instance-first aggregation, from archive-local records only; no inference, route replay, solver run, training or bootstrap interval recomputation",
+  "independence": "Second-confirmation baseline plans reused in window data; counts are not additive independent replications"
+}

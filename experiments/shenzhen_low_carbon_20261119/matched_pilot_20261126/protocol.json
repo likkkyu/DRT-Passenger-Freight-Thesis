@@ -1,0 +1,22 @@
+{
+  "purpose": "pilot",
+  "test_pool_sha256": "600e11131f8de7c0c3d6a356c6ff5438e59075e1955dc23884a76ab188ca7711",
+  "cases": 3,
+  "search_seconds_per_arm": 1.0,
+  "seed": 1234,
+  "cap": "common ceil(original N/6)",
+  "hard_minimum": 4,
+  "primary": "same separated accepted set, identical separated starting plan, each arm gets identical additional LNS wall-clock allowance",
+  "secondary": "full requests; each arm uses same insertion implementation and identical LNS allowance",
+  "energy": "same load-dependent electric model in both arms; carbon conversion secondary",
+  "sources": {
+    "experiments/shenzhen_low_carbon_20261119/run_matched_counterfactual.py": "12defd55f0ef96c1c45591e98c922dfb5c6113149af84fc0c911769c12494015",
+    "experiments/shenzhen_low_carbon_20261119/run_counterfactual.py": "7513f689a560c11bc6998cb0507eecca6e4146dee81614a9106d91b1112f9d0f",
+    "experiments/shenzhen_real_road_20261112/road_route_engine.py": "c2b56d41fa5c1a410d36102096ba6cef2f70e1a1a5b67a70e914bc5060511a05",
+    "experiments/shenzhen_real_road_20261112/greedy_hard4.py": "016c183c881d148907d748ed41228295002890a3644c5ed9cdc5e834efad3c1c",
+    "experiments/hard4_lns_20261106/search.py": "ae50a644aba55b0b9d78a790ec6cbd9cef5d9f0226171e62636c9c4b427a75a7",
+    "experiments/audit_v2_20261126/validated_audit.py": "9c5e25c345c8ed95269b7e74285710da743bb77ae350224a3af2fab9088d489e",
+    "experiments/shenzhen_real_road_20261112/road_audit.py": "a6437f41d8b1ea1d7a18b987c68af8571f0e74833b82b329d11d42b89f427cf1",
+    "experiments/shenzhen_real_road_20261112/formal_p1_v1/plan.json": "5999809e7d54952fd5e2b40fa55f31d161c4f5e2a8c8161c56efc0a36208f06b"
+  }
+}

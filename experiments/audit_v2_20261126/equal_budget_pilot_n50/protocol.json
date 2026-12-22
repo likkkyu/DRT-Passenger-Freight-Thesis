@@ -1,0 +1,33 @@
+{
+  "scope": "post-hoc same-CPU equal deadline comparison on frozen prior tests",
+  "pilot": true,
+  "size": 50,
+  "deadline_seconds": 3.0,
+  "indices": [
+    0
+  ],
+  "model_sha256": {
+    "1234": "116e9b67cdd8cc5c1464d54b466693ddbfe7f4475625ca4350744201be8125f1",
+    "4321": "a87c248c4fd4b9933c690da4c3edbd1bd9208822e5ca101da04091b99e075a01",
+    "8765": "99f83d2410aa6c305796cc3b712bbc8c60050a24c3a39ea8eb9464948e1b1472"
+  },
+  "source_sha256": {
+    "experiments/audit_v2_20261126/cached_insertion.py": "8f2ff64ba82fffb3bc5b945802d5a83665a578009a82a8a3500dd3c0f8aad471",
+    "experiments/audit_v2_20261126/run_equal_budget.py": "fde9b898ce35d5b08c345486ae64ddd8c43358b0a96c2b83ec3217a447877384",
+    "experiments/audit_v2_20261126/validated_audit.py": "9c5e25c345c8ed95269b7e74285710da743bb77ae350224a3af2fab9088d489e",
+    "experiments/dispatch_clock_fix_20261106/clock_patch.py": "9b9fa308db5068523c3e011945d56c46eca1f623c7c51432fd170b14bd859297",
+    "experiments/evaluation_alignment_20261103/snapshot/experiments/reject_ablation_20261029/depot_noop.py": "1c14b205a31d37a351eeaaa59e7d810fb74c8d4eae68a4ccf13f2292e7067ba5",
+    "experiments/evaluation_alignment_20261103/snapshot/experiments/sensitivity_20261030/completion_guard.py": "e6698d86a40aa7455ff1da4ae18e443ae00a20f3bce7d37584942b32a31db090",
+    "experiments/evaluation_alignment_20261103/snapshot/experiments/sensitivity_20261030/timing_candidate.py": "fe43b6c1896f4d3eb5e2318c9f2f33c9acfc3508625b22ecf7799bb5b708e6b6",
+    "experiments/evaluation_alignment_20261103/snapshot/nets/attention_model.py": "c2556d6c4baf0aaaa0d847b6033cc5ccc8b0d28daed8a5ea6ecb2c1dacfaee25",
+    "experiments/evaluation_alignment_20261103/snapshot/problem_mcvrptw_v2.py": "d003d1bb87a89e414df4c5921f275f97ff5d586dbf5174140e1bc29a8033cc43",
+    "experiments/evaluation_alignment_20261103/snapshot/state_mcvrptw_v2.py": "bb5668b2aa65c70558293b61fe9d596f942fd827207c023a15e8f57b00f90e96",
+    "experiments/hard4_lns_20261106/route_engine.py": "0a9d1977f19dbc4bfad7c2a0eb83eba4a00e00ee01f066335c521dcc39bc034f",
+    "experiments/hard4_lns_20261106/search.py": "ae50a644aba55b0b9d78a790ec6cbd9cef5d9f0226171e62636c9c4b427a75a7",
+    "experiments/hard4_speed_20261106/admission_targeted.py": "a0c8c82fe7928e0321341497904f07d3d45d5076b0a28824c96841799b5b6e62",
+    "experiments/neural_diagnosis_20261107/physical_guard_fast.py": "3bc7d3caf8a617299b58da56e4a6ad6ca569d8bb84eb9606668ac1029afc1f43"
+  },
+  "search_seed": 1234,
+  "max_iterations": 1000,
+  "policy": "fresh construction plus search plus action materialization; audit and model load outside deadline; late candidate discarded, timely initial retained; no timely plan recorded as unavailable"
+}

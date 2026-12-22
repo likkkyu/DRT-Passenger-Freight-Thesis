@@ -1,0 +1,25 @@
+{
+  "status": "passed_final_delivery_audit",
+  "word_sha256": "bc4e85ec43953d1d70491ccc9b24fab63422c6035fdf1bd01f4937772379c01d",
+  "source_sha256": "8413c12d6486a6d14e1521f488bfe454a2bac49539b5380fbeae5e5e76c510cf",
+  "package_sha256": "8c6c8cad1dd58634c636e2437dd292bd05aa1397077a39baba16219da06c554a",
+  "word_table_data_rows": [
+    5,
+    7,
+    3
+  ],
+  "word_numeric_cells_verified": 48,
+  "rendered_pages_verified": 7,
+  "numbered_equations": 4,
+  "commit": "1505564a9fc06cf226d56eae30484adfc7b42574",
+  "public_files_sha256_verified": 314,
+  "author_owned_submission_actions": [
+    "Fill approved blank authors/affiliations/funding/contact",
+    "Advisor and coauthor approval",
+    "MathType conversion if required and recheck in submission Word environment",
+    "Choose submission category and actual submission",
+    "Model and data reuse terms"
+  ],
+  "references": 18,
+  "word_table_numeric_and_formula_xml_unchanged": true
+}

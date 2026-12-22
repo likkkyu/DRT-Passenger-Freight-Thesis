@@ -1,0 +1,166 @@
+{
+  "status": "passed",
+  "real_plans": 24,
+  "mutated_plans": 720,
+  "feasible_mutations": 125,
+  "rows": [
+    {
+      "model": "learned_1234",
+      "instance": 0,
+      "objective_error": 5.3919585752737476e-05,
+      "raw_error": 5.427846690508886e-05
+    },
+    {
+      "model": "learned_1234",
+      "instance": 1,
+      "objective_error": 1.6807413056874054e-06,
+      "raw_error": 2.876675506513493e-05
+    },
+    {
+      "model": "learned_1234",
+      "instance": 2,
+      "objective_error": 3.606402037803491e-05,
+      "raw_error": 0.0001314341334364144
+    },
+    {
+      "model": "learned_1234",
+      "instance": 3,
+      "objective_error": 2.850901432793762e-05,
+      "raw_error": 1.3788436717732111e-05
+    },
+    {
+      "model": "learned_4321",
+      "instance": 0,
+      "objective_error": 3.321299254821497e-05,
+      "raw_error": 0.00010731265956565039
+    },
+    {
+      "model": "learned_4321",
+      "instance": 1,
+      "objective_error": 2.1986186311551137e-05,
+      "raw_error": 6.940496859897394e-06
+    },
+    {
+      "model": "learned_4321",
+      "instance": 2,
+      "objective_error": 5.801712427455641e-05,
+      "raw_error": 0.00015240275342875975
+    },
+    {
+      "model": "learned_4321",
+      "instance": 3,
+      "objective_error": 8.09055745776277e-06,
+      "raw_error": 0.00022226235910238756
+    },
+    {
+      "model": "learned_8765",
+      "instance": 0,
+      "objective_error": 2.6169041234425094e-05,
+      "raw_error": 6.537515628224355e-05
+    },
+    {
+      "model": "learned_8765",
+      "instance": 1,
+      "objective_error": 9.403611215930141e-06,
+      "raw_error": 1.09490565591841e-05
+    },
+    {
+      "model": "learned_8765",
+      "instance": 2,
+      "objective_error": 2.687588130356744e-05,
+      "raw_error": 5.157368832442444e-06
+    },
+    {
+      "model": "learned_8765",
+      "instance": 3,
+      "objective_error": 1.1715855636751371e-06,
+      "raw_error": 1.1097365813839133e-05
+    },
+    {
+      "model": "service_first_1234",
+      "instance": 0,
+      "objective_error": 6.738502179359784e-06,
+      "raw_error": 0.00016760209246058366
+    },
+    {
+      "model": "service_first_1234",
+      "instance": 1,
+      "objective_error": 1.712402627163101e-05,
+      "raw_error": 0.00017209553152497392
+    },
+    {
+      "model": "service_first_1234",
+      "instance": 2,
+      "objective_error": 2.4506815634595114e-05,
+      "raw_error": 0.0002597797717953654
+    },
+    {
+      "model": "service_first_1234",
+      "instance": 3,
+      "objective_error": 2.0148525436525233e-05,
+      "raw_error": 9.221127629643888e-05
+    },
+    {
+      "model": "service_first_4321",
+      "instance": 0,
+      "objective_error": 2.1050762200047757e-07,
+      "raw_error": 8.105864026219933e-06
+    },
+    {
+      "model": "service_first_4321",
+      "instance": 1,
+      "objective_error": 3.276250913586409e-05,
+      "raw_error": 1.2867910299974028e-05
+    },
+    {
+      "model": "service_first_4321",
+      "instance": 2,
+      "objective_error": 2.949196482404659e-05,
+      "raw_error": 2.1912713464189437e-05
+    },
+    {
+      "model": "service_first_4321",
+      "instance": 3,
+      "objective_error": 4.434460606717039e-06,
+      "raw_error": 1.8194986068920116e-05
+    },
+    {
+      "model": "service_first_8765",
+      "instance": 0,
+      "objective_error": 2.2782820337852172e-05,
+      "raw_error": 0.0001920019021781627
+    },
+    {
+      "model": "service_first_8765",
+      "instance": 1,
+      "objective_error": 3.26549136389076e-05,
+      "raw_error": 4.657693875742552e-05
+    },
+    {
+      "model": "service_first_8765",
+      "instance": 2,
+      "objective_error": 1.672754910941876e-05,
+      "raw_error": 7.30717658825597e-06
+    },
+    {
+      "model": "service_first_8765",
+      "instance": 3,
+      "objective_error": 2.122275293459097e-05,
+      "raw_error": 3.9408186125911016e-05
+    }
+  ],
+  "cargo_tier_case": {
+    "objective": 3.3183832650557283,
+    "raw_cost": 86.65624867667944,
+    "energy": 1.440288021466255,
+    "distance": 8.00000011920929,
+    "passenger_delay_cost": 0.0,
+    "cargo_delay_cost": 45.215960655213195,
+    "vehicle_cost": 40.0,
+    "reject_penalty": 0.0,
+    "completed": 8,
+    "vehicles": 2
+  },
+  "physical_tolerance_hours": 0.0001,
+  "scope": "implementation equivalence on tested plans; not universal proof or final performance benchmark"
+}

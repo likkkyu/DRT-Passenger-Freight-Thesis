@@ -1,0 +1,32 @@
+{
+  "samples": 2,
+  "strict_all_settings_valid": 1,
+  "hard_valid": 2,
+  "dispatch_target_shortfalls": 1,
+  "unfulfilled_total": 0,
+  "rows": [
+    {
+      "violations": [],
+      "completed": 49,
+      "rejected": 1,
+      "unfulfilled": 0,
+      "vehicles": 8,
+      "sample_index": 0
+    },
+    {
+      "violations": [
+        {
+          "kind": "min_dispatch",
+          "step": 101,
+          "value": 1
+        }
+      ],
+      "completed": 44,
+      "rejected": 6,
+      "unfulfilled": 0,
+      "vehicles": 8,
+      "sample_index": 1
+    }
+  ],
+  "intervention_noop": false
+}

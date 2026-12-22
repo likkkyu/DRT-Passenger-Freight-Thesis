@@ -1,0 +1,38 @@
+{
+  "source": "https://raw.githubusercontent.com/lehaifeng/T-GCN/master/data/sz_speed.csv",
+  "source_sha256": "7f1b02a73c7ab2af75565e7922db246bed301da220121e02f324631ab263814e",
+  "shape": [
+    31,
+    96,
+    156
+  ],
+  "weekday_count": 22,
+  "all_zero_fraction": 0.24759830783016268,
+  "weekday_offpeak_zero_fraction": 0.24288558663558663,
+  "weekday_offpeak_positive_value_quantiles": [
+    2.791201392466,
+    7.1637923474425005,
+    13.96380963745,
+    22.48453367675,
+    32.03963221514
+  ],
+  "weekday_offpeak_slot_median_quantiles": [
+    10.740163561185,
+    11.417026298125,
+    12.343521128925,
+    18.781202514825,
+    20.48337857509
+  ],
+  "relative_slot_median_range": [
+    0.9193488652648582,
+    1.076354994041484
+  ],
+  "limitations": [
+    "road column to current OSM edge crosswalk unavailable",
+    "source speed unit not explicitly verified in original paper",
+    "zero means no taxi record, not stopped road; conditional statistics of positive records",
+    "calendar weekday excludes weekends but does not exclude holidays",
+    "15 minute record order assumes January 1 00:00 first row based on published 31 day duration and source processing convention; no explicit timestamps in CSV",
+    "not passenger demand or actual vehicle availability"
+  ]
+}

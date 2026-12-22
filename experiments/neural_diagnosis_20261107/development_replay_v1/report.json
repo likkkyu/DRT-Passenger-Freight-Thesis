@@ -1,0 +1,509 @@
+{
+  "status": "passed",
+  "scope": "first two fixed development instances, all six existing action traces; diagnostic not efficacy benchmark; no new optimization on 32-instance confirmation data",
+  "rows": [
+    {
+      "model": "learned_1234",
+      "policy": "learned",
+      "seed": 1234,
+      "instance": 0,
+      "completed": 48,
+      "rejected": 2,
+      "rejection_events": [
+        {
+          "step": 104,
+          "remaining_unstarted": 2,
+          "completed_total": 48,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 0
+        },
+        {
+          "step": 105,
+          "remaining_unstarted": 1,
+          "completed_total": 48,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 1
+        }
+      ],
+      "mask_seconds": 5.60229949792847,
+      "elapsed_seconds": 5.670790332951583,
+      "profiled": true,
+      "admission_stats": {
+        "calls": 106,
+        "candidates": 624,
+        "certified": 591,
+        "uncertified": 33,
+        "search_nodes": 76699,
+        "verification_failures": 0,
+        "cache_hits": 85,
+        "fails_closed": 0,
+        "target_queries": 2938,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      }
+    },
+    {
+      "model": "learned_1234",
+      "policy": "learned",
+      "seed": 1234,
+      "instance": 1,
+      "completed": 50,
+      "rejected": 0,
+      "rejection_events": [],
+      "mask_seconds": 5.442165507702157,
+      "elapsed_seconds": 5.49052254203707,
+      "profiled": false,
+      "admission_stats": {
+        "calls": 109,
+        "candidates": 703,
+        "certified": 660,
+        "uncertified": 43,
+        "search_nodes": 67227,
+        "verification_failures": 0,
+        "cache_hits": 91,
+        "fails_closed": 0,
+        "target_queries": 3470,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      }
+    },
+    {
+      "model": "service_first_1234",
+      "policy": "service_first",
+      "seed": 1234,
+      "instance": 0,
+      "completed": 47,
+      "rejected": 3,
+      "rejection_events": [
+        {
+          "step": 102,
+          "remaining_unstarted": 3,
+          "completed_total": 47,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 0
+        },
+        {
+          "step": 103,
+          "remaining_unstarted": 2,
+          "completed_total": 47,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 1
+        },
+        {
+          "step": 104,
+          "remaining_unstarted": 1,
+          "completed_total": 47,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 2
+        }
+      ],
+      "mask_seconds": 5.194998252671212,
+      "elapsed_seconds": 5.2492359590251,
+      "profiled": false,
+      "admission_stats": {
+        "calls": 105,
+        "candidates": 705,
+        "certified": 653,
+        "uncertified": 52,
+        "search_nodes": 109349,
+        "verification_failures": 0,
+        "cache_hits": 84,
+        "fails_closed": 0,
+        "target_queries": 3182,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      }
+    },
+    {
+      "model": "service_first_1234",
+      "policy": "service_first",
+      "seed": 1234,
+      "instance": 1,
+      "completed": 47,
+      "rejected": 3,
+      "rejection_events": [
+        {
+          "step": 102,
+          "remaining_unstarted": 3,
+          "completed_total": 47,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 0
+        },
+        {
+          "step": 103,
+          "remaining_unstarted": 2,
+          "completed_total": 47,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 1
+        },
+        {
+          "step": 104,
+          "remaining_unstarted": 1,
+          "completed_total": 47,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 2
+        }
+      ],
+      "mask_seconds": 4.581297287833877,
+      "elapsed_seconds": 4.635708999936469,
+      "profiled": false,
+      "admission_stats": {
+        "calls": 105,
+        "candidates": 622,
+        "certified": 598,
+        "uncertified": 24,
+        "search_nodes": 57280,
+        "verification_failures": 0,
+        "cache_hits": 85,
+        "fails_closed": 0,
+        "target_queries": 2982,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      }
+    },
+    {
+      "model": "learned_4321",
+      "policy": "learned",
+      "seed": 4321,
+      "instance": 0,
+      "completed": 48,
+      "rejected": 2,
+      "rejection_events": [
+        {
+          "step": 104,
+          "remaining_unstarted": 2,
+          "completed_total": 48,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 0
+        },
+        {
+          "step": 105,
+          "remaining_unstarted": 1,
+          "completed_total": 48,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 1
+        }
+      ],
+      "mask_seconds": 6.938150541507639,
+      "elapsed_seconds": 6.989747792016715,
+      "profiled": false,
+      "admission_stats": {
+        "calls": 106,
+        "candidates": 908,
+        "certified": 836,
+        "uncertified": 72,
+        "search_nodes": 122236,
+        "verification_failures": 0,
+        "cache_hits": 85,
+        "fails_closed": 0,
+        "target_queries": 4223,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      }
+    },
+    {
+      "model": "learned_4321",
+      "policy": "learned",
+      "seed": 4321,
+      "instance": 1,
+      "completed": 47,
+      "rejected": 3,
+      "rejection_events": [
+        {
+          "step": 103,
+          "remaining_unstarted": 3,
+          "completed_total": 47,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 0
+        },
+        {
+          "step": 104,
+          "remaining_unstarted": 2,
+          "completed_total": 47,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 1
+        },
+        {
+          "step": 105,
+          "remaining_unstarted": 1,
+          "completed_total": 47,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 2
+        }
+      ],
+      "mask_seconds": 7.089113288209774,
+      "elapsed_seconds": 7.143726708018221,
+      "profiled": false,
+      "admission_stats": {
+        "calls": 106,
+        "candidates": 885,
+        "certified": 821,
+        "uncertified": 64,
+        "search_nodes": 92721,
+        "verification_failures": 0,
+        "cache_hits": 84,
+        "fails_closed": 0,
+        "target_queries": 4367,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      }
+    },
+    {
+      "model": "service_first_4321",
+      "policy": "service_first",
+      "seed": 4321,
+      "instance": 0,
+      "completed": 50,
+      "rejected": 0,
+      "rejection_events": [],
+      "mask_seconds": 6.36254245787859,
+      "elapsed_seconds": 6.413948166999035,
+      "profiled": false,
+      "admission_stats": {
+        "calls": 109,
+        "candidates": 855,
+        "certified": 778,
+        "uncertified": 77,
+        "search_nodes": 121721,
+        "verification_failures": 0,
+        "cache_hits": 87,
+        "fails_closed": 0,
+        "target_queries": 3789,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      }
+    },
+    {
+      "model": "service_first_4321",
+      "policy": "service_first",
+      "seed": 4321,
+      "instance": 1,
+      "completed": 48,
+      "rejected": 2,
+      "rejection_events": [
+        {
+          "step": 105,
+          "remaining_unstarted": 2,
+          "completed_total": 48,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 0
+        },
+        {
+          "step": 106,
+          "remaining_unstarted": 1,
+          "completed_total": 48,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 1
+        }
+      ],
+      "mask_seconds": 6.2560182065935805,
+      "elapsed_seconds": 6.309560792054981,
+      "profiled": false,
+      "admission_stats": {
+        "calls": 107,
+        "candidates": 906,
+        "certified": 833,
+        "uncertified": 73,
+        "search_nodes": 85659,
+        "verification_failures": 0,
+        "cache_hits": 80,
+        "fails_closed": 0,
+        "target_queries": 4035,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      }
+    },
+    {
+      "model": "learned_8765",
+      "policy": "learned",
+      "seed": 8765,
+      "instance": 0,
+      "completed": 49,
+      "rejected": 1,
+      "rejection_events": [
+        {
+          "step": 106,
+          "remaining_unstarted": 1,
+          "completed_total": 49,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 0
+        }
+      ],
+      "mask_seconds": 5.327024577651173,
+      "elapsed_seconds": 5.377539208042435,
+      "profiled": false,
+      "admission_stats": {
+        "calls": 107,
+        "candidates": 754,
+        "certified": 705,
+        "uncertified": 49,
+        "search_nodes": 104501,
+        "verification_failures": 0,
+        "cache_hits": 85,
+        "fails_closed": 0,
+        "target_queries": 3292,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      }
+    },
+    {
+      "model": "learned_8765",
+      "policy": "learned",
+      "seed": 8765,
+      "instance": 1,
+      "completed": 49,
+      "rejected": 1,
+      "rejection_events": [
+        {
+          "step": 107,
+          "remaining_unstarted": 1,
+          "completed_total": 49,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 0
+        }
+      ],
+      "mask_seconds": 5.194513035239652,
+      "elapsed_seconds": 5.245314916945063,
+      "profiled": false,
+      "admission_stats": {
+        "calls": 108,
+        "candidates": 667,
+        "certified": 623,
+        "uncertified": 44,
+        "search_nodes": 71281,
+        "verification_failures": 0,
+        "cache_hits": 87,
+        "fails_closed": 0,
+        "target_queries": 3227,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      }
+    },
+    {
+      "model": "service_first_8765",
+      "policy": "service_first",
+      "seed": 8765,
+      "instance": 0,
+      "completed": 49,
+      "rejected": 1,
+      "rejection_events": [
+        {
+          "step": 106,
+          "remaining_unstarted": 1,
+          "completed_total": 49,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 0
+        }
+      ],
+      "mask_seconds": 4.942934709601104,
+      "elapsed_seconds": 4.993551208055578,
+      "profiled": false,
+      "admission_stats": {
+        "calls": 107,
+        "candidates": 640,
+        "certified": 596,
+        "uncertified": 44,
+        "search_nodes": 105492,
+        "verification_failures": 0,
+        "cache_hits": 89,
+        "fails_closed": 0,
+        "target_queries": 2956,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      }
+    },
+    {
+      "model": "service_first_8765",
+      "policy": "service_first",
+      "seed": 8765,
+      "instance": 1,
+      "completed": 47,
+      "rejected": 3,
+      "rejection_events": [
+        {
+          "step": 102,
+          "remaining_unstarted": 3,
+          "completed_total": 47,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 0
+        },
+        {
+          "step": 103,
+          "remaining_unstarted": 2,
+          "completed_total": 47,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 1
+        },
+        {
+          "step": 104,
+          "remaining_unstarted": 1,
+          "completed_total": 47,
+          "reason": "fewer_than_four_unstarted_at_depot",
+          "certified_real_nodes": [],
+          "raw_real_nodes": [],
+          "already_rejected": 2
+        }
+      ],
+      "mask_seconds": 5.628845039755106,
+      "elapsed_seconds": 5.683345458935946,
+      "profiled": false,
+      "admission_stats": {
+        "calls": 105,
+        "candidates": 767,
+        "certified": 707,
+        "uncertified": 60,
+        "search_nodes": 83475,
+        "verification_failures": 0,
+        "cache_hits": 84,
+        "fails_closed": 0,
+        "target_queries": 3523,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      }
+    }
+  ],
+  "seconds": 69.27741391700692,
+  "rejection_reason_counts": {
+    "fewer_than_four_unstarted_at_depot": 21
+  }
+}

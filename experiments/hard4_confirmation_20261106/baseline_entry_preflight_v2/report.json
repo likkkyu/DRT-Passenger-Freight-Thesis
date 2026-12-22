@@ -1,0 +1,21 @@
+{
+  "status": "completed",
+  "scope": "single existing development instance, shortened baseline-entry preflight; not performance evidence",
+  "rows": [
+    {
+      "instance": 0,
+      "initial_completed": 50,
+      "LNS_completed": [
+        50
+      ],
+      "SCIP_completed": 50,
+      "hard_invalid": 0,
+      "unfulfilled": 0
+    }
+  ],
+  "cost_version": 4,
+  "hard_minimum": 4,
+  "torch_threads": 1,
+  "scenario_sha256": "30600463ef15a97b2c32ef71e724e8c99c01770cc0c56547d0cf328620a6b2f0",
+  "seconds": 7.247165499953553
+}

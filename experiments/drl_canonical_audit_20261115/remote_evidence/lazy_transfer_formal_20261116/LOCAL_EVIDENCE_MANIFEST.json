@@ -1,0 +1,14 @@
+{
+  "bundle": "drl_lazy_v4_transfer_formal_20261116_evidence.tgz",
+  "bundle_sha256": "1c6acbb6d382b507953a951c8b4f1ed03403e0e979e0dda24c8730d4077a3574",
+  "extracted_file_count_before_local_statistics": 31,
+  "final_reports": 3,
+  "rows_per_final_report": 100,
+  "frozen_model_sha256": {
+    "314159": "55944fc4853f5d957a7bd47fe127cba2cf669675535fc4af8112b9c34a0fc188",
+    "271828": "170ca0f3268ce8915c1cdf0bb2a9061143078d627fbbeb9c1eb767d30368ffd1",
+    "161803": "085ec780623a092b4b1088e974eac66a50adda430e5daf8717a71716c0fdc9ea"
+  },
+  "derived_statistics_sha256": "a24e16feabf0f78e206bf81041e79e521fdddeb212b80d6ce50b05c639e059b6",
+  "verification": "bundle and all frozen model hashes match the remote records"
+}

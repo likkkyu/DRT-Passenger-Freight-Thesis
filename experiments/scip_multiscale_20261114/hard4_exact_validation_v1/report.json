@@ -1,0 +1,373 @@
+{
+  "status": "passed",
+  "scope": "exact N4 hard-minimum formulation validation",
+  "rows": [
+    {
+      "label": "four_feasible",
+      "oracle_feasible_routes": 2520,
+      "oracle_seconds": 0.16801316700002644,
+      "oracle": {
+        "actions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          0
+        ],
+        "objective": 0.3507533128608317,
+        "raw_cost": 21.7233630229073,
+        "energy": 1.7233630229073005,
+        "distance": 9.56991901612425,
+        "passenger_delay_cost": 0.0,
+        "cargo_delay_cost": 0.0,
+        "vehicle_cost": 20.0,
+        "reject_penalty": 0.0
+      },
+      "SCIP": {
+        "solver": "SCIP",
+        "version": "9.2.1",
+        "status": "optimal",
+        "build_seconds": 0.03454799999599345,
+        "solve_seconds": 0.05909691599663347,
+        "variables": 261,
+        "constraints": 1161,
+        "nodes": 1,
+        "time_limit_seconds": 60,
+        "threads": 1,
+        "seed": 1234,
+        "relative_gap_limit": 0,
+        "feasibility_tolerance": 0.0001,
+        "all_reject_fallback_added": true,
+        "cost_version": 4,
+        "distance_semantics": "euclidean_coordinates",
+        "min_completed_per_dispatch": 4,
+        "physical_constraints": "no residual; max_open6; min_dispatch4=hard; earliest-service deterministic timing",
+        "search_space": "physical route MILP; no neural masks or one-step viability pruning; not identical to neural construction search space",
+        "dual_bound": 0.3507533128608884,
+        "warm_start_added": false,
+        "actions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          0
+        ],
+        "routes": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        ],
+        "completed": 4,
+        "rejected": 0,
+        "service_rate": 1.0,
+        "objective": 0.3507533128608884,
+        "primal_bound": 0.3507533128608884,
+        "gap": 0.0,
+        "replayed": {
+          "objective": 0.3507533128608317,
+          "raw_cost": 21.7233630229073,
+          "energy": 1.7233630229073005,
+          "distance": 9.56991901612425,
+          "passenger_delay_cost": 0.0,
+          "cargo_delay_cost": 0.0,
+          "vehicle_cost": 20.0,
+          "reject_penalty": 0.0
+        },
+        "relative_gap_to_primal": 0.0,
+        "objective_replay_error": 5.667688540711424e-14
+      },
+      "audit": {
+        "audit": {
+          "violations": [],
+          "completed": 4,
+          "rejected": 0,
+          "unfulfilled": 0,
+          "vehicles": 1
+        },
+        "cost": {
+          "objective": 0.3507533128608317,
+          "raw_cost": 21.7233630229073,
+          "energy": 1.7233630229073005,
+          "distance": 9.56991901612425,
+          "passenger_delay_cost": 0.0,
+          "cargo_delay_cost": 0.0,
+          "vehicle_cost": 20.0,
+          "reject_penalty": 0.0,
+          "completed": 4,
+          "vehicles": 1
+        },
+        "scalar_cost": {
+          "objective": 0.3507533128608317,
+          "raw_cost": 21.7233630229073,
+          "energy": 1.7233630229073005,
+          "distance": 9.56991901612425,
+          "passenger_delay_cost": 0.0,
+          "cargo_delay_cost": 0.0,
+          "vehicle_cost": 20.0,
+          "reject_penalty": 0.0
+        },
+        "cost_errors": {
+          "scalar_vs_route_objective": 0.0,
+          "tensor_vs_route_objective": 2.4284019961573478e-08,
+          "tensor_vs_route_raw": 8.534354734024419e-07
+        },
+        "completed_per_trip": [
+          4
+        ]
+      },
+      "objective_error": 0.0
+    },
+    {
+      "label": "one_impossible",
+      "oracle_feasible_routes": 0,
+      "oracle_seconds": 0.07892524999624584,
+      "oracle": {
+        "actions": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "objective": 2300.0,
+        "raw_cost": 2300.0,
+        "energy": 0.0,
+        "distance": 0.0,
+        "passenger_delay_cost": 0.0,
+        "cargo_delay_cost": 0.0,
+        "vehicle_cost": 0.0,
+        "reject_penalty": 2300.0
+      },
+      "SCIP": {
+        "solver": "SCIP",
+        "version": "9.2.1",
+        "status": "optimal",
+        "build_seconds": 0.01482962499721907,
+        "solve_seconds": 0.0022066670062486082,
+        "variables": 261,
+        "constraints": 1161,
+        "nodes": 0,
+        "time_limit_seconds": 60,
+        "threads": 1,
+        "seed": 1234,
+        "relative_gap_limit": 0,
+        "feasibility_tolerance": 0.0001,
+        "all_reject_fallback_added": true,
+        "cost_version": 4,
+        "distance_semantics": "euclidean_coordinates",
+        "min_completed_per_dispatch": 4,
+        "physical_constraints": "no residual; max_open6; min_dispatch4=hard; earliest-service deterministic timing",
+        "search_space": "physical route MILP; no neural masks or one-step viability pruning; not identical to neural construction search space",
+        "dual_bound": 2300.0,
+        "warm_start_added": false,
+        "actions": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "routes": [],
+        "completed": 0,
+        "rejected": 4,
+        "service_rate": 0.0,
+        "objective": 2300.0,
+        "primal_bound": 2300.0,
+        "gap": 0.0,
+        "replayed": {
+          "objective": 2300.0,
+          "raw_cost": 2300.0,
+          "energy": 0.0,
+          "distance": 0.0,
+          "passenger_delay_cost": 0.0,
+          "cargo_delay_cost": 0.0,
+          "vehicle_cost": 0.0,
+          "reject_penalty": 2300.0
+        },
+        "relative_gap_to_primal": 0.0,
+        "objective_replay_error": 0.0
+      },
+      "audit": {
+        "audit": {
+          "violations": [],
+          "completed": 0,
+          "rejected": 4,
+          "unfulfilled": 0,
+          "vehicles": 0
+        },
+        "cost": {
+          "objective": 2300.0,
+          "raw_cost": 2300.0,
+          "energy": 0,
+          "distance": 0,
+          "passenger_delay_cost": 0.0,
+          "cargo_delay_cost": 0.0,
+          "vehicle_cost": 0.0,
+          "reject_penalty": 2300.0,
+          "completed": 0,
+          "vehicles": 0
+        },
+        "scalar_cost": {
+          "objective": 2300.0,
+          "raw_cost": 2300.0,
+          "energy": 0.0,
+          "distance": 0.0,
+          "passenger_delay_cost": 0.0,
+          "cargo_delay_cost": 0.0,
+          "vehicle_cost": 0.0,
+          "reject_penalty": 2300.0
+        },
+        "cost_errors": {
+          "scalar_vs_route_objective": 0.0,
+          "tensor_vs_route_objective": 0.0,
+          "tensor_vs_route_raw": 0.0
+        },
+        "completed_per_trip": []
+      },
+      "objective_error": 0.0
+    },
+    {
+      "label": "mixed_passenger",
+      "oracle_feasible_routes": 2328,
+      "oracle_seconds": 0.16056608299550135,
+      "oracle": {
+        "actions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          0
+        ],
+        "objective": 0.35084714259938554,
+        "raw_cost": 21.732645622902176,
+        "energy": 1.7326456229021774,
+        "distance": 9.56991901612425,
+        "passenger_delay_cost": 0.0,
+        "cargo_delay_cost": 0.0,
+        "vehicle_cost": 20.0,
+        "reject_penalty": 0.0
+      },
+      "SCIP": {
+        "solver": "SCIP",
+        "version": "9.2.1",
+        "status": "optimal",
+        "build_seconds": 0.014481042002444156,
+        "solve_seconds": 0.2223662920005154,
+        "variables": 261,
+        "constraints": 1162,
+        "nodes": 1,
+        "time_limit_seconds": 60,
+        "threads": 1,
+        "seed": 1234,
+        "relative_gap_limit": 0,
+        "feasibility_tolerance": 0.0001,
+        "all_reject_fallback_added": true,
+        "cost_version": 4,
+        "distance_semantics": "euclidean_coordinates",
+        "min_completed_per_dispatch": 4,
+        "physical_constraints": "no residual; max_open6; min_dispatch4=hard; earliest-service deterministic timing",
+        "search_space": "physical route MILP; no neural masks or one-step viability pruning; not identical to neural construction search space",
+        "dual_bound": 0.35084714259937755,
+        "warm_start_added": false,
+        "actions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          0
+        ],
+        "routes": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        ],
+        "completed": 4,
+        "rejected": 0,
+        "service_rate": 1.0,
+        "objective": 0.35084714259937755,
+        "primal_bound": 0.35084714259937755,
+        "gap": 0.0,
+        "replayed": {
+          "objective": 0.35084714259938554,
+          "raw_cost": 21.732645622902176,
+          "energy": 1.7326456229021774,
+          "distance": 9.56991901612425,
+          "passenger_delay_cost": 0.0,
+          "cargo_delay_cost": 0.0,
+          "vehicle_cost": 20.0,
+          "reject_penalty": 0.0
+        },
+        "relative_gap_to_primal": 0.0,
+        "objective_replay_error": 7.993605777301127e-15
+      },
+      "audit": {
+        "audit": {
+          "violations": [],
+          "completed": 4,
+          "rejected": 0,
+          "unfulfilled": 0,
+          "vehicles": 1
+        },
+        "cost": {
+          "objective": 0.35084714259938554,
+          "raw_cost": 21.732645622902176,
+          "energy": 1.7326456229021774,
+          "distance": 9.56991901612425,
+          "passenger_delay_cost": 0.0,
+          "cargo_delay_cost": 0.0,
+          "vehicle_cost": 20.0,
+          "reject_penalty": 0.0,
+          "completed": 4,
+          "vehicles": 1
+        },
+        "scalar_cost": {
+          "objective": 0.35084714259938554,
+          "raw_cost": 21.732645622902176,
+          "energy": 1.7326456229021774,
+          "distance": 9.56991901612425,
+          "passenger_delay_cost": 0.0,
+          "cargo_delay_cost": 0.0,
+          "vehicle_cost": 20.0,
+          "reject_penalty": 0.0
+        },
+        "cost_errors": {
+          "scalar_vs_route_objective": 0.0,
+          "tensor_vs_route_objective": 1.2256342607486204e-08,
+          "tensor_vs_route_raw": 5.881121367679043e-07
+        },
+        "completed_per_trip": [
+          4
+        ]
+      },
+      "objective_error": 0.0
+    }
+  ]
+}

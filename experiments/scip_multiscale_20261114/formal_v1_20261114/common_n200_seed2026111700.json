@@ -1,0 +1,13 @@
+{
+  "graph_size": 200,
+  "samples": 30,
+  "seed": 2026111700,
+  "passenger_ratio": null,
+  "pickup_window_multiplier": 1.0,
+  "excess_multiplier": 1.0,
+  "excess_minutes": 30.0,
+  "total_ride_minutes": 70.0,
+  "pairing": "TW/excess: same base orders; ratio: regenerated distribution, not identical orders",
+  "scope": "frozen-policy robustness; pickup deadlines only, delivery windows unchanged",
+  "sha256": "b267892f47b56e3801cf82147647e5a35e348f396dbfba364ac72d6d2888aa9d"
+}

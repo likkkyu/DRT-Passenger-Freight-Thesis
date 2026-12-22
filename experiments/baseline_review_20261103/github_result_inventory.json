@@ -1,0 +1,46 @@
+[
+  {
+    "name": "ga_results_25_aligned_strict_500.json",
+    "status": "found",
+    "blob": "68896a1f2d74539afd864c7562ff3b49ba3e4a11",
+    "local_matches_github": true
+  },
+  {
+    "name": "ga_results_50_aligned_strict_500.json",
+    "status": "found",
+    "blob": "a5546a45662ffa100ff8e97f2b13d32d48e717e4",
+    "local_matches_github": true
+  },
+  {
+    "name": "ga_results_100_aligned_strict_500.json",
+    "status": "unavailable",
+    "message": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+  },
+  {
+    "name": "ga_results_200_aligned_strict_100_fast.json",
+    "status": "unavailable",
+    "message": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+  },
+  {
+    "name": "sa_results_25_aligned_strict_500.json",
+    "status": "found",
+    "blob": "bb7480fcadd401a9279d10dd666dd98f41e367e6",
+    "local_matches_github": true
+  },
+  {
+    "name": "sa_results_50_aligned_strict_500.json",
+    "status": "found",
+    "blob": "089af52f852796921504015a49386cb4a71a1cc6",
+    "local_matches_github": true
+  },
+  {
+    "name": "sa_results_100_aligned_strict_500.json",
+    "status": "unavailable",
+    "message": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+  },
+  {
+    "name": "sa_results_200_aligned_strict_500.json",
+    "status": "unavailable",
+    "message": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+  }
+]

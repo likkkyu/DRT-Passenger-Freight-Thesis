@@ -1,0 +1,6673 @@
+{
+  "scope": "Fixed-route revaluation under the same accepted orders, without reoptimization",
+  "scenarios": 128,
+  "routes_replayed": 256,
+  "pool_sha256": "600e11131f8de7c0c3d6a356c6ff5438e59075e1955dc23884a76ab188ca7711",
+  "matched_summary_sha256": "0a5566594d10d63cb92a10f2c7a1541a0cdf26a8af2232fc2c42155f7a896281",
+  "service": {
+    "passenger": {
+      "late_orders": {
+        "shared": 0.0,
+        "separated": 0.0,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "decrease_equal_increase": [
+          0,
+          128,
+          0
+        ]
+      },
+      "lateness_min": {
+        "shared": 0.0,
+        "separated": 0.0,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "decrease_equal_increase": [
+          0,
+          128,
+          0
+        ]
+      },
+      "mean_onboard_min": {
+        "shared": 24.349304413357284,
+        "separated": 23.491559048138257,
+        "difference": 0.8577453652190256,
+        "ci95": [
+          0.49880933261368987,
+          1.2203712632234451
+        ],
+        "decrease_equal_increase": [
+          45,
+          1,
+          82
+        ]
+      },
+      "max_onboard_min": {
+        "shared": 49.74547714676384,
+        "separated": 49.13965129228029,
+        "difference": 0.605825854483546,
+        "ci95": [
+          -0.2771590978587636,
+          1.521941576891907
+        ],
+        "decrease_equal_increase": [
+          54,
+          12,
+          62
+        ]
+      }
+    },
+    "cargo": {
+      "late_orders": {
+        "shared": 0.09375,
+        "separated": 0.1640625,
+        "difference": -0.0703125,
+        "ci95": [
+          -0.1640625,
+          0.0234375
+        ],
+        "decrease_equal_increase": [
+          18,
+          100,
+          10
+        ]
+      },
+      "lateness_min": {
+        "shared": 0.25257667765257785,
+        "separated": 1.120813619367314,
+        "difference": -0.8682369417147362,
+        "ci95": [
+          -1.8019361869950827,
+          -0.09242509583037696
+        ],
+        "decrease_equal_increase": [
+          19,
+          99,
+          10
+        ]
+      },
+      "mean_onboard_min": {
+        "shared": 49.808134044697645,
+        "separated": 47.56242483822311,
+        "difference": 2.245709206474525,
+        "ci95": [
+          0.8312262592929741,
+          3.6852823581837697
+        ],
+        "decrease_equal_increase": [
+          51,
+          1,
+          76
+        ]
+      },
+      "max_onboard_min": {
+        "shared": 116.40126359932518,
+        "separated": 115.85792200884339,
+        "difference": 0.5433415904817933,
+        "ci95": [
+          -3.003690986624754,
+          4.124619268249608
+        ],
+        "decrease_equal_increase": [
+          57,
+          1,
+          70
+        ]
+      }
+    }
+  },
+  "energy_grid": [
+    {
+      "passenger_multiplier": 0,
+      "cargo_multiplier": 0,
+      "reduction_pct": 5.993199563398527,
+      "shared": 68.78927889024885,
+      "separated": 73.1747900904686,
+      "difference": -4.385511200219753,
+      "ci95": [
+        -4.896781973209891,
+        -3.8641723573102023
+      ],
+      "decrease_equal_increase": [
+        118,
+        1,
+        9
+      ]
+    },
+    {
+      "passenger_multiplier": 0,
+      "cargo_multiplier": 0.5,
+      "reduction_pct": 5.992423091196704,
+      "shared": 68.79453723744307,
+      "separated": 73.17977922586029,
+      "difference": -4.385241988417221,
+      "ci95": [
+        -4.896434966030057,
+        -3.8640131299872933
+      ],
+      "decrease_equal_increase": [
+        118,
+        1,
+        9
+      ]
+    },
+    {
+      "passenger_multiplier": 0,
+      "cargo_multiplier": 1,
+      "reduction_pct": 5.991646724861855,
+      "shared": 68.79979558463727,
+      "separated": 73.18476836125194,
+      "difference": -4.3849727766146875,
+      "ci95": [
+        -4.896107118569511,
+        -3.8638553454832514
+      ],
+      "decrease_equal_increase": [
+        118,
+        1,
+        9
+      ]
+    },
+    {
+      "passenger_multiplier": 0,
+      "cargo_multiplier": 2,
+      "reduction_pct": 5.990094309706481,
+      "shared": 68.81031227902567,
+      "separated": 73.19474663203529,
+      "difference": -4.384434353009622,
+      "ci95": [
+        -4.8954514236484235,
+        -3.863406772047147
+      ],
+      "decrease_equal_increase": [
+        118,
+        1,
+        9
+      ]
+    },
+    {
+      "passenger_multiplier": 0.5,
+      "cargo_multiplier": 0,
+      "reduction_pct": 5.96574859610076,
+      "shared": 69.05838818176926,
+      "separated": 73.43961072774134,
+      "difference": -4.381222545972093,
+      "ci95": [
+        -4.8922979901209365,
+        -3.8591058136197676
+      ],
+      "decrease_equal_increase": [
+        118,
+        1,
+        9
+      ]
+    },
+    {
+      "passenger_multiplier": 0.5,
+      "cargo_multiplier": 0.5,
+      "reduction_pct": 5.964976788400567,
+      "shared": 69.06364652896346,
+      "separated": 73.44459986313302,
+      "difference": -4.3809533341695595,
+      "ci95": [
+        -4.89193909853125,
+        -3.8587858790689364
+      ],
+      "decrease_equal_increase": [
+        118,
+        1,
+        9
+      ]
+    },
+    {
+      "passenger_multiplier": 0.5,
+      "cargo_multiplier": 1,
+      "reduction_pct": 5.964205085551966,
+      "shared": 69.06890487615766,
+      "separated": 73.44958899852469,
+      "difference": -4.380684122367027,
+      "ci95": [
+        -4.891579951555335,
+        -3.858561419959226
+      ],
+      "decrease_equal_increase": [
+        117,
+        1,
+        10
+      ]
+    },
+    {
+      "passenger_multiplier": 0.5,
+      "cargo_multiplier": 2,
+      "reduction_pct": 5.96266199432408,
+      "shared": 69.07942157054607,
+      "separated": 73.45956726930802,
+      "difference": -4.380145698761961,
+      "ci95": [
+        -4.890856385084862,
+        -3.8578358724304196
+      ],
+      "decrease_equal_increase": [
+        117,
+        1,
+        10
+      ]
+    },
+    {
+      "passenger_multiplier": 1,
+      "cargo_multiplier": 0,
+      "reduction_pct": 5.938494891912386,
+      "shared": 69.32749747328967,
+      "separated": 73.70443136501409,
+      "difference": -4.376933891724432,
+      "ci95": [
+        -4.887818552211419,
+        -3.8551414097225227
+      ],
+      "decrease_equal_increase": [
+        117,
+        1,
+        10
+      ]
+    },
+    {
+      "passenger_multiplier": 1,
+      "cargo_multiplier": 0.5,
+      "reduction_pct": 5.9377277018448495,
+      "shared": 69.33275582048387,
+      "separated": 73.70942050040577,
+      "difference": -4.3766646799219,
+      "ci95": [
+        -4.887458429145257,
+        -3.8548754966209327
+      ],
+      "decrease_equal_increase": [
+        117,
+        1,
+        10
+      ]
+    },
+    {
+      "passenger_multiplier": 1,
+      "cargo_multiplier": 1,
+      "reduction_pct": 5.93696061562716,
+      "shared": 69.33801416767807,
+      "separated": 73.71440963579744,
+      "difference": -4.376395468119366,
+      "ci95": [
+        -4.887098306079096,
+        -3.854609583519344
+      ],
+      "decrease_equal_increase": [
+        117,
+        1,
+        10
+      ]
+    },
+    {
+      "passenger_multiplier": 1,
+      "cargo_multiplier": 2,
+      "reduction_pct": 5.935426754656995,
+      "shared": 69.34853086206647,
+      "separated": 73.72438790658077,
+      "difference": -4.3758570445143015,
+      "ci95": [
+        -4.8863774302280785,
+        -3.854077757316164
+      ],
+      "decrease_equal_increase": [
+        117,
+        1,
+        10
+      ]
+    },
+    {
+      "passenger_multiplier": 2,
+      "cargo_multiplier": 0,
+      "reduction_pct": 5.884570828330382,
+      "shared": 69.86571605633046,
+      "separated": 74.23407263955957,
+      "difference": -4.368356583229108,
+      "ci95": [
+        -4.877854886294095,
+        -3.846835960266482
+      ],
+      "decrease_equal_increase": [
+        117,
+        1,
+        10
+      ]
+    },
+    {
+      "passenger_multiplier": 2,
+      "cargo_multiplier": 0.5,
+      "reduction_pct": 5.883812735494993,
+      "shared": 69.87097440352466,
+      "separated": 74.23906177495124,
+      "difference": -4.368087371426576,
+      "ci95": [
+        -4.877539000716075,
+        -3.846558667687409
+      ],
+      "decrease_equal_increase": [
+        117,
+        1,
+        10
+      ]
+    },
+    {
+      "passenger_multiplier": 2,
+      "cargo_multiplier": 1,
+      "reduction_pct": 5.883054744545957,
+      "shared": 69.87623275071886,
+      "separated": 74.2440509103429,
+      "difference": -4.3678181596240435,
+      "ci95": [
+        -4.877283280702418,
+        -3.846281375108336
+      ],
+      "decrease_equal_increase": [
+        117,
+        1,
+        10
+      ]
+    },
+    {
+      "passenger_multiplier": 2,
+      "cargo_multiplier": 2,
+      "reduction_pct": 5.881539068224791,
+      "shared": 69.88674944510728,
+      "separated": 74.25402918112624,
+      "difference": -4.367279736018977,
+      "ci95": [
+        -4.87663761000507,
+        -3.8457723110178876
+      ],
+      "decrease_equal_increase": [
+        117,
+        1,
+        10
+      ]
+    }
+  ],
+  "records": [
+    {
+      "instance": 0,
+      "shared": {
+        "terms": [
+          354.3257322460413,
+          27.11762594985509,
+          27.253046833451485
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.707743588686043,
+            "max_onboard_min": 54.82672610878957
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 39.794976082509095,
+            "max_onboard_min": 109.75182522833386
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          353.0774091333151,
+          28.465744159903906,
+          24.972583967704672
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.005559191033285,
+            "max_onboard_min": 54.82672610878957
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 35.06293613981952,
+            "max_onboard_min": 88.01203036308323
+          }
+        }
+      }
+    },
+    {
+      "instance": 1,
+      "shared": {
+        "terms": [
+          362.1415043771267,
+          32.15594002730338,
+          23.43802817649539
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 35,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.56743465491708,
+            "max_onboard_min": 48.56718559563177
+          },
+          "cargo": {
+            "orders": 13,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 53.8917442732134,
+            "max_onboard_min": 105.44087192416221
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          368.2162896990776,
+          37.87390117194238,
+          22.754218281892868
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 35,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 29.592783850857256,
+            "max_onboard_min": 50.08135561645048
+          },
+          "cargo": {
+            "orders": 13,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 52.74518719945974,
+            "max_onboard_min": 106.12514995783606
+          }
+        }
+      }
+    },
+    {
+      "instance": 2,
+      "shared": {
+        "terms": [
+          369.66782411932945,
+          31.18417497151252,
+          35.61362279598923
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.47951590589121,
+            "max_onboard_min": 47.04182521998895
+          },
+          "cargo": {
+            "orders": 21,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 47.63748162080147,
+            "max_onboard_min": 105.97189389355506
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          376.00061759352684,
+          28.393715091378184,
+          25.384213051376957
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.711331041795916,
+            "max_onboard_min": 46.34227475523957
+          },
+          "cargo": {
+            "orders": 21,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 36.91923030359412,
+            "max_onboard_min": 97.23150238394737
+          }
+        }
+      }
+    },
+    {
+      "instance": 3,
+      "shared": {
+        "terms": [
+          377.2679175361991,
+          23.96533408351966,
+          31.94553247868402
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 19.08506095203865,
+            "max_onboard_min": 41.84458413720144
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 49.52328419499113,
+            "max_onboard_min": 136.65928852558196
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          418.2003662362695,
+          22.38996910316655,
+          32.18573981472393
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 17.600957410602756,
+            "max_onboard_min": 42.29743427038201
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 1,
+            "lateness_min": 1.7761292159562458,
+            "mean_onboard_min": 43.45354161635051,
+            "max_onboard_min": 128.71918407082597
+          }
+        }
+      }
+    },
+    {
+      "instance": 4,
+      "shared": {
+        "terms": [
+          376.64071506261826,
+          19.761592403510182,
+          45.11047623494644
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 24,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.97628968860958,
+            "max_onboard_min": 45.346244663000235
+          },
+          "cargo": {
+            "orders": 26,
+            "late_orders": 2,
+            "lateness_min": 4.341893903911966,
+            "mean_onboard_min": 57.842153464945575,
+            "max_onboard_min": 121.38721936941181
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          396.0112629979849,
+          18.68612675963416,
+          30.554453905104765
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 24,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.309537505265382,
+            "max_onboard_min": 52.54631111025823
+          },
+          "cargo": {
+            "orders": 26,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 39.189403733095375,
+            "max_onboard_min": 123.59967300295843
+          }
+        }
+      }
+    },
+    {
+      "instance": 5,
+      "shared": {
+        "terms": [
+          419.9950951039791,
+          31.296817436955184,
+          18.018653948481216
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.069823468612036,
+            "max_onboard_min": 45.8510086834432
+          },
+          "cargo": {
+            "orders": 17,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 33.528635602444446,
+            "max_onboard_min": 88.75879874825465
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          433.25099793076515,
+          32.11523547624984,
+          21.724582939984067
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.674800245938023,
+            "max_onboard_min": 47.61678761243829
+          },
+          "cargo": {
+            "orders": 17,
+            "late_orders": 1,
+            "lateness_min": 5.30228810012396,
+            "mean_onboard_min": 37.688972271102365,
+            "max_onboard_min": 99.17162373661995
+          }
+        }
+      }
+    },
+    {
+      "instance": 6,
+      "shared": {
+        "terms": [
+          398.91293919086456,
+          34.23694021642508,
+          32.3135612761765
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.888115040357135,
+            "max_onboard_min": 45.28346934914602
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.07674817642894,
+            "max_onboard_min": 118.02214555442376
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          436.46571181714535,
+          32.337776557173555,
+          37.31495096193731
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.718206151598903,
+            "max_onboard_min": 52.37045431137098
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 1,
+            "lateness_min": 5.746334105730142,
+            "mean_onboard_min": 53.494226299324374,
+            "max_onboard_min": 131.47571173310297
+          }
+        }
+      }
+    },
+    {
+      "instance": 7,
+      "shared": {
+        "terms": [
+          395.24447453022003,
+          30.404025816368282,
+          24.146176137115283
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.729320056135663,
+            "max_onboard_min": 51.68846529722231
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 46.72532712977002,
+            "max_onboard_min": 100.37310661375557
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          427.80669832229614,
+          30.755931128420265,
+          34.894453204815974
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.897478337970497,
+            "max_onboard_min": 47.338172167539554
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 2,
+            "lateness_min": 14.061199910939592,
+            "mean_onboard_min": 57.558999664297396,
+            "max_onboard_min": 136.58289586007635
+          }
+        }
+      }
+    },
+    {
+      "instance": 8,
+      "shared": {
+        "terms": [
+          383.960750374943,
+          27.811543071074862,
+          30.65623667392832
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.949826425407135,
+            "max_onboard_min": 48.72312431037443
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 53.652445749183755,
+            "max_onboard_min": 131.16338118910812
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          413.0438360311091,
+          26.476559587783562,
+          35.52377832101557
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.348359728232044,
+            "max_onboard_min": 46.69036352634443
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 1,
+            "lateness_min": 27.0991419106727,
+            "mean_onboard_min": 54.465362930278374,
+            "max_onboard_min": 134.93447966873688
+          }
+        }
+      }
+    },
+    {
+      "instance": 9,
+      "shared": {
+        "terms": [
+          350.57016906142235,
+          31.90275792028831,
+          24.60431037580248
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.136077221161898,
+            "max_onboard_min": 46.88326424360284
+          },
+          "cargo": {
+            "orders": 21,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 55.11452099148731,
+            "max_onboard_min": 124.81373130530166
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          366.72752103209496,
+          31.326744426645313,
+          23.524590700972237
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.564706433436,
+            "max_onboard_min": 47.061873435974206
+          },
+          "cargo": {
+            "orders": 21,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 50.62279638009419,
+            "max_onboard_min": 105.60241118073463
+          }
+        }
+      }
+    },
+    {
+      "instance": 10,
+      "shared": {
+        "terms": [
+          415.2402128279209,
+          33.263269815485685,
+          19.942724811348636
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.80751645111019,
+            "max_onboard_min": 48.73880159854906
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 44.21733255436028,
+            "max_onboard_min": 106.85123080015174
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          432.82221108675003,
+          32.0366342016496,
+          22.271508909896625
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.013247518218165,
+            "max_onboard_min": 45.73644259572042
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 1,
+            "lateness_min": 1.2854285538200827,
+            "mean_onboard_min": 51.311170121034046,
+            "max_onboard_min": 129.72816574573523
+          }
+        }
+      }
+    },
+    {
+      "instance": 11,
+      "shared": {
+        "terms": [
+          391.50401186943054,
+          29.828849690623,
+          35.9026022574363
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.57600400100158,
+            "max_onboard_min": 50.500020325183996
+          },
+          "cargo": {
+            "orders": 21,
+            "late_orders": 1,
+            "lateness_min": 0.48519310355203515,
+            "mean_onboard_min": 58.29434649114108,
+            "max_onboard_min": 124.31152760982513
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          444.4542663991451,
+          25.485396747061383,
+          26.724955295781
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 20.89572374191553,
+            "max_onboard_min": 51.58623681217449
+          },
+          "cargo": {
+            "orders": 21,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 45.82382772224298,
+            "max_onboard_min": 117.73728185892139
+          }
+        }
+      }
+    },
+    {
+      "instance": 12,
+      "shared": {
+        "terms": [
+          355.57728960365057,
+          23.01830193767234,
+          43.39816788676083
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.731069935655082,
+            "max_onboard_min": 49.65443694591514
+          },
+          "cargo": {
+            "orders": 27,
+            "late_orders": 1,
+            "lateness_min": 5.636055193841756,
+            "mean_onboard_min": 53.17558997041655,
+            "max_onboard_min": 129.56217116117486
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          376.69040335994214,
+          22.745315785401214,
+          45.0626678688439
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.804324107413994,
+            "max_onboard_min": 50.98233488202112
+          },
+          "cargo": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 49.430918199320736,
+            "max_onboard_min": 132.94321641325973
+          }
+        }
+      }
+    },
+    {
+      "instance": 13,
+      "shared": {
+        "terms": [
+          360.0477236509323,
+          38.51105156991572,
+          22.359213314408315
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 35,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.9931666507253,
+            "max_onboard_min": 54.302663773298434
+          },
+          "cargo": {
+            "orders": 13,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 52.08764304650531,
+            "max_onboard_min": 102.15863963216577
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          392.27710819244385,
+          37.91291634474715,
+          19.31537587440338
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 35,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.8647272535733,
+            "max_onboard_min": 51.45360893011102
+          },
+          "cargo": {
+            "orders": 13,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.459725553026686,
+            "max_onboard_min": 101.21848192065997
+          }
+        }
+      }
+    },
+    {
+      "instance": 14,
+      "shared": {
+        "terms": [
+          353.82898296415806,
+          26.619983542729827,
+          27.051953632326434
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.61534670500887,
+            "max_onboard_min": 53.75682241469626
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 50.68852496179025,
+            "max_onboard_min": 125.95110408961816
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          382.6827246695757,
+          24.145865497000987,
+          25.314457879958177
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 21.114354365638352,
+            "max_onboard_min": 48.65406274795532
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 45.590314224926175,
+            "max_onboard_min": 125.93602372705988
+          }
+        }
+      }
+    },
+    {
+      "instance": 15,
+      "shared": {
+        "terms": [
+          362.57596173882484,
+          32.52331608385964,
+          34.897375940431516
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.684202642313135,
+            "max_onboard_min": 49.21351593732851
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 1,
+            "lateness_min": 12.48941409587907,
+            "mean_onboard_min": 51.42444477467388,
+            "max_onboard_min": 151.27827823162121
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          385.40874218195677,
+          34.53211532779296,
+          26.07973229808564
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.747547677851205,
+            "max_onboard_min": 50.52411188185232
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 36.99238917028371,
+            "max_onboard_min": 110.37538003921505
+          }
+        }
+      }
+    },
+    {
+      "instance": 16,
+      "shared": {
+        "terms": [
+          379.65102407336235,
+          30.669537855465673,
+          32.53469439758077
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.526188372604366,
+            "max_onboard_min": 44.10733558237574
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 53.96846016065087,
+            "max_onboard_min": 123.7969988286499
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          396.4181608259678,
+          27.204362326030154,
+          36.33880033789177
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 21.845792934058217,
+            "max_onboard_min": 43.050544470548715
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 1,
+            "lateness_min": 37.12739771604589,
+            "mean_onboard_min": 58.07377183006016,
+            "max_onboard_min": 119.43006375432049
+          }
+        }
+      }
+    },
+    {
+      "instance": 17,
+      "shared": {
+        "terms": [
+          386.07784789800644,
+          31.33780580146026,
+          33.20187997203824
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.070524630618568,
+            "max_onboard_min": 57.328200727701315
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 59.79936930276466,
+            "max_onboard_min": 116.83519902080306
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          423.5510750710964,
+          29.85361777889964,
+          29.974195989142647
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.773162334129765,
+            "max_onboard_min": 51.12259232997907
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 47.83795288279664,
+            "max_onboard_min": 95.53430069983023
+          }
+        }
+      }
+    },
+    {
+      "instance": 18,
+      "shared": {
+        "terms": [
+          395.5958810299635,
+          36.515447735490554,
+          25.41535953256768
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.845423697070704,
+            "max_onboard_min": 43.43723469972623
+          },
+          "cargo": {
+            "orders": 17,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 42.473496387110096,
+            "max_onboard_min": 128.18116673827183
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          395.77187921106815,
+          33.029730341064976,
+          22.1580086708208
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.68511536311025,
+            "max_onboard_min": 54.63109311461466
+          },
+          "cargo": {
+            "orders": 17,
+            "late_orders": 1,
+            "lateness_min": 1.5222398042679686,
+            "mean_onboard_min": 37.24684289974331,
+            "max_onboard_min": 118.62462347745904
+          }
+        }
+      }
+    },
+    {
+      "instance": 19,
+      "shared": {
+        "terms": [
+          384.817088752985,
+          27.940508208300948,
+          32.50399077333268
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.938320966230535,
+            "max_onboard_min": 54.38381803035753
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 43.559013904436874,
+            "max_onboard_min": 124.51306262612356
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          403.8865467905998,
+          25.501836289557815,
+          30.736626007142306
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.287389321459695,
+            "max_onboard_min": 54.38381803035753
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 52.84218572177333,
+            "max_onboard_min": 111.05639657378227
+          }
+        }
+      }
+    },
+    {
+      "instance": 20,
+      "shared": {
+        "terms": [
+          352.0068731158972,
+          27.152037165562508,
+          38.968138071229035
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.09466569604623,
+            "max_onboard_min": 51.1497388780117
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 55.55038852921955,
+            "max_onboard_min": 133.6278351098303
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          364.1394540965557,
+          29.829129740489584,
+          31.68074127094023
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 20.80226544956016,
+            "max_onboard_min": 57.65943861007699
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.42220772193247,
+            "max_onboard_min": 92.4416158497337
+          }
+        }
+      }
+    },
+    {
+      "instance": 21,
+      "shared": {
+        "terms": [
+          347.11593776382506,
+          34.37438717030489,
+          28.313816494217395
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.00973928103448,
+            "max_onboard_min": 45.175543069839605
+          },
+          "cargo": {
+            "orders": 15,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 62.153961251117444,
+            "max_onboard_min": 123.49037195742177
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          386.8417915198952,
+          32.01778309164506,
+          23.062799932362253
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.45986589397691,
+            "max_onboard_min": 51.246599346399435
+          },
+          "cargo": {
+            "orders": 15,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 47.01116002202045,
+            "max_onboard_min": 120.6584325134758
+          }
+        }
+      }
+    },
+    {
+      "instance": 22,
+      "shared": {
+        "terms": [
+          421.54699966311455,
+          38.79458009602115,
+          17.52900038668465
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 38,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.549489389614877,
+            "max_onboard_min": 47.90966525673866
+          },
+          "cargo": {
+            "orders": 12,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 49.23744743317372,
+            "max_onboard_min": 115.30112314224269
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          435.82817751169205,
+          36.916468422587144,
+          23.70472439929256
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 38,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.90628003093761,
+            "max_onboard_min": 53.84837892651575
+          },
+          "cargo": {
+            "orders": 12,
+            "late_orders": 2,
+            "lateness_min": 12.040174931288448,
+            "mean_onboard_min": 63.53937768936172,
+            "max_onboard_min": 140.78892686963115
+          }
+        }
+      }
+    },
+    {
+      "instance": 23,
+      "shared": {
+        "terms": [
+          386.9739264845848,
+          28.348845216052503,
+          31.982899726778513
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.148202105714372,
+            "max_onboard_min": 49.90988745912922
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 58.98147909931456,
+            "max_onboard_min": 129.53195276856428
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          398.3550420701504,
+          25.086482861713726,
+          31.117508553967827
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 20.56391542430586,
+            "max_onboard_min": 46.267285555601205
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 57.028738564958815,
+            "max_onboard_min": 118.95343132317109
+          }
+        }
+      }
+    },
+    {
+      "instance": 24,
+      "shared": {
+        "terms": [
+          364.04084204137325,
+          30.58134153130816,
+          24.27279325121372
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.490014903247403,
+            "max_onboard_min": 49.15360535681252
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 46.4915318607942,
+            "max_onboard_min": 102.69484877586365
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          393.6203251481056,
+          32.28513898993166,
+          28.1295716759274
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.68442072250673,
+            "max_onboard_min": 41.23321549594415
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 51.027351981715206,
+            "max_onboard_min": 135.2193228229882
+          }
+        }
+      }
+    },
+    {
+      "instance": 25,
+      "shared": {
+        "terms": [
+          379.0215059518814,
+          26.433096346852103,
+          34.04535675653994
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.240486841316265,
+            "max_onboard_min": 46.043553248048
+          },
+          "cargo": {
+            "orders": 21,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 56.94546929507393,
+            "max_onboard_min": 133.30283801257636
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          409.380335688591,
+          26.55105318195912,
+          40.59263022091864
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.44760935913244,
+            "max_onboard_min": 50.12948477268232
+          },
+          "cargo": {
+            "orders": 21,
+            "late_orders": 1,
+            "lateness_min": 0.10892607271692611,
+            "mean_onboard_min": 64.45450522857064,
+            "max_onboard_min": 138.1190769821407
+          }
+        }
+      }
+    },
+    {
+      "instance": 26,
+      "shared": {
+        "terms": [
+          414.48854398727417,
+          38.06106626246298,
+          30.218520261979478
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.346012360471203,
+            "max_onboard_min": 48.722468107938894
+          },
+          "cargo": {
+            "orders": 16,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 57.250809830613605,
+            "max_onboard_min": 120.63826308399477
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          457.43463546037674,
+          34.41103746453393,
+          32.51611548515885
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.52215425560584,
+            "max_onboard_min": 49.28350275009883
+          },
+          "cargo": {
+            "orders": 16,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 58.297599918209166,
+            "max_onboard_min": 117.35691002011329
+          }
+        }
+      }
+    },
+    {
+      "instance": 27,
+      "shared": {
+        "terms": [
+          379.6356582045555,
+          24.970925900450826,
+          36.25670876525653
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.860416202843247,
+            "max_onboard_min": 51.190711498260626
+          },
+          "cargo": {
+            "orders": 24,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 50.0578143419699,
+            "max_onboard_min": 123.93752042949217
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          398.9963427186012,
+          25.75752756049503,
+          36.41904803029826
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.77841067373757,
+            "max_onboard_min": 53.19829997420328
+          },
+          "cargo": {
+            "orders": 24,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 50.583747009746865,
+            "max_onboard_min": 122.64352995157246
+          }
+        }
+      }
+    },
+    {
+      "instance": 28,
+      "shared": {
+        "terms": [
+          352.5983781218529,
+          32.95796195289856,
+          27.447714035863505
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.471835528686693,
+            "max_onboard_min": 51.443949580192694
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 1,
+            "lateness_min": 4.9795328378677794,
+            "mean_onboard_min": 47.370525005646115,
+            "max_onboard_min": 113.78131824731831
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          388.5286554694176,
+          29.45157794473024,
+          28.580536214810667
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.357396616041672,
+            "max_onboard_min": 49.99114134907735
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 40.7423639494927,
+            "max_onboard_min": 108.5986370667819
+          }
+        }
+      }
+    },
+    {
+      "instance": 29,
+      "shared": {
+        "terms": [
+          379.62920185923576,
+          36.424020448011206,
+          23.53491990261182
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 36,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.022139719997895,
+            "max_onboard_min": 49.87723973393457
+          },
+          "cargo": {
+            "orders": 14,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 52.21609494436008,
+            "max_onboard_min": 126.97374925017357
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          403.39260029792786,
+          36.66443733874386,
+          20.66970664008399
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 36,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.893299056217117,
+            "max_onboard_min": 54.579063132405494
+          },
+          "cargo": {
+            "orders": 14,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 50.42891986242371,
+            "max_onboard_min": 116.93285572528865
+          }
+        }
+      }
+    },
+    {
+      "instance": 30,
+      "shared": {
+        "terms": [
+          397.8916101157665,
+          32.81214906640573,
+          41.95533095187287
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.236869251186228,
+            "max_onboard_min": 51.70141598582276
+          },
+          "cargo": {
+            "orders": 17,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 73.69360677459679,
+            "max_onboard_min": 120.46974214911508
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          402.57926070690155,
+          32.185361980258406,
+          22.907501126689162
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.371231176636474,
+            "max_onboard_min": 47.01077020168313
+          },
+          "cargo": {
+            "orders": 17,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 49.27846916019926,
+            "max_onboard_min": 136.95924177020834
+          }
+        }
+      }
+    },
+    {
+      "instance": 31,
+      "shared": {
+        "terms": [
+          391.4799534678459,
+          32.600498054670226,
+          21.637713699041445
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.586462191306097,
+            "max_onboard_min": 61.75408449769037
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 49.64020368208499,
+            "max_onboard_min": 117.02872328460259
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          411.9811817444861,
+          30.64281926772873,
+          23.900132627090823
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.475752306461843,
+            "max_onboard_min": 61.75408449769037
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 49.746160859863025,
+            "max_onboard_min": 110.95594315230834
+          }
+        }
+      }
+    },
+    {
+      "instance": 32,
+      "shared": {
+        "terms": [
+          372.74179008603096,
+          26.7268567617848,
+          30.396640375040477
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.471284831964237,
+            "max_onboard_min": 46.07673671096542
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 49.0977273086708,
+            "max_onboard_min": 122.34357471764135
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          392.806303024292,
+          26.947213267581862,
+          27.053963118235806
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.971628266957534,
+            "max_onboard_min": 54.04881135374325
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 45.07147127017389,
+            "max_onboard_min": 103.36331125348828
+          }
+        }
+      }
+    },
+    {
+      "instance": 33,
+      "shared": {
+        "terms": [
+          366.02311858534813,
+          31.66092356998176,
+          20.120987748125795
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.509980478741547,
+            "max_onboard_min": 53.20789271593107
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 40.867082312392775,
+            "max_onboard_min": 105.52516669034958
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          421.8878419995308,
+          31.324568526356543,
+          18.10016581771449
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.990938048424397,
+            "max_onboard_min": 44.92365485429772
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 39.897569728394416,
+            "max_onboard_min": 94.21165949106246
+          }
+        }
+      }
+    },
+    {
+      "instance": 34,
+      "shared": {
+        "terms": [
+          400.2394476979971,
+          31.909849889579817,
+          27.213139466654912
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.763715933659174,
+            "max_onboard_min": 45.980940252542624
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 58.67397507745787,
+            "max_onboard_min": 116.28668166697068
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          422.5892859958112,
+          31.414726481939915,
+          28.471776233713822
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.854019770398764,
+            "max_onboard_min": 49.164258867502255
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 59.056261794719326,
+            "max_onboard_min": 134.01343350112478
+          }
+        }
+      }
+    },
+    {
+      "instance": 35,
+      "shared": {
+        "terms": [
+          402.156667586416,
+          34.9203176893872,
+          20.670200345563217
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 35,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.488382506862852,
+            "max_onboard_min": 49.97717756638316
+          },
+          "cargo": {
+            "orders": 15,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.686872883141135,
+            "max_onboard_min": 112.23991736769698
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          428.9424979239702,
+          37.369389830472926,
+          17.770877953746464
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 35,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.963315683603334,
+            "max_onboard_min": 49.04846870899213
+          },
+          "cargo": {
+            "orders": 15,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 47.35363860651858,
+            "max_onboard_min": 109.50493245944394
+          }
+        }
+      }
+    },
+    {
+      "instance": 36,
+      "shared": {
+        "terms": [
+          377.6473184004426,
+          31.845024256711753,
+          24.799782786934443
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.656780913857602,
+            "max_onboard_min": 43.08157807588586
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 49.96049503547464,
+            "max_onboard_min": 132.96248850971517
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          403.07248643040657,
+          35.74597222352755,
+          27.18389858182151
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 27.167605401755466,
+            "max_onboard_min": 46.83623009920133
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 51.52685660620544,
+            "max_onboard_min": 126.60383270680938
+          }
+        }
+      }
+    },
+    {
+      "instance": 37,
+      "shared": {
+        "terms": [
+          363.2326985001564,
+          30.09252947253522,
+          41.03407722008623
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 27.410534406701792,
+            "max_onboard_min": 48.93006125092519
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 53.40066575712499,
+            "max_onboard_min": 112.41629507392688
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          408.52024549245834,
+          28.24572325970598,
+          35.43304852413579
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.34908596715998,
+            "max_onboard_min": 47.39733392000211
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.96104194288678,
+            "max_onboard_min": 120.79284976422812
+          }
+        }
+      }
+    },
+    {
+      "instance": 38,
+      "shared": {
+        "terms": [
+          343.6027788668871,
+          22.947746610664563,
+          42.08992872207335
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 26,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.19037869372051,
+            "max_onboard_min": 42.67301237583169
+          },
+          "cargo": {
+            "orders": 24,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 57.63062517065572,
+            "max_onboard_min": 132.5419034510857
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          367.02802278101444,
+          21.565205878975,
+          41.045067574087575
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 26,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.44973877874706,
+            "max_onboard_min": 42.67301237583169
+          },
+          "cargo": {
+            "orders": 24,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 52.97105225361895,
+            "max_onboard_min": 126.84627199173008
+          }
+        }
+      }
+    },
+    {
+      "instance": 39,
+      "shared": {
+        "terms": [
+          347.2619088329375,
+          27.854896983747356,
+          15.972626791312454
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.037077133252794,
+            "max_onboard_min": 51.247911438345994
+          },
+          "cargo": {
+            "orders": 17,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 36.46049517699902,
+            "max_onboard_min": 71.37825348973287
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          368.21743243187666,
+          28.9327777078544,
+          23.583884113197932
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.018505155196223,
+            "max_onboard_min": 47.80948349833501
+          },
+          "cargo": {
+            "orders": 17,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 49.8411725676236,
+            "max_onboard_min": 141.67496824264538
+          }
+        }
+      }
+    },
+    {
+      "instance": 40,
+      "shared": {
+        "terms": [
+          380.26775718387216,
+          32.45337979143256,
+          36.81056039515599
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 28.288605193304914,
+            "max_onboard_min": 50.353516682982615
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 54.33328603478162,
+            "max_onboard_min": 119.04645892325831
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          415.08647164702415,
+          31.471684181715222,
+          32.014709947639645
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.587510482221887,
+            "max_onboard_min": 51.79120534658445
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 46.540429866314014,
+            "max_onboard_min": 134.0072352513675
+          }
+        }
+      }
+    },
+    {
+      "instance": 41,
+      "shared": {
+        "terms": [
+          442.2578763514757,
+          27.81626954594543,
+          31.263362415480792
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.22669683665869,
+            "max_onboard_min": 48.06004759669321
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 40.86484885272457,
+            "max_onboard_min": 102.276787877083
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          440.1550729870796,
+          29.65126359692121,
+          29.670953844427746
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.524882241462702,
+            "max_onboard_min": 48.08660499192783
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 40.782253727316935,
+            "max_onboard_min": 135.81415450572976
+          }
+        }
+      }
+    },
+    {
+      "instance": 42,
+      "shared": {
+        "terms": [
+          394.6103489845991,
+          28.564040253691314,
+          29.148563740647152
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.535751749645023,
+            "max_onboard_min": 56.86419220268739
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.96770533360552,
+            "max_onboard_min": 89.90805250033766
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          428.0644821226597,
+          28.6944714018736,
+          30.815362062978302
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.032698538620053,
+            "max_onboard_min": 51.36838017404088
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 50.06362624714782,
+            "max_onboard_min": 128.74822564423127
+          }
+        }
+      }
+    },
+    {
+      "instance": 43,
+      "shared": {
+        "terms": [
+          399.0203247666359,
+          32.93258765102343,
+          36.45014932201234
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.74078481062319,
+            "max_onboard_min": 51.84684643149389
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 59.954029231021956,
+            "max_onboard_min": 132.5718083381654
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          434.0415588468313,
+          30.07713296582083,
+          29.576136885648996
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.303785678232124,
+            "max_onboard_min": 46.87547908723367
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 56.99918403724837,
+            "max_onboard_min": 120.11744458973425
+          }
+        }
+      }
+    },
+    {
+      "instance": 44,
+      "shared": {
+        "terms": [
+          385.58256398141384,
+          29.140826916799668,
+          34.73763650661788
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 27.004538123309654,
+            "max_onboard_min": 51.45504739880579
+          },
+          "cargo": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 49.06225253261638,
+            "max_onboard_min": 115.92394407838626
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          394.4848155230284,
+          21.857559620309583,
+          37.255765543724394
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 19.951987179815806,
+            "max_onboard_min": 55.05125525593762
+          },
+          "cargo": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 59.753573151379875,
+            "max_onboard_min": 128.13196974992758
+          }
+        }
+      }
+    },
+    {
+      "instance": 45,
+      "shared": {
+        "terms": [
+          375.41074155271053,
+          22.966353144918255,
+          36.075857190897224
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 20.156479547421185,
+            "max_onboard_min": 42.15440565347684
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 1,
+            "lateness_min": 0.6974059492355167,
+            "mean_onboard_min": 49.47146723484229,
+            "max_onboard_min": 141.628301650286
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          410.1481558084488,
+          24.810655210090072,
+          33.80626786959373
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 21.21817988157274,
+            "max_onboard_min": 49.60456573963178
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 41.354665702451946,
+            "max_onboard_min": 114.19864752888714
+          }
+        }
+      }
+    },
+    {
+      "instance": 46,
+      "shared": {
+        "terms": [
+          405.1390934884548,
+          26.874259129364496,
+          32.48942067551329
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 19.709171041846282,
+            "max_onboard_min": 46.16232642531408
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 49.973939119527806,
+            "max_onboard_min": 119.39791928976796
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          418.7097561657429,
+          30.625783427709564,
+          26.276764302544453
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.21088026319785,
+            "max_onboard_min": 51.60690540075315
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 46.68405104552712,
+            "max_onboard_min": 98.90206298232087
+          }
+        }
+      }
+    },
+    {
+      "instance": 47,
+      "shared": {
+        "terms": [
+          407.6388986185193,
+          33.93386393894979,
+          22.172188530193466
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.815823543060148,
+            "max_onboard_min": 49.08265766501401
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 1,
+            "lateness_min": 0.5271597504620473,
+            "mean_onboard_min": 43.57692126929767,
+            "max_onboard_min": 111.40406996011755
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          424.82227163016796,
+          33.49281608089619,
+          24.179432428704583
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.95000608466221,
+            "max_onboard_min": 46.22207665443433
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 49.082113357881816,
+            "max_onboard_min": 117.70183378458036
+          }
+        }
+      }
+    },
+    {
+      "instance": 48,
+      "shared": {
+        "terms": [
+          389.31585966050625,
+          22.45680510030525,
+          46.74909964394305
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.681986844410122,
+            "max_onboard_min": 40.67558804154409
+          },
+          "cargo": {
+            "orders": 26,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.5332474923479,
+            "max_onboard_min": 136.9666181076323
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          386.57008385658264,
+          25.83844198008106,
+          37.934385682588115
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.43302083792898,
+            "max_onboard_min": 40.36602897942075
+          },
+          "cargo": {
+            "orders": 26,
+            "late_orders": 1,
+            "lateness_min": 0.44194248318689233,
+            "mean_onboard_min": 47.731686312991926,
+            "max_onboard_min": 116.14761382341385
+          }
+        }
+      }
+    },
+    {
+      "instance": 49,
+      "shared": {
+        "terms": [
+          411.3392773270607,
+          26.829465850936113,
+          27.75235440801578
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.753602805836497,
+            "max_onboard_min": 50.02985322475446
+          },
+          "cargo": {
+            "orders": 21,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 49.2415081922498,
+            "max_onboard_min": 129.67609289288566
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          429.78276190161705,
+          24.826765825960628,
+          25.811041379192748
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 20.081787393524742,
+            "max_onboard_min": 43.44078567624109
+          },
+          "cargo": {
+            "orders": 21,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 43.866321546690884,
+            "max_onboard_min": 120.35431851446667
+          }
+        }
+      }
+    },
+    {
+      "instance": 50,
+      "shared": {
+        "terms": [
+          378.90044290944934,
+          32.906007054306066,
+          24.830283255748192
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.669512536476567,
+            "max_onboard_min": 53.63512811064737
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 43.5891943131998,
+            "max_onboard_min": 102.21205441653737
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          416.0970368385315,
+          28.963623919952067,
+          24.453464608437297
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.83496549672318,
+            "max_onboard_min": 49.7265464589001
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 41.38934866271244,
+            "max_onboard_min": 96.51130937039873
+          }
+        }
+      }
+    },
+    {
+      "instance": 51,
+      "shared": {
+        "terms": [
+          396.29110135138035,
+          25.411345674410864,
+          37.37616915278799
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 21.094145402312307,
+            "max_onboard_min": 50.31665825843824
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 58.74893949096186,
+            "max_onboard_min": 125.4072037786247
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          397.28121952712536,
+          25.103095014858713,
+          37.177655320646096
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 21.660791584157554,
+            "max_onboard_min": 50.31665825843824
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 57.90342969261123,
+            "max_onboard_min": 127.73738595843362
+          }
+        }
+      }
+    },
+    {
+      "instance": 52,
+      "shared": {
+        "terms": [
+          398.6927844733,
+          27.550851590169806,
+          35.707054115025585
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.578560035261898,
+            "max_onboard_min": 50.3539454340936
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 52.211252093153234,
+            "max_onboard_min": 115.53041276335755
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          427.33700086176395,
+          26.75403868977149,
+          33.89896277462171
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.044499628659793,
+            "max_onboard_min": 44.26086017489446
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 47.81354456297737,
+            "max_onboard_min": 124.65213596820831
+          }
+        }
+      }
+    },
+    {
+      "instance": 53,
+      "shared": {
+        "terms": [
+          410.5145368501544,
+          37.463378121511084,
+          26.266088597740463
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.23364361008524,
+            "max_onboard_min": 49.30237215757387
+          },
+          "cargo": {
+            "orders": 16,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 63.87829499848901,
+            "max_onboard_min": 128.29329925775534
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          421.10002839937806,
+          37.917446955769336,
+          17.93549727899005
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.93307242893126,
+            "max_onboard_min": 50.61455999314802
+          },
+          "cargo": {
+            "orders": 16,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.401955564273656,
+            "max_onboard_min": 91.27514916658406
+          }
+        }
+      }
+    },
+    {
+      "instance": 54,
+      "shared": {
+        "terms": [
+          355.4038202399388,
+          22.300827626296563,
+          26.789155091427162
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.17633658804004,
+            "max_onboard_min": 43.727494239807214
+          },
+          "cargo": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.46771357834347,
+            "max_onboard_min": 127.83593340218118
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          395.2573251128197,
+          22.964597959040276,
+          25.96606117141723
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 20.962505530715017,
+            "max_onboard_min": 52.44905152916921
+          },
+          "cargo": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.32189242959033,
+            "max_onboard_min": 125.36307705938846
+          }
+        }
+      }
+    },
+    {
+      "instance": 55,
+      "shared": {
+        "terms": [
+          394.0811633467674,
+          27.177371065430684,
+          38.103146910990006
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.611546155065348,
+            "max_onboard_min": 44.484525002539286
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 51.07499076934036,
+            "max_onboard_min": 129.0343850255016
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          407.3856824338436,
+          25.744569266500534,
+          31.85270786647493
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.198800215763708,
+            "max_onboard_min": 51.856075420975856
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 40.66425580091107,
+            "max_onboard_min": 110.03091770410563
+          }
+        }
+      }
+    },
+    {
+      "instance": 56,
+      "shared": {
+        "terms": [
+          369.55401603132486,
+          23.847552972686515,
+          34.066390293436484
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.84462168961768,
+            "max_onboard_min": 41.766661405563354
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 57.142975052899736,
+            "max_onboard_min": 123.11202822625646
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          395.3511601956561,
+          23.50719983908056,
+          36.24642196153194
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 19.728694625794926,
+            "max_onboard_min": 41.48073962330827
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 1,
+            "lateness_min": 0.5166074484591832,
+            "mean_onboard_min": 60.62137570015531,
+            "max_onboard_min": 142.76570717990444
+          }
+        }
+      }
+    },
+    {
+      "instance": 57,
+      "shared": {
+        "terms": [
+          383.06421104073524,
+          25.89013395225273,
+          32.66276384342167
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.976590114485127,
+            "max_onboard_min": 49.16474211215956
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 58.864400240499705,
+            "max_onboard_min": 117.58337310701656
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          413.0371175184846,
+          26.884679472508342,
+          28.33029065588277
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 21.830313061781506,
+            "max_onboard_min": 49.42044550180448
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.26077475789948,
+            "max_onboard_min": 118.77257579192566
+          }
+        }
+      }
+    },
+    {
+      "instance": 58,
+      "shared": {
+        "terms": [
+          374.28613752126694,
+          27.264810724550415,
+          26.65694955625101
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 21.083021387457887,
+            "max_onboard_min": 52.794248700142035
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 53.44244457997,
+            "max_onboard_min": 104.92913563549536
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          390.2730883359909,
+          32.44321578505222,
+          28.201784635838315
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.686382457614005,
+            "max_onboard_min": 53.35612589120878
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 54.66350714705497,
+            "max_onboard_min": 133.27884167432785
+          }
+        }
+      }
+    },
+    {
+      "instance": 59,
+      "shared": {
+        "terms": [
+          350.39019932970405,
+          20.28652545346019,
+          46.202423575231094
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.056052923388812,
+            "max_onboard_min": 51.29075878858579
+          },
+          "cargo": {
+            "orders": 26,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 56.52985549245331,
+            "max_onboard_min": 137.08604304492482
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          406.56991424784064,
+          17.139652901363938,
+          41.77916001919175
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 19.043379195034525,
+            "max_onboard_min": 41.05046698451055
+          },
+          "cargo": {
+            "orders": 26,
+            "late_orders": 1,
+            "lateness_min": 3.0288212746386023,
+            "mean_onboard_min": 52.24258756308037,
+            "max_onboard_min": 105.5087335556749
+          }
+        }
+      }
+    },
+    {
+      "instance": 60,
+      "shared": {
+        "terms": [
+          443.5222009420395,
+          42.82094343554688,
+          17.415985592715543
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 37,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.154854499307092,
+            "max_onboard_min": 57.55782884359377
+          },
+          "cargo": {
+            "orders": 12,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 44.634379360824944,
+            "max_onboard_min": 128.65373146534006
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          418.8407736122608,
+          43.972205219647215,
+          18.377271828399472
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 37,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.910843146109144,
+            "max_onboard_min": 55.17289853096017
+          },
+          "cargo": {
+            "orders": 12,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 44.87829870730652,
+            "max_onboard_min": 99.64317297935516
+          }
+        }
+      }
+    },
+    {
+      "instance": 61,
+      "shared": {
+        "terms": [
+          365.7963590621948,
+          23.14883693415349,
+          42.173651763927275
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.243770117021175,
+            "max_onboard_min": 56.849456012249036
+          },
+          "cargo": {
+            "orders": 26,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 50.88953557467239,
+            "max_onboard_min": 125.40913456678382
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          406.3695554882288,
+          25.390213638254792,
+          45.13337892025855
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.563176435296995,
+            "max_onboard_min": 48.88875809311884
+          },
+          "cargo": {
+            "orders": 26,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 52.72514416220111,
+            "max_onboard_min": 135.70002450048975
+          }
+        }
+      }
+    },
+    {
+      "instance": 62,
+      "shared": {
+        "terms": [
+          392.62298625707626,
+          31.284204980013154,
+          38.817430086660266
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.0495402823602,
+            "max_onboard_min": 51.06827974319458
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 54.54470890811231,
+            "max_onboard_min": 122.30274796485944
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          412.14294815063477,
+          33.23007451523805,
+          31.06902060430086
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.849040714757827,
+            "max_onboard_min": 50.28400683403028
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.07820381393496,
+            "max_onboard_min": 136.32787978649148
+          }
+        }
+      }
+    },
+    {
+      "instance": 63,
+      "shared": {
+        "terms": [
+          438.04823871701956,
+          26.686473986108147,
+          22.52606282229299
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 21.00434627756479,
+            "max_onboard_min": 48.609339192509395
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 40.96651552096013,
+            "max_onboard_min": 110.12205407023451
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          430.1271453499794,
+          29.201704635969357,
+          27.99007879300075
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.961042866110844,
+            "max_onboard_min": 46.76718226075181
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.87923287376771,
+            "max_onboard_min": 100.5557335317134
+          }
+        }
+      }
+    },
+    {
+      "instance": 64,
+      "shared": {
+        "terms": [
+          378.50410026311874,
+          20.75123303804078,
+          33.86352221145394
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 24,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 21.379677800461707,
+            "max_onboard_min": 47.03126424551023
+          },
+          "cargo": {
+            "orders": 26,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.5730942673982,
+            "max_onboard_min": 121.98298434913205
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          399.10386699438095,
+          25.618709961996686,
+          40.97280068914241
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 24,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.34840390272443,
+            "max_onboard_min": 49.57260163128389
+          },
+          "cargo": {
+            "orders": 26,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 53.741481059445924,
+            "max_onboard_min": 133.8234537541868
+          }
+        }
+      }
+    },
+    {
+      "instance": 65,
+      "shared": {
+        "terms": [
+          377.27792522567324,
+          35.384399168979805,
+          25.396987440376577
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.742293516162356,
+            "max_onboard_min": 51.68718862719821
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 39.215688508265934,
+            "max_onboard_min": 122.80796267429871
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          407.0268270969391,
+          37.31051511963501,
+          25.095537685863142
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.341841014102165,
+            "max_onboard_min": 51.14167445898069
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 42.27882179617889,
+            "max_onboard_min": 104.9756322205068
+          }
+        }
+      }
+    },
+    {
+      "instance": 66,
+      "shared": {
+        "terms": [
+          349.906898021698,
+          26.129020207429072,
+          36.21909649684044
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.107278076311022,
+            "max_onboard_min": 55.30390182137502
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 58.669259713395924,
+            "max_onboard_min": 128.18649955093903
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          415.1344431042671,
+          27.378072183619917,
+          21.92207394056759
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.030553312765264,
+            "max_onboard_min": 52.07824623584756
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 38.395903838069614,
+            "max_onboard_min": 117.97120526433012
+          }
+        }
+      }
+    },
+    {
+      "instance": 67,
+      "shared": {
+        "terms": [
+          379.39114451408386,
+          38.747306148509665,
+          18.397463640525608
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.081741984594995,
+            "max_onboard_min": 50.20470231771448
+          },
+          "cargo": {
+            "orders": 17,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 39.19576349679171,
+            "max_onboard_min": 109.39457961916958
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          392.4181490391493,
+          38.34784057808433,
+          12.510386673870457
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.834849035875415,
+            "max_onboard_min": 51.4080562591554
+          },
+          "cargo": {
+            "orders": 17,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.922866852844518,
+            "max_onboard_min": 64.1531655192373
+          }
+        }
+      }
+    },
+    {
+      "instance": 68,
+      "shared": {
+        "terms": [
+          383.3235169649124,
+          34.44917130876279,
+          21.610706088070064
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 27.380465787780683,
+            "max_onboard_min": 50.26725357770928
+          },
+          "cargo": {
+            "orders": 16,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.46201380877766,
+            "max_onboard_min": 117.2184960991148
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          412.26870664954185,
+          31.336916216398258,
+          18.15838773092164
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.72464220751739,
+            "max_onboard_min": 52.75029198825372
+          },
+          "cargo": {
+            "orders": 16,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 33.67714913003152,
+            "max_onboard_min": 82.75418767333043
+          }
+        }
+      }
+    },
+    {
+      "instance": 69,
+      "shared": {
+        "terms": [
+          366.2115220427513,
+          35.354428982157,
+          19.101699836842574
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.24006810828172,
+            "max_onboard_min": 51.95683412253878
+          },
+          "cargo": {
+            "orders": 16,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 42.51344358315699,
+            "max_onboard_min": 88.46998857334299
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          392.47881030943245,
+          32.61139557935874,
+          19.238541084960037
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.066954286659513,
+            "max_onboard_min": 51.95683412253878
+          },
+          "cargo": {
+            "orders": 16,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 46.45850528010493,
+            "max_onboard_min": 107.87493726611146
+          }
+        }
+      }
+    },
+    {
+      "instance": 70,
+      "shared": {
+        "terms": [
+          366.91693887114525,
+          32.293023120703275,
+          20.390685606260256
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.529337827861376,
+            "max_onboard_min": 55.089365780353674
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 38.169195169955564,
+            "max_onboard_min": 111.88229405880008
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          410.6361117064953,
+          28.266033582948467,
+          25.045126018161962
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 20.92511811405423,
+            "max_onboard_min": 47.10759159922617
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.65950754955423,
+            "max_onboard_min": 107.21287988126278
+          }
+        }
+      }
+    },
+    {
+      "instance": 71,
+      "shared": {
+        "terms": [
+          326.9703665971756,
+          29.582825569022717,
+          38.18493801043008
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.45694679742865,
+            "max_onboard_min": 48.384733557701196
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 1,
+            "lateness_min": 0.7200246155267109,
+            "mean_onboard_min": 65.54282251869658,
+            "max_onboard_min": 130.31282056868116
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          349.17784686386585,
+          31.678424589979553,
+          27.24406931091068
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.89111570869728,
+            "max_onboard_min": 47.49456712603582
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 51.09375151991859,
+            "max_onboard_min": 123.66353622078925
+          }
+        }
+      }
+    },
+    {
+      "instance": 72,
+      "shared": {
+        "terms": [
+          382.8688198328018,
+          31.188757930961117,
+          23.64385276665272
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.294071370555567,
+            "max_onboard_min": 47.21682885289205
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 1,
+            "lateness_min": 0.4692625701429165,
+            "mean_onboard_min": 50.82662697842252,
+            "max_onboard_min": 105.31914871931072
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          398.39656099677086,
+          34.51741400244707,
+          24.973392496193057
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.834179150481425,
+            "max_onboard_min": 55.300291389227
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 47.9169135689736,
+            "max_onboard_min": 93.91178995370865
+          }
+        }
+      }
+    },
+    {
+      "instance": 73,
+      "shared": {
+        "terms": [
+          371.4506931900978,
+          30.580607557457654,
+          30.30045517182025
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.92644701153045,
+            "max_onboard_min": 45.54103852808488
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 53.08701014891276,
+            "max_onboard_min": 115.76472821831729
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          396.97188748419285,
+          32.70713519592971,
+          29.36373444771373
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 27.352982098857595,
+            "max_onboard_min": 52.26268561184419
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 52.25159981455663,
+            "max_onboard_min": 122.32744766771802
+          }
+        }
+      }
+    },
+    {
+      "instance": 74,
+      "shared": {
+        "terms": [
+          360.9886540174484,
+          25.441421500139512,
+          32.44715346260952
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.584478855133106,
+            "max_onboard_min": 48.53603106737154
+          },
+          "cargo": {
+            "orders": 21,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 55.02435573084025,
+            "max_onboard_min": 136.6537558436395
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          380.6077482700348,
+          24.68685341391754,
+          29.64054709706477
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 20.984540592750637,
+            "max_onboard_min": 48.51545700430883
+          },
+          "cargo": {
+            "orders": 21,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 51.43713042140017,
+            "max_onboard_min": 117.87962539494067
+          }
+        }
+      }
+    },
+    {
+      "instance": 75,
+      "shared": {
+        "terms": [
+          380.18546833097935,
+          38.86805932469126,
+          30.697830086452136
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.646032877814296,
+            "max_onboard_min": 49.80762934684762
+          },
+          "cargo": {
+            "orders": 16,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 49.40027301240495,
+            "max_onboard_min": 117.70762440562287
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          409.35442428290844,
+          37.2649580333072,
+          20.557203115433424
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.06655053738236,
+            "max_onboard_min": 51.41736799478544
+          },
+          "cargo": {
+            "orders": 16,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 39.83632665965712,
+            "max_onboard_min": 100.1904650330544
+          }
+        }
+      }
+    },
+    {
+      "instance": 76,
+      "shared": {
+        "terms": [
+          355.8914604485035,
+          31.47205132792181,
+          30.587718363636416
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.666730076074625,
+            "max_onboard_min": 46.27741643786443
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 49.28011552865314,
+            "max_onboard_min": 117.23234492540364
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          417.31300528126303,
+          32.61020822043879,
+          30.97184074351962
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.755739594250972,
+            "max_onboard_min": 53.462504535913595
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 52.05996713150441,
+            "max_onboard_min": 136.9613306522372
+          }
+        }
+      }
+    },
+    {
+      "instance": 77,
+      "shared": {
+        "terms": [
+          359.2121661603451,
+          29.74826855211543,
+          25.299251733076275
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.81211826777359,
+            "max_onboard_min": 46.12865302339209
+          },
+          "cargo": {
+            "orders": 21,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 42.65208037623344,
+            "max_onboard_min": 100.33418029546738
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          408.5444951057434,
+          27.223484163548,
+          21.89715602378294
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.430909279201764,
+            "max_onboard_min": 51.302491486072626
+          },
+          "cargo": {
+            "orders": 21,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 37.56162973812655,
+            "max_onboard_min": 99.71702219545833
+          }
+        }
+      }
+    },
+    {
+      "instance": 78,
+      "shared": {
+        "terms": [
+          399.55809295363724,
+          37.05705755252653,
+          18.892962531790378
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 35,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.720854097179036,
+            "max_onboard_min": 41.64396286010742
+          },
+          "cargo": {
+            "orders": 12,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 47.27124817669398,
+            "max_onboard_min": 97.49785773083559
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          428.33399969525635,
+          42.4116415715705,
+          14.333951915310875
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 35,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.936424203855687,
+            "max_onboard_min": 55.149947762489404
+          },
+          "cargo": {
+            "orders": 12,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 36.410584045574176,
+            "max_onboard_min": 87.94371886923948
+          }
+        }
+      }
+    },
+    {
+      "instance": 79,
+      "shared": {
+        "terms": [
+          383.0400220155716,
+          29.453074997921416,
+          27.11726956168281
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.195850440197574,
+            "max_onboard_min": 50.63626679778082
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 41.95847374082302,
+            "max_onboard_min": 80.96901138871942
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          421.30072900652885,
+          28.258013514398836,
+          28.215741380505804
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 21.738725310398504,
+            "max_onboard_min": 51.8411874175073
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 44.16414136676636,
+            "max_onboard_min": 104.42665960639737
+          }
+        }
+      }
+    },
+    {
+      "instance": 80,
+      "shared": {
+        "terms": [
+          378.8869580924511,
+          30.71188592252313,
+          29.98460946582778
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.561068635034818,
+            "max_onboard_min": 48.992232441902246
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 51.371628357097606,
+            "max_onboard_min": 116.23128499835751
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          393.8646295964718,
+          30.883883872546285,
+          31.503468725329093
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.540226689939036,
+            "max_onboard_min": 46.92669850587862
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 59.4987381694839,
+            "max_onboard_min": 135.12258088588723
+          }
+        }
+      }
+    },
+    {
+      "instance": 81,
+      "shared": {
+        "terms": [
+          384.4713363945484,
+          24.395429156843882,
+          39.610306230347874
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 19.75965770251225,
+            "max_onboard_min": 46.115691304206976
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 46.6895554992169,
+            "max_onboard_min": 133.39385953545587
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          396.8262241780758,
+          24.215181829870666,
+          46.627836886843674
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 18.161706983215304,
+            "max_onboard_min": 41.88799417018899
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 1,
+            "lateness_min": 0.8346185982230736,
+            "mean_onboard_min": 50.14138684972482,
+            "max_onboard_min": 142.04905799031286
+          }
+        }
+      }
+    },
+    {
+      "instance": 82,
+      "shared": {
+        "terms": [
+          399.6527279615402,
+          33.16897765947445,
+          28.447997333742975
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.323342616437053,
+            "max_onboard_min": 54.95896147191537
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 52.60039967671047,
+            "max_onboard_min": 109.35107631236349
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          411.0088621377945,
+          33.45791318663039,
+          24.327115605783607
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.86405640235175,
+            "max_onboard_min": 54.22344446182251
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 47.30976230402801,
+            "max_onboard_min": 131.51238441467328
+          }
+        }
+      }
+    },
+    {
+      "instance": 83,
+      "shared": {
+        "terms": [
+          367.38065730035305,
+          23.221007083509242,
+          43.67483269974278
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.094789257192147,
+            "max_onboard_min": 51.96193662285822
+          },
+          "cargo": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 54.60729536538332,
+            "max_onboard_min": 100.56952840089828
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          400.9662673175335,
+          20.75441846061505,
+          39.70654192042416
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.54226324589847,
+            "max_onboard_min": 47.09800498187555
+          },
+          "cargo": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 53.41563106783571,
+            "max_onboard_min": 128.98452669382138
+          }
+        }
+      }
+    },
+    {
+      "instance": 84,
+      "shared": {
+        "terms": [
+          369.02232434414327,
+          27.135945997347545,
+          29.520165933045643
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.648960317517204,
+            "max_onboard_min": 42.877917632460765
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 42.149078642763314,
+            "max_onboard_min": 115.39419570565258
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          386.01368554495275,
+          29.82815343786745,
+          31.88317195530363
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.001029814882536,
+            "max_onboard_min": 47.90209235250963
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 1,
+            "lateness_min": 1.004896673374347,
+            "mean_onboard_min": 43.0308737824672,
+            "max_onboard_min": 119.90057060122524
+          }
+        }
+      }
+    },
+    {
+      "instance": 85,
+      "shared": {
+        "terms": [
+          395.18382209539413,
+          29.089533654178133,
+          25.44553102021225
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.345339550026587,
+            "max_onboard_min": 52.39682132005704
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 41.649910242855626,
+            "max_onboard_min": 110.36552685499196
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          395.18382209539413,
+          29.089533654178133,
+          25.44553102021225
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.345339550026587,
+            "max_onboard_min": 52.39682132005704
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 41.649910242855626,
+            "max_onboard_min": 110.36552685499196
+          }
+        }
+      }
+    },
+    {
+      "instance": 86,
+      "shared": {
+        "terms": [
+          407.562015786767,
+          39.78333892870772,
+          12.481941984546
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.714304546853025,
+            "max_onboard_min": 42.536358118057294
+          },
+          "cargo": {
+            "orders": 14,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 30.613056214127248,
+            "max_onboard_min": 70.60957342386267
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          413.8302286565304,
+          39.06208128723439,
+          19.35315845388491
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.654799460049976,
+            "max_onboard_min": 52.3875764608384
+          },
+          "cargo": {
+            "orders": 14,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 54.57600918997617,
+            "max_onboard_min": 124.6524234563114
+          }
+        }
+      }
+    },
+    {
+      "instance": 87,
+      "shared": {
+        "terms": [
+          366.9338797852397,
+          32.29713366223195,
+          26.161187105593743
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 27.89725769571968,
+            "max_onboard_min": 54.03022357821477
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 47.4493141081185,
+            "max_onboard_min": 88.33485125005254
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          411.67525842785835,
+          30.286248724667136,
+          29.642492582833057
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.26084584556525,
+            "max_onboard_min": 46.419293045997705
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 54.90335417911425,
+            "max_onboard_min": 128.71875733137173
+          }
+        }
+      }
+    },
+    {
+      "instance": 88,
+      "shared": {
+        "terms": [
+          349.1133210211992,
+          38.94139981710239,
+          14.807567850468978
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 36,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.357170792296582,
+            "max_onboard_min": 48.527929455042056
+          },
+          "cargo": {
+            "orders": 12,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 46.10431378707302,
+            "max_onboard_min": 111.122409448028
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          374.64623177051544,
+          38.888086644194644,
+          9.520717361938182
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 36,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.574234340339938,
+            "max_onboard_min": 43.40380074083818
+          },
+          "cargo": {
+            "orders": 12,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.888279668986865,
+            "max_onboard_min": 79.77853167057063
+          }
+        }
+      }
+    },
+    {
+      "instance": 89,
+      "shared": {
+        "terms": [
+          408.545794069767,
+          26.92976951483088,
+          37.46463770999925
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 21.70565896630292,
+            "max_onboard_min": 53.402849815786055
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 64.71419678851974,
+            "max_onboard_min": 123.37093728035718
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          453.6586629152298,
+          26.851511101025615,
+          25.824704783703666
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 21.970088131725802,
+            "max_onboard_min": 51.26185496896518
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 47.27722376436001,
+            "max_onboard_min": 126.50628322362913
+          }
+        }
+      }
+    },
+    {
+      "instance": 90,
+      "shared": {
+        "terms": [
+          390.34208622574806,
+          30.249097372876665,
+          29.71027291498775
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.404403426233852,
+            "max_onboard_min": 52.290694534778766
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 47.64828394471039,
+            "max_onboard_min": 125.5998130738736
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          422.3128703534603,
+          28.96881246127884,
+          21.66162825900626
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.101827889680894,
+            "max_onboard_min": 47.690681576728906
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 38.16301245712928,
+            "max_onboard_min": 97.11411380767856
+          }
+        }
+      }
+    },
+    {
+      "instance": 91,
+      "shared": {
+        "terms": [
+          372.18631702661514,
+          30.285588281269067,
+          21.45902134199802
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.261749859538813,
+            "max_onboard_min": 51.46654830873025
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 46.32805507319683,
+            "max_onboard_min": 104.31237300485407
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          391.7981735467911,
+          30.287774435003953,
+          19.31281947323487
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.222898113871814,
+            "max_onboard_min": 52.892483711242804
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 40.71092091749121,
+            "max_onboard_min": 128.2034547217196
+          }
+        }
+      }
+    },
+    {
+      "instance": 92,
+      "shared": {
+        "terms": [
+          384.19764316082,
+          28.531222776978048,
+          36.70708236814336
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.805743123889037,
+            "max_onboard_min": 51.48833522200597
+          },
+          "cargo": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 46.56051259517679,
+            "max_onboard_min": 118.38142257928887
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          428.49478578567505,
+          26.414865917890562,
+          32.505825564152374
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.017040814161337,
+            "max_onboard_min": 49.51040124893197
+          },
+          "cargo": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 46.831900553405355,
+            "max_onboard_min": 133.29101572930838
+          }
+        }
+      }
+    },
+    {
+      "instance": 93,
+      "shared": {
+        "terms": [
+          336.4708838276565,
+          40.17894056706858,
+          18.181273501291034
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 35,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.683262630977843,
+            "max_onboard_min": 57.507017701864456
+          },
+          "cargo": {
+            "orders": 11,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 59.08445977758294,
+            "max_onboard_min": 113.02230526506939
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          358.2998071797192,
+          36.19826565951794,
+          16.1409841067007
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 35,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.466489873081468,
+            "max_onboard_min": 46.93760241195555
+          },
+          "cargo": {
+            "orders": 11,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.24584984372974,
+            "max_onboard_min": 129.29980131983763
+          }
+        }
+      }
+    },
+    {
+      "instance": 94,
+      "shared": {
+        "terms": [
+          376.66091702878475,
+          30.276995495192754,
+          33.50382088877722
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.90067900896077,
+            "max_onboard_min": 52.98910544067638
+          },
+          "cargo": {
+            "orders": 24,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 42.88288135919726,
+            "max_onboard_min": 129.04914289712906
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          391.9335684608668,
+          28.874824822199074,
+          44.10685773664359
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 25,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.702880629897173,
+            "max_onboard_min": 46.6869112551214
+          },
+          "cargo": {
+            "orders": 24,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 56.87310263421397,
+            "max_onboard_min": 127.18497019261164
+          }
+        }
+      }
+    },
+    {
+      "instance": 95,
+      "shared": {
+        "terms": [
+          385.88576143980026,
+          30.532415398060536,
+          28.105433837020676
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.36840292450888,
+            "max_onboard_min": 46.71352922916434
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 52.27373306727736,
+            "max_onboard_min": 108.36772126704489
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          410.84333515167236,
+          30.594012404305623,
+          23.720887905074754
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.23307344269372,
+            "max_onboard_min": 42.28132264316095
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 42.19542148199528,
+            "max_onboard_min": 114.66552400589002
+          }
+        }
+      }
+    },
+    {
+      "instance": 96,
+      "shared": {
+        "terms": [
+          382.9758403003216,
+          32.23693117716729,
+          24.34745747193857
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.018538659502774,
+            "max_onboard_min": 55.01814866065992
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 39.520575396716715,
+            "max_onboard_min": 115.85215392708804
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          413.2712091207504,
+          33.367511450457535,
+          20.79713072686456
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.3326369639615,
+            "max_onboard_min": 48.63872534036645
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 37.93949876949197,
+            "max_onboard_min": 108.16220355033892
+          }
+        }
+      }
+    },
+    {
+      "instance": 97,
+      "shared": {
+        "terms": [
+          358.6458360552788,
+          40.273039751282454,
+          14.185500705170371
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.470308562910073,
+            "max_onboard_min": 49.49427509307874
+          },
+          "cargo": {
+            "orders": 15,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 35.39225814118983,
+            "max_onboard_min": 92.19162601232512
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          373.6347039118409,
+          38.01993653488105,
+          15.778128142707121
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.362775550731914,
+            "max_onboard_min": 50.97718691825875
+          },
+          "cargo": {
+            "orders": 15,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 35.230445349216474,
+            "max_onboard_min": 98.44369643926612
+          }
+        }
+      }
+    },
+    {
+      "instance": 98,
+      "shared": {
+        "terms": [
+          408.8793294727802,
+          36.69657656660133,
+          30.5736365934647
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 27.144083795137774,
+            "max_onboard_min": 46.38537266850484
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 54.097607459873046,
+            "max_onboard_min": 119.50492072105433
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          398.24969723820686,
+          37.926785658805755,
+          24.588308736552097
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 27.43303596158519,
+            "max_onboard_min": 46.38537266850484
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 50.58476554478215,
+            "max_onboard_min": 95.09463116526625
+          }
+        }
+      }
+    },
+    {
+      "instance": 99,
+      "shared": {
+        "terms": [
+          368.07527586072683,
+          36.503064668089934,
+          21.263477636906263
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 27.821295042708584,
+            "max_onboard_min": 54.12265294790281
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 42.50840989480687,
+            "max_onboard_min": 118.8475688695911
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          409.61513708531857,
+          36.024886376963494,
+          18.841204528406205
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 27.39333840310579,
+            "max_onboard_min": 54.12265294790281
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 39.32261757317351,
+            "max_onboard_min": 86.48620558530126
+          }
+        }
+      }
+    },
+    {
+      "instance": 100,
+      "shared": {
+        "terms": [
+          369.65453051775694,
+          32.99331660333526,
+          26.84893471333217
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.52664084220311,
+            "max_onboard_min": 50.148317009210714
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 39.390566427447034,
+            "max_onboard_min": 77.22576150298153
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          381.15756195783615,
+          28.191740533272636,
+          35.16839924877621
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.707234463561367,
+            "max_onboard_min": 50.3988700211049
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 53.209850110486286,
+            "max_onboard_min": 96.76820209622392
+          }
+        }
+      }
+    },
+    {
+      "instance": 101,
+      "shared": {
+        "terms": [
+          400.9033913612366,
+          33.25665277955504,
+          20.624992353346546
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.659589594060773,
+            "max_onboard_min": 48.19490540027623
+          },
+          "cargo": {
+            "orders": 17,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 39.92453585039179,
+            "max_onboard_min": 90.13959167897731
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          400.5118686109781,
+          33.142945421150955,
+          19.810610368823752
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.838981880044443,
+            "max_onboard_min": 53.05668631196035
+          },
+          "cargo": {
+            "orders": 17,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 40.71036712036424,
+            "max_onboard_min": 105.05511045455975
+          }
+        }
+      }
+    },
+    {
+      "instance": 102,
+      "shared": {
+        "terms": [
+          362.8518208563328,
+          24.568139992126035,
+          24.408521184581893
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 26,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.48508851287461,
+            "max_onboard_min": 49.83685755729688
+          },
+          "cargo": {
+            "orders": 24,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 38.90306582860654,
+            "max_onboard_min": 124.89333254098909
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          377.8100035786629,
+          22.415797903365615,
+          28.65939852740874
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 26,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 21.632967834289296,
+            "max_onboard_min": 49.83685755729688
+          },
+          "cargo": {
+            "orders": 24,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 45.33967393264182,
+            "max_onboard_min": 110.38882908225077
+          }
+        }
+      }
+    },
+    {
+      "instance": 103,
+      "shared": {
+        "terms": [
+          387.89763510227203,
+          37.816825984353464,
+          26.02396281551264
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.76526274378692,
+            "max_onboard_min": 46.9624264687301
+          },
+          "cargo": {
+            "orders": 16,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 53.305917064659376,
+            "max_onboard_min": 122.72423636913317
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          422.6407140493393,
+          40.97896267259057,
+          25.86293168412048
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.558010582757415,
+            "max_onboard_min": 47.20794155448701
+          },
+          "cargo": {
+            "orders": 16,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 52.232714870944726,
+            "max_onboard_min": 122.17049485445052
+          }
+        }
+      }
+    },
+    {
+      "instance": 104,
+      "shared": {
+        "terms": [
+          417.37801184132695,
+          30.21807178496638,
+          26.067372711580962
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.281642600894013,
+            "max_onboard_min": 47.470268055796794
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 43.725246396254505,
+            "max_onboard_min": 139.20550976693647
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          436.48486372828484,
+          29.406917117788772,
+          30.41149925952537
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.035059814208328,
+            "max_onboard_min": 46.598573975265154
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 54.41284088925888,
+            "max_onboard_min": 134.82032176852243
+          }
+        }
+      }
+    },
+    {
+      "instance": 105,
+      "shared": {
+        "terms": [
+          382.27152493596077,
+          22.823968496574835,
+          37.87874903144831
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.639165302657617,
+            "max_onboard_min": 53.23071849346178
+          },
+          "cargo": {
+            "orders": 26,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 45.918235996594895,
+            "max_onboard_min": 119.7247073650361
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          391.2168049812317,
+          21.548127971487514,
+          38.99955024106941
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.0188677725585,
+            "max_onboard_min": 44.00247341394433
+          },
+          "cargo": {
+            "orders": 26,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 51.88687058394924,
+            "max_onboard_min": 122.39809414744386
+          }
+        }
+      }
+    },
+    {
+      "instance": 106,
+      "shared": {
+        "terms": [
+          387.75740968436,
+          22.445723927108524,
+          44.733944074080654
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.842730050501665,
+            "max_onboard_min": 49.59251546859754
+          },
+          "cargo": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 50.66348823077161,
+            "max_onboard_min": 114.80474187433771
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          394.5825369283557,
+          24.980794976724205,
+          39.338384243787104
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.61221995075118,
+            "max_onboard_min": 49.59251546859754
+          },
+          "cargo": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 47.231533353527496,
+            "max_onboard_min": 110.88909342885039
+          }
+        }
+      }
+    },
+    {
+      "instance": 107,
+      "shared": {
+        "terms": [
+          365.9283614754677,
+          19.3151950053629,
+          51.84114942481874
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 21,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.39669433661873,
+            "max_onboard_min": 39.84078267216695
+          },
+          "cargo": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 59.57886981514518,
+            "max_onboard_min": 137.4737091958528
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          395.9593095481396,
+          20.569175082454514,
+          46.59866252797505
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 21,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 21.581415060375438,
+            "max_onboard_min": 44.923814624548086
+          },
+          "cargo": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 46.17045282110069,
+            "max_onboard_min": 92.93597593903563
+          }
+        }
+      }
+    },
+    {
+      "instance": 108,
+      "shared": {
+        "terms": [
+          430.58276150748134,
+          32.8029492280288,
+          38.44542447896231
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.471734426675344,
+            "max_onboard_min": 47.733573406934866
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 57.952957783629785,
+            "max_onboard_min": 123.26338140014585
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          449.8081994652748,
+          31.47634034328598,
+          35.68194207222974
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.298431754592972,
+            "max_onboard_min": 52.15743640065206
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 1,
+            "lateness_min": 7.132341742516033,
+            "mean_onboard_min": 49.42419898039431,
+            "max_onboard_min": 115.48926186561623
+          }
+        }
+      }
+    },
+    {
+      "instance": 109,
+      "shared": {
+        "terms": [
+          399.2528128027916,
+          33.54341987446918,
+          28.52562272424105
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 36,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.054213418314898,
+            "max_onboard_min": 46.746604979038366
+          },
+          "cargo": {
+            "orders": 14,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 60.48957248351412,
+            "max_onboard_min": 112.24933594465256
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          409.98292475938797,
+          36.81663944826613,
+          20.936436639222336
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 36,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.537360857978186,
+            "max_onboard_min": 41.550132036209106
+          },
+          "cargo": {
+            "orders": 14,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 49.74381251846051,
+            "max_onboard_min": 133.52730524539965
+          }
+        }
+      }
+    },
+    {
+      "instance": 110,
+      "shared": {
+        "terms": [
+          352.76267620921135,
+          28.439721502528023,
+          29.170971312547294
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.128701226413295,
+            "max_onboard_min": 51.74172395467771
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 1,
+            "lateness_min": 0.31051184982125335,
+            "mean_onboard_min": 49.98442211250476,
+            "max_onboard_min": 116.55905865132809
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          399.9384051859379,
+          23.155435982423867,
+          30.483056931537085
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 30,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 19.61435490176084,
+            "max_onboard_min": 40.36210200190531
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 1,
+            "lateness_min": 1.9888041839008253,
+            "mean_onboard_min": 49.624405601372445,
+            "max_onboard_min": 135.47917672991787
+          }
+        }
+      }
+    },
+    {
+      "instance": 111,
+      "shared": {
+        "terms": [
+          408.6627151668072,
+          39.53787095600484,
+          29.0476615903549
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 29.033648560670365,
+            "max_onboard_min": 61.250120848417495
+          },
+          "cargo": {
+            "orders": 17,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 57.45561317135316,
+            "max_onboard_min": 124.0474464297295
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          431.7694627940655,
+          35.27872223309209,
+          35.13217899548436
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.8536175326868,
+            "max_onboard_min": 43.19272474944604
+          },
+          "cargo": {
+            "orders": 17,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 57.288455244373026,
+            "max_onboard_min": 121.91829755902333
+          }
+        }
+      }
+    },
+    {
+      "instance": 112,
+      "shared": {
+        "terms": [
+          359.86374082416296,
+          34.30924382551223,
+          34.314621681538824
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.5013434288483,
+            "max_onboard_min": 55.08158565312641
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 54.851214733563104,
+            "max_onboard_min": 122.81965416669863
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          398.64304902404547,
+          29.08645815840337,
+          24.606596846467575
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 20.369058963031566,
+            "max_onboard_min": 55.59697240591049
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 43.74134166028946,
+            "max_onboard_min": 115.38404452800755
+          }
+        }
+      }
+    },
+    {
+      "instance": 113,
+      "shared": {
+        "terms": [
+          406.05220498144627,
+          28.36790440819125,
+          22.418057822902117
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.162329121332274,
+            "max_onboard_min": 48.979130655527285
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 36.30202716495849,
+            "max_onboard_min": 122.13949844241185
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          423.1459775418043,
+          26.283278179518863,
+          25.828641452393946
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.108522134030217,
+            "max_onboard_min": 54.94642004370711
+          },
+          "cargo": {
+            "orders": 20,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 40.557025310955986,
+            "max_onboard_min": 87.2878946363926
+          }
+        }
+      }
+    },
+    {
+      "instance": 114,
+      "shared": {
+        "terms": [
+          360.76272293925285,
+          24.890940409237842,
+          27.856034219445487
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 19.441525180012977,
+            "max_onboard_min": 54.36784536391514
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 46.02015930290031,
+            "max_onboard_min": 114.3853504657745
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          421.16357486508787,
+          25.975633132318162,
+          26.017357315737375
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 21.332792187947074,
+            "max_onboard_min": 39.29197418689732
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 1,
+            "lateness_min": 20.46274293959158,
+            "mean_onboard_min": 46.261529694000956,
+            "max_onboard_min": 116.05541219562326
+          }
+        }
+      }
+    },
+    {
+      "instance": 115,
+      "shared": {
+        "terms": [
+          395.22938454151154,
+          36.97649953547659,
+          14.976263486569241
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 37,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.671179172859855,
+            "max_onboard_min": 49.310849726200274
+          },
+          "cargo": {
+            "orders": 13,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 44.50951319589079,
+            "max_onboard_min": 79.43422081321508
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          427.60167360305786,
+          40.834113147193044,
+          15.590027214359779
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 37,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.215269595888056,
+            "max_onboard_min": 46.05988579988484
+          },
+          "cargo": {
+            "orders": 13,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 47.92054614653968,
+            "max_onboard_min": 123.05868834257168
+          }
+        }
+      }
+    },
+    {
+      "instance": 116,
+      "shared": {
+        "terms": [
+          383.98184394836426,
+          40.13176574748722,
+          21.679777193541668
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 26.659855539825898,
+            "max_onboard_min": 56.566970407962884
+          },
+          "cargo": {
+            "orders": 15,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 47.88599453419458,
+            "max_onboard_min": 108.33763106167346
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          409.3915219902992,
+          36.39003521035737,
+          25.059940056238766
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.21513715589592,
+            "max_onboard_min": 47.691705018282065
+          },
+          "cargo": {
+            "orders": 15,
+            "late_orders": 1,
+            "lateness_min": 1.9841076135637081,
+            "mean_onboard_min": 53.61192563176162,
+            "max_onboard_min": 102.77276462316522
+          }
+        }
+      }
+    },
+    {
+      "instance": 117,
+      "shared": {
+        "terms": [
+          382.46395756304264,
+          34.23552836561322,
+          23.400787581734
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.119438148815902,
+            "max_onboard_min": 55.28866794705408
+          },
+          "cargo": {
+            "orders": 15,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 54.09465490505106,
+            "max_onboard_min": 99.43980148807164
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          418.3089450150728,
+          31.423569013980163,
+          25.023013534772936
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 34,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 21.52143489481776,
+            "max_onboard_min": 51.2427974939348
+          },
+          "cargo": {
+            "orders": 15,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 54.44388544857511,
+            "max_onboard_min": 123.84794068336504
+          }
+        }
+      }
+    },
+    {
+      "instance": 118,
+      "shared": {
+        "terms": [
+          373.66851475834846,
+          28.002604099475153,
+          30.384621891160005
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.89456482218318,
+            "max_onboard_min": 48.07173103094122
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 44.738311752677035,
+            "max_onboard_min": 120.17834910750423
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          416.74512779712677,
+          28.094978063419315,
+          28.339346156879408
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.805365826668528,
+            "max_onboard_min": 44.74584379792226
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 40.50966437906033,
+            "max_onboard_min": 107.19318401813524
+          }
+        }
+      }
+    },
+    {
+      "instance": 119,
+      "shared": {
+        "terms": [
+          375.89476135373116,
+          28.553391603529256,
+          22.978446080908427
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.770683271617763,
+            "max_onboard_min": 51.03214175999156
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 49.620415059228854,
+            "max_onboard_min": 104.98792675137558
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          450.638931453228,
+          26.761241820032428,
+          16.96739373750646
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 21.87037454853802,
+            "max_onboard_min": 52.511560186743864
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 33.20023391519987,
+            "max_onboard_min": 70.36663332581512
+          }
+        }
+      }
+    },
+    {
+      "instance": 120,
+      "shared": {
+        "terms": [
+          408.9112170934677,
+          40.780227213418236,
+          32.03834099808042
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 35,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.347939633684554,
+            "max_onboard_min": 53.81173574924482
+          },
+          "cargo": {
+            "orders": 15,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 63.805905236303865,
+            "max_onboard_min": 114.73340141773228
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          458.48394563794136,
+          40.70843416492268,
+          17.94451506797825
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 35,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.019484230876014,
+            "max_onboard_min": 46.482568144798364
+          },
+          "cargo": {
+            "orders": 15,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 50.56168870329859,
+            "max_onboard_min": 100.10105377435693
+          }
+        }
+      }
+    },
+    {
+      "instance": 121,
+      "shared": {
+        "terms": [
+          395.69018068909645,
+          32.22359839531701,
+          19.802247781863258
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.59243505964841,
+            "max_onboard_min": 44.38487081229695
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 42.3204606112682,
+            "max_onboard_min": 131.8362436741595
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          387.9505457468331,
+          29.63423617310703,
+          20.91176384963887
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.113165327858567,
+            "max_onboard_min": 44.38487081229695
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 47.64599714256635,
+            "max_onboard_min": 124.56996993720566
+          }
+        }
+      }
+    },
+    {
+      "instance": 122,
+      "shared": {
+        "terms": [
+          397.58593717217445,
+          35.667309365285824,
+          19.25648507529258
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 24.931035727262532,
+            "max_onboard_min": 52.17689877748498
+          },
+          "cargo": {
+            "orders": 17,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.5373846875395,
+            "max_onboard_min": 102.9475820660592
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          402.3758288025856,
+          33.827207327951726,
+          21.41407429875515
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 33,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.60652913288642,
+            "max_onboard_min": 47.85242197662605
+          },
+          "cargo": {
+            "orders": 17,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 51.700236828888265,
+            "max_onboard_min": 126.78230689466034
+          }
+        }
+      }
+    },
+    {
+      "instance": 123,
+      "shared": {
+        "terms": [
+          395.54623702168465,
+          30.601853729465606,
+          30.126138923439044
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.599854020867546,
+            "max_onboard_min": 43.635942354798445
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 54.43180374242381,
+            "max_onboard_min": 122.9488241560761
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          388.6797798573971,
+          28.64120992934145,
+          19.001387062614732
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 32,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 22.286395663395563,
+            "max_onboard_min": 47.56488507986077
+          },
+          "cargo": {
+            "orders": 18,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 36.5160170570017,
+            "max_onboard_min": 76.9186852723363
+          }
+        }
+      }
+    },
+    {
+      "instance": 124,
+      "shared": {
+        "terms": [
+          364.5274362564087,
+          33.37452494851756,
+          34.35501871350601
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.41346649921715,
+            "max_onboard_min": 55.25656396150602
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 60.35545231892106,
+            "max_onboard_min": 127.30128273367924
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          402.95189862698317,
+          32.12788461226188,
+          31.995875996915686
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 31,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.55522934083019,
+            "max_onboard_min": 56.9850518703462
+          },
+          "cargo": {
+            "orders": 19,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 54.20214937274407,
+            "max_onboard_min": 134.67534213513161
+          }
+        }
+      }
+    },
+    {
+      "instance": 125,
+      "shared": {
+        "terms": [
+          381.0967452451587,
+          31.367324065986715,
+          21.677631418114565
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.31266050405228,
+            "max_onboard_min": 51.473794251680545
+          },
+          "cargo": {
+            "orders": 21,
+            "late_orders": 1,
+            "lateness_min": 1.6733608692889135,
+            "mean_onboard_min": 43.510451680880905,
+            "max_onboard_min": 115.05504405498534
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          389.0088610574603,
+          28.837422671134497,
+          26.075308161352897
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 29,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 25.095639249960275,
+            "max_onboard_min": 50.08995231986063
+          },
+          "cargo": {
+            "orders": 21,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 47.19148950065892,
+            "max_onboard_min": 119.03519198298476
+          }
+        }
+      }
+    },
+    {
+      "instance": 126,
+      "shared": {
+        "terms": [
+          386.26966576697305,
+          30.10225358337379,
+          36.15339905147085
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 27.025654908994063,
+            "max_onboard_min": 53.08300280570997
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 53.36934376059558,
+            "max_onboard_min": 108.70486841350811
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          423.82659185351804,
+          30.107133638167348,
+          30.071408957593988
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 27,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 27.299075968874057,
+            "max_onboard_min": 50.76712632179273
+          },
+          "cargo": {
+            "orders": 23,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 39.58986954067069,
+            "max_onboard_min": 124.70325878262528
+          }
+        }
+      }
+    },
+    {
+      "instance": 127,
+      "shared": {
+        "terms": [
+          415.8725805282593,
+          30.642049115503717,
+          24.435939248103473
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.28005670649668,
+            "max_onboard_min": 48.869016654789235
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 40.90136884660892,
+            "max_onboard_min": 137.62888272106687
+          }
+        }
+      },
+      "separated": {
+        "terms": [
+          443.4914320781827,
+          28.817200328841682,
+          23.984737815077438
+        ],
+        "classes": {
+          "passenger": {
+            "orders": 28,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 23.788656558143014,
+            "max_onboard_min": 40.53170362114919
+          },
+          "cargo": {
+            "orders": 22,
+            "late_orders": 0,
+            "lateness_min": 0.0,
+            "mean_onboard_min": 48.65574078261859,
+            "max_onboard_min": 130.97423578798796
+          }
+        }
+      }
+    }
+  ]
+}

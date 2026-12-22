@@ -1,0 +1,31 @@
+{
+  "status": "completed",
+  "claim_boundary": "fine-tuning-seed variability conditional on one fixed legacy source checkpoint",
+  "experimental_unit": "100 paired N100 instances; seeds are repeated adaptations, not independent instances",
+  "per_seed": [
+    {
+      "seed": 314159,
+      "service_rate": 0.9721,
+      "mean_objective": 1609.5405810628006
+    },
+    {
+      "seed": 271828,
+      "service_rate": 0.9595999999999999,
+      "mean_objective": 2327.230048723633
+    },
+    {
+      "seed": 161803,
+      "service_rate": 0.9493,
+      "mean_objective": 2920.1519042892864
+    }
+  ],
+  "seed_averaged_within_instance": {
+    "mean_service_rate": 0.9603333333333333,
+    "mean_objective": 2285.6408446919068,
+    "between_seed_service_rate_sd": 0.011417676354378443,
+    "between_seed_objective_sd": 656.2947177612848
+  },
+  "hard_violations": 0,
+  "unfulfilled": 0,
+  "all_trips_at_least_four": true
+}

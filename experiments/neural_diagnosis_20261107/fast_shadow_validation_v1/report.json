@@ -1,0 +1,465 @@
+{
+  "status": "passed",
+  "scope": "all24 prior v4 trajectories, full mask equality and independent real-update equality on legal physical candidates; tested CPU float32 scope, not arbitrary-backend proof",
+  "rows": [
+    {
+      "model": "learned_1234",
+      "instance": 0,
+      "mask_checks": 106,
+      "bit_exact_candidate_transitions": 1750,
+      "stats": {
+        "calls": 106,
+        "candidates": 1747,
+        "certified": 591,
+        "uncertified": 1156,
+        "cache_hits": 85,
+        "verification_steps": 2938,
+        "verification_failures": 0,
+        "actual_transition_checks": 96,
+        "transition_mismatches": 0,
+        "shadow_masks": 106,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "learned_1234",
+      "instance": 1,
+      "mask_checks": 109,
+      "bit_exact_candidate_transitions": 1614,
+      "stats": {
+        "calls": 109,
+        "candidates": 1614,
+        "certified": 660,
+        "uncertified": 954,
+        "cache_hits": 91,
+        "verification_steps": 3470,
+        "verification_failures": 0,
+        "actual_transition_checks": 100,
+        "transition_mismatches": 0,
+        "shadow_masks": 109,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "learned_1234",
+      "instance": 2,
+      "mask_checks": 107,
+      "bit_exact_candidate_transitions": 1825,
+      "stats": {
+        "calls": 107,
+        "candidates": 1822,
+        "certified": 632,
+        "uncertified": 1190,
+        "cache_hits": 87,
+        "verification_steps": 3282,
+        "verification_failures": 0,
+        "actual_transition_checks": 96,
+        "transition_mismatches": 0,
+        "shadow_masks": 107,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "learned_1234",
+      "instance": 3,
+      "mask_checks": 108,
+      "bit_exact_candidate_transitions": 1727,
+      "stats": {
+        "calls": 108,
+        "candidates": 1726,
+        "certified": 646,
+        "uncertified": 1080,
+        "cache_hits": 86,
+        "verification_steps": 3159,
+        "verification_failures": 0,
+        "actual_transition_checks": 98,
+        "transition_mismatches": 0,
+        "shadow_masks": 108,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "learned_4321",
+      "instance": 0,
+      "mask_checks": 106,
+      "bit_exact_candidate_transitions": 1735,
+      "stats": {
+        "calls": 106,
+        "candidates": 1732,
+        "certified": 836,
+        "uncertified": 896,
+        "cache_hits": 85,
+        "verification_steps": 4223,
+        "verification_failures": 0,
+        "actual_transition_checks": 96,
+        "transition_mismatches": 0,
+        "shadow_masks": 106,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "learned_4321",
+      "instance": 1,
+      "mask_checks": 106,
+      "bit_exact_candidate_transitions": 1721,
+      "stats": {
+        "calls": 106,
+        "candidates": 1715,
+        "certified": 821,
+        "uncertified": 894,
+        "cache_hits": 84,
+        "verification_steps": 4367,
+        "verification_failures": 0,
+        "actual_transition_checks": 94,
+        "transition_mismatches": 0,
+        "shadow_masks": 106,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "learned_4321",
+      "instance": 2,
+      "mask_checks": 106,
+      "bit_exact_candidate_transitions": 1683,
+      "stats": {
+        "calls": 106,
+        "candidates": 1680,
+        "certified": 716,
+        "uncertified": 964,
+        "cache_hits": 86,
+        "verification_steps": 3728,
+        "verification_failures": 0,
+        "actual_transition_checks": 96,
+        "transition_mismatches": 0,
+        "shadow_masks": 106,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "learned_4321",
+      "instance": 3,
+      "mask_checks": 105,
+      "bit_exact_candidate_transitions": 1821,
+      "stats": {
+        "calls": 105,
+        "candidates": 1815,
+        "certified": 600,
+        "uncertified": 1215,
+        "cache_hits": 86,
+        "verification_steps": 2979,
+        "verification_failures": 0,
+        "actual_transition_checks": 94,
+        "transition_mismatches": 0,
+        "shadow_masks": 105,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "learned_8765",
+      "instance": 0,
+      "mask_checks": 107,
+      "bit_exact_candidate_transitions": 1801,
+      "stats": {
+        "calls": 107,
+        "candidates": 1800,
+        "certified": 705,
+        "uncertified": 1095,
+        "cache_hits": 85,
+        "verification_steps": 3292,
+        "verification_failures": 0,
+        "actual_transition_checks": 98,
+        "transition_mismatches": 0,
+        "shadow_masks": 107,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "learned_8765",
+      "instance": 1,
+      "mask_checks": 108,
+      "bit_exact_candidate_transitions": 1654,
+      "stats": {
+        "calls": 108,
+        "candidates": 1653,
+        "certified": 623,
+        "uncertified": 1030,
+        "cache_hits": 87,
+        "verification_steps": 3227,
+        "verification_failures": 0,
+        "actual_transition_checks": 98,
+        "transition_mismatches": 0,
+        "shadow_masks": 108,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "learned_8765",
+      "instance": 2,
+      "mask_checks": 108,
+      "bit_exact_candidate_transitions": 1734,
+      "stats": {
+        "calls": 108,
+        "candidates": 1733,
+        "certified": 743,
+        "uncertified": 990,
+        "cache_hits": 83,
+        "verification_steps": 3635,
+        "verification_failures": 0,
+        "actual_transition_checks": 98,
+        "transition_mismatches": 0,
+        "shadow_masks": 108,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "learned_8765",
+      "instance": 3,
+      "mask_checks": 109,
+      "bit_exact_candidate_transitions": 1740,
+      "stats": {
+        "calls": 109,
+        "candidates": 1740,
+        "certified": 628,
+        "uncertified": 1112,
+        "cache_hits": 85,
+        "verification_steps": 2996,
+        "verification_failures": 0,
+        "actual_transition_checks": 100,
+        "transition_mismatches": 0,
+        "shadow_masks": 109,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "service_first_1234",
+      "instance": 0,
+      "mask_checks": 105,
+      "bit_exact_candidate_transitions": 1811,
+      "stats": {
+        "calls": 105,
+        "candidates": 1805,
+        "certified": 653,
+        "uncertified": 1152,
+        "cache_hits": 84,
+        "verification_steps": 3182,
+        "verification_failures": 0,
+        "actual_transition_checks": 94,
+        "transition_mismatches": 0,
+        "shadow_masks": 105,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "service_first_1234",
+      "instance": 1,
+      "mask_checks": 105,
+      "bit_exact_candidate_transitions": 1780,
+      "stats": {
+        "calls": 105,
+        "candidates": 1774,
+        "certified": 598,
+        "uncertified": 1176,
+        "cache_hits": 85,
+        "verification_steps": 2982,
+        "verification_failures": 0,
+        "actual_transition_checks": 94,
+        "transition_mismatches": 0,
+        "shadow_masks": 105,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "service_first_1234",
+      "instance": 2,
+      "mask_checks": 106,
+      "bit_exact_candidate_transitions": 1670,
+      "stats": {
+        "calls": 106,
+        "candidates": 1667,
+        "certified": 616,
+        "uncertified": 1051,
+        "cache_hits": 85,
+        "verification_steps": 3241,
+        "verification_failures": 0,
+        "actual_transition_checks": 96,
+        "transition_mismatches": 0,
+        "shadow_masks": 106,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "service_first_1234",
+      "instance": 3,
+      "mask_checks": 108,
+      "bit_exact_candidate_transitions": 1672,
+      "stats": {
+        "calls": 108,
+        "candidates": 1671,
+        "certified": 625,
+        "uncertified": 1046,
+        "cache_hits": 87,
+        "verification_steps": 3148,
+        "verification_failures": 0,
+        "actual_transition_checks": 98,
+        "transition_mismatches": 0,
+        "shadow_masks": 108,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "service_first_4321",
+      "instance": 0,
+      "mask_checks": 109,
+      "bit_exact_candidate_transitions": 1830,
+      "stats": {
+        "calls": 109,
+        "candidates": 1830,
+        "certified": 778,
+        "uncertified": 1052,
+        "cache_hits": 87,
+        "verification_steps": 3789,
+        "verification_failures": 0,
+        "actual_transition_checks": 100,
+        "transition_mismatches": 0,
+        "shadow_masks": 109,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "service_first_4321",
+      "instance": 1,
+      "mask_checks": 107,
+      "bit_exact_candidate_transitions": 1693,
+      "stats": {
+        "calls": 107,
+        "candidates": 1690,
+        "certified": 833,
+        "uncertified": 857,
+        "cache_hits": 80,
+        "verification_steps": 4035,
+        "verification_failures": 0,
+        "actual_transition_checks": 96,
+        "transition_mismatches": 0,
+        "shadow_masks": 107,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "service_first_4321",
+      "instance": 2,
+      "mask_checks": 108,
+      "bit_exact_candidate_transitions": 1731,
+      "stats": {
+        "calls": 108,
+        "candidates": 1730,
+        "certified": 783,
+        "uncertified": 947,
+        "cache_hits": 87,
+        "verification_steps": 3974,
+        "verification_failures": 0,
+        "actual_transition_checks": 98,
+        "transition_mismatches": 0,
+        "shadow_masks": 108,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "service_first_4321",
+      "instance": 3,
+      "mask_checks": 106,
+      "bit_exact_candidate_transitions": 1634,
+      "stats": {
+        "calls": 106,
+        "candidates": 1631,
+        "certified": 639,
+        "uncertified": 992,
+        "cache_hits": 83,
+        "verification_steps": 3092,
+        "verification_failures": 0,
+        "actual_transition_checks": 96,
+        "transition_mismatches": 0,
+        "shadow_masks": 106,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "service_first_8765",
+      "instance": 0,
+      "mask_checks": 107,
+      "bit_exact_candidate_transitions": 1821,
+      "stats": {
+        "calls": 107,
+        "candidates": 1820,
+        "certified": 596,
+        "uncertified": 1224,
+        "cache_hits": 89,
+        "verification_steps": 2956,
+        "verification_failures": 0,
+        "actual_transition_checks": 98,
+        "transition_mismatches": 0,
+        "shadow_masks": 107,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "service_first_8765",
+      "instance": 1,
+      "mask_checks": 105,
+      "bit_exact_candidate_transitions": 1755,
+      "stats": {
+        "calls": 105,
+        "candidates": 1749,
+        "certified": 707,
+        "uncertified": 1042,
+        "cache_hits": 84,
+        "verification_steps": 3523,
+        "verification_failures": 0,
+        "actual_transition_checks": 94,
+        "transition_mismatches": 0,
+        "shadow_masks": 105,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "service_first_8765",
+      "instance": 2,
+      "mask_checks": 108,
+      "bit_exact_candidate_transitions": 1832,
+      "stats": {
+        "calls": 108,
+        "candidates": 1831,
+        "certified": 785,
+        "uncertified": 1046,
+        "cache_hits": 87,
+        "verification_steps": 3955,
+        "verification_failures": 0,
+        "actual_transition_checks": 98,
+        "transition_mismatches": 0,
+        "shadow_masks": 108,
+        "fails_closed": 0
+      }
+    },
+    {
+      "model": "service_first_8765",
+      "instance": 3,
+      "mask_checks": 107,
+      "bit_exact_candidate_transitions": 1828,
+      "stats": {
+        "calls": 107,
+        "candidates": 1827,
+        "certified": 679,
+        "uncertified": 1148,
+        "cache_hits": 88,
+        "verification_steps": 3286,
+        "verification_failures": 0,
+        "actual_transition_checks": 98,
+        "transition_mismatches": 0,
+        "shadow_masks": 107,
+        "fails_closed": 0
+      }
+    }
+  ],
+  "seconds": 141.07277633389458,
+  "total_mask_checks": 2566,
+  "total_candidate_transition_checks": 41862
+}

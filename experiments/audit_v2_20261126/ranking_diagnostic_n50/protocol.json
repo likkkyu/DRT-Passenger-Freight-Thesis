@@ -1,0 +1,28 @@
+{
+  "n": 32,
+  "seeds": [
+    1234,
+    4321,
+    8765
+  ],
+  "checkpoints": [
+    "116e9b67cdd8cc5c1464d54b466693ddbfe7f4475625ca4350744201be8125f1",
+    "a87c248c4fd4b9933c690da4c3edbd1bd9208822e5ca101da04091b99e075a01",
+    "99f83d2410aa6c305796cc3b712bbc8c60050a24c3a39ea8eb9464948e1b1472"
+  ],
+  "primary": "paired trained minus random initial completed orders; average seeds within scene",
+  "secondary": "index first legal action; common total 3 s construction plus LNS; cutoff at candidate return",
+  "bootstrap_seed": 281129,
+  "draws": 20000,
+  "source_sha256": "a72074c3e3d58e665fada3c7d2081d927040d1fbb0f7dc690cbfdb6146168f2c",
+  "dataset": "confirmation_v1/common_n50_seed20711369.pt",
+  "labels": [
+    "trained_1234",
+    "random_1234",
+    "index_1234",
+    "trained_4321",
+    "random_4321",
+    "trained_8765",
+    "random_8765"
+  ]
+}

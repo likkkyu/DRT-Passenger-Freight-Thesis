@@ -1,0 +1,26 @@
+{
+  "template_sha256": "3f368be5321090d7846f1534b9bd920da43d2ad3163b10e126c2db4a25fae2b1",
+  "source_sha256": "8413c12d6486a6d14e1521f488bfe454a2bac49539b5380fbeae5e5e76c510cf",
+  "figures": 4,
+  "tables": 3,
+  "equations": 4,
+  "retained_template_parts": [
+    "_rels/.rels",
+    "word/endnotes.xml",
+    "word/theme/theme1.xml",
+    "word/settings.xml",
+    "customXml/item1.xml",
+    "customXml/itemProps1.xml",
+    "customXml/item2.xml",
+    "customXml/itemProps2.xml",
+    "word/numbering.xml",
+    "word/webSettings.xml",
+    "word/fontTable.xml",
+    "docProps/app.xml",
+    "docProps/custom.xml",
+    "customXml/_rels/item1.xml.rels",
+    "customXml/_rels/item2.xml.rels"
+  ],
+  "sections": 2,
+  "estimated_words": 4918
+}

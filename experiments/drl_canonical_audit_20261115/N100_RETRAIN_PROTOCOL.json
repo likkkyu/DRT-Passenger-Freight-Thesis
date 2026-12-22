@@ -1,0 +1,105 @@
+{
+  "status": "superseded_after_lazy_v4_gpu_diagnostics",
+  "superseded_by": "FORMAL_LAZY_V4_TRANSFER_PROTOCOL.json",
+  "purpose": "Determine whether canonical training materially improves N100 frozen-DRL deployment under the same physical model used by strict insertion, LNS and SCIP",
+  "method_boundary": {
+    "network": "AttentionModel/POMO architecture version 2; no architecture redesign",
+    "environment": "Frozen 2026-11-03 state/problem/model/trainer plus versioned clock1, cost4, completion1, hard4 admission3 and depot-noop1",
+    "postdecode_underfilled_sanitizer": false,
+    "decode": "greedy for validation and final testing",
+    "independent_audit_required": true
+  },
+  "frozen_execution_artifacts_sha256": {
+    "train_canonical.py": "7160b30f3d1505d5489e073d929244d053a1babdab7f9c930a6636ec2fc52669",
+    "evaluate_canonical.py": "e7fd45cfb4e2525e5095513d5c303cd21e38e31cd5b7e6c980b2a321120639e6",
+    "audit_common.py": "47b122896316c335c04e25e31a9515b1d64f499f019b35b10bdedd7d96d3a328",
+    "run_stage_a.sh": "ea39acc6d921b3b5a3cfa0813977d51254234864e8aae7cb6ca3cc7ea95424cf",
+    "verify_stage_a.py": "02f885183b4761ca5cd1dc0ecdc8e544bd8121fef8334d3831c85497d1c05337",
+    "verify_sources.py": "c221aad1b396173623506a095d0ec4e6f372995c47c2146c351ccd24cd80275b"
+  },
+  "stage_A_gpu_timing_and_safety_gate": {
+    "training_seed": 1234,
+    "graph_size": 100,
+    "epochs": 2,
+    "epoch_size": 256,
+    "validation_size": 64,
+    "validation_seed": 2026111501,
+    "batch_size": 4,
+    "pomo_size": 1,
+    "embedding_dim": 256,
+    "hidden_dim": 256,
+    "n_encode_layers": 6,
+    "n_heads": 8,
+    "learning_rate": 0.00003,
+    "reject_warmup_epochs": 0,
+    "amp": true,
+    "amp_dtype": "bf16",
+    "checkpoint_encoder": true,
+    "timeout_hours": 2,
+    "acceptance_gates": [
+      "process exits successfully within timeout",
+      "reported losses and objectives are finite",
+      "checkpoint optimizer state proves at least one real parameter update; fp16 is prohibited after an observed skipped step",
+      "checkpoint contains every canonical semantic version and source hash",
+      "manifest, training log, checkpoint and evaluator use the exact frozen N100 normalization profile SHA256 51313f12ca85cb402419ff3c15454457fc0884b96fde50b338dad54d66163316",
+      "checkpoint arguments exactly match the predeclared N100 architecture, optimizer budget and hard-constraint settings",
+      "validation has zero unfulfilled, pickup-only and started-not-completed orders",
+      "independent audit of every saved validation trace has zero physical violations",
+      "every dispatched trip completes at least four orders",
+      "no post-decode underfilled-trip sanitizer is active",
+      "measured throughput and peak GPU memory support a bounded formal budget"
+    ],
+    "interpretation": "Timing/safety diagnostic only; discarded from final performance estimates and not used to tune on the final test set"
+  },
+  "stage_B_formal_if_stage_A_passes": {
+    "training_seeds": [1234, 4321, 8765],
+    "graph_size": 100,
+    "epochs": 10,
+    "epoch_size": 1024,
+    "validation_size": 500,
+    "common_validation_seed": 2026111501,
+    "batch_size": 4,
+    "pomo_size": 1,
+    "embedding_dim": 256,
+    "hidden_dim": 256,
+    "n_encode_layers": 6,
+    "n_heads": 8,
+    "learning_rate": 0.00003,
+    "reject_warmup_epochs": 1,
+    "amp": true,
+    "amp_dtype": "bf16",
+    "checkpoint_encoder": true,
+    "selection_rule": "business_first: clean, then service rate, then objective; same common validation data for all training seeds",
+    "budget_rationale": "Matches the historical N100 campaign's 10 epochs by 1024 training instances while correcting training/deployment semantics; no test-driven budget expansion",
+    "formal_timeout": "Set only after Stage A measured timing; finite and identical for all seeds"
+  },
+  "stage_C_final_confirmation": {
+    "scenario_seed": 2026111901,
+    "instances": 30,
+    "generation_timing": "Generate and hash after protocol/code freeze; do not evaluate until all three checkpoints are selected from validation only",
+    "methods": [
+      "canonical DRL, three training seeds",
+      "canonical DRL plus matched short LNS",
+      "strict insertion",
+      "matched short LNS from strict insertion",
+      "strong LNS quality reference",
+      "time-limited SCIP initialized by strict insertion"
+    ],
+    "primary_units": "30 paired problem instances; training seeds reported separately and averaged within instance for conditional paired intervals",
+    "mandatory_outputs": [
+      "service rate",
+      "unified objective J",
+      "raw cost components",
+      "algorithm and audit time separated",
+      "hard-constraint and residual audit",
+      "per-trip completed-order counts",
+      "SCIP incumbent, lower bound, gap and warm-start improvement"
+    ],
+    "prohibited_claims": [
+      "SCIP optimum unless status and gap prove it",
+      "identical internal search spaces",
+      "general superiority from evaluation instances treated as training replicates",
+      "improvement attributed to learning when produced by LNS"
+    ]
+  }
+}

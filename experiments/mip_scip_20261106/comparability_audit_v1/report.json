@@ -1,0 +1,210 @@
+{
+  "scope": "post-run parameter/data/cost/physical and neural-state replay audit; not new performance testing",
+  "status": "running",
+  "data_sha256": "ac16cb998c5f294e840d19122795657887b3c1ada49d41d397207b6027766a81",
+  "dependency_hashes_match": true,
+  "models": [
+    {
+      "model": "learned_1234",
+      "samples": 32,
+      "data_exact_match": true,
+      "parameters_exact_match": true,
+      "normalization_exact_match": true,
+      "hard_audits": 32,
+      "state_kwargs": {
+        "max_concurrent_open_orders": 6,
+        "min_orders_per_dispatch": 4,
+        "enable_delivery_viability": true,
+        "enable_viability_fallback": false,
+        "relax_pickup_commitment_trip_time": false
+      }
+    },
+    {
+      "model": "service_first_1234",
+      "samples": 32,
+      "data_exact_match": true,
+      "parameters_exact_match": true,
+      "normalization_exact_match": true,
+      "hard_audits": 32,
+      "state_kwargs": {
+        "max_concurrent_open_orders": 6,
+        "min_orders_per_dispatch": 4,
+        "enable_delivery_viability": true,
+        "enable_viability_fallback": false,
+        "relax_pickup_commitment_trip_time": false
+      }
+    },
+    {
+      "model": "learned_4321",
+      "samples": 32,
+      "data_exact_match": true,
+      "parameters_exact_match": true,
+      "normalization_exact_match": true,
+      "hard_audits": 32,
+      "state_kwargs": {
+        "max_concurrent_open_orders": 6,
+        "min_orders_per_dispatch": 4,
+        "enable_delivery_viability": true,
+        "enable_viability_fallback": false,
+        "relax_pickup_commitment_trip_time": false
+      }
+    },
+    {
+      "model": "service_first_4321",
+      "samples": 32,
+      "data_exact_match": true,
+      "parameters_exact_match": true,
+      "normalization_exact_match": true,
+      "hard_audits": 32,
+      "state_kwargs": {
+        "max_concurrent_open_orders": 6,
+        "min_orders_per_dispatch": 4,
+        "enable_delivery_viability": true,
+        "enable_viability_fallback": false,
+        "relax_pickup_commitment_trip_time": false
+      }
+    },
+    {
+      "model": "learned_8765",
+      "samples": 32,
+      "data_exact_match": true,
+      "parameters_exact_match": true,
+      "normalization_exact_match": true,
+      "hard_audits": 32,
+      "state_kwargs": {
+        "max_concurrent_open_orders": 6,
+        "min_orders_per_dispatch": 4,
+        "enable_delivery_viability": true,
+        "enable_viability_fallback": false,
+        "relax_pickup_commitment_trip_time": false
+      }
+    },
+    {
+      "model": "service_first_8765",
+      "samples": 32,
+      "data_exact_match": true,
+      "parameters_exact_match": true,
+      "normalization_exact_match": true,
+      "hard_audits": 32,
+      "state_kwargs": {
+        "max_concurrent_open_orders": 6,
+        "min_orders_per_dispatch": 4,
+        "enable_delivery_viability": true,
+        "enable_viability_fallback": false,
+        "relax_pickup_commitment_trip_time": false
+      }
+    }
+  ],
+  "new_routes": [],
+  "reference_state_checks": [
+    {
+      "model": "learned_1234",
+      "instance": 0,
+      "result": {
+        "valid": true,
+        "steps": 106,
+        "padding": 2
+      }
+    },
+    {
+      "model": "learned_1234",
+      "instance": 1,
+      "result": {
+        "valid": true,
+        "steps": 108,
+        "reason": "finished"
+      }
+    },
+    {
+      "model": "service_first_1234",
+      "instance": 0,
+      "result": {
+        "valid": true,
+        "steps": 107,
+        "padding": 1
+      }
+    },
+    {
+      "model": "service_first_1234",
+      "instance": 1,
+      "result": {
+        "valid": true,
+        "steps": 105,
+        "padding": 3
+      }
+    },
+    {
+      "model": "learned_4321",
+      "instance": 0,
+      "result": {
+        "valid": true,
+        "steps": 97,
+        "padding": 10
+      }
+    },
+    {
+      "model": "learned_4321",
+      "instance": 1,
+      "result": {
+        "valid": true,
+        "steps": 106,
+        "padding": 1
+      }
+    },
+    {
+      "model": "service_first_4321",
+      "instance": 0,
+      "result": {
+        "valid": true,
+        "steps": 107,
+        "padding": 1
+      }
+    },
+    {
+      "model": "service_first_4321",
+      "instance": 1,
+      "result": {
+        "valid": true,
+        "steps": 105,
+        "padding": 3
+      }
+    },
+    {
+      "model": "learned_8765",
+      "instance": 0,
+      "result": {
+        "valid": true,
+        "steps": 108,
+        "padding": 1
+      }
+    },
+    {
+      "model": "learned_8765",
+      "instance": 1,
+      "result": {
+        "valid": true,
+        "steps": 109,
+        "reason": "finished"
+      }
+    },
+    {
+      "model": "service_first_8765",
+      "instance": 0,
+      "result": {
+        "valid": true,
+        "steps": 106,
+        "padding": 1
+      }
+    },
+    {
+      "model": "service_first_8765",
+      "instance": 1,
+      "result": {
+        "valid": true,
+        "steps": 106,
+        "padding": 1
+      }
+    }
+  ],
+  "elapsed_seconds": 5.975183874950744
+}

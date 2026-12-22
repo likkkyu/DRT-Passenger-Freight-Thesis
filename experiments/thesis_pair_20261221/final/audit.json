@@ -1,0 +1,23 @@
+{
+  "snapshot_sha256": "e473b8d27202e81653b501b3dd0880f7e11c62233dbabe5abd833a09ef6719f6",
+  "scales": {
+    "100": {
+      "ref": "e10",
+      "alt": "e9",
+      "cases": 32,
+      "sample_sha256": "614f02899bfc1d37271f20686b98edfbaf44ea7a484de1da1f7e31998b7c4a7b",
+      "passes_aggregate_gate": false,
+      "passenger_ids_lost": 101,
+      "passenger_ids_gained": 34
+    },
+    "200": {
+      "ref": "e6",
+      "alt": "e7",
+      "cases": 32,
+      "sample_sha256": "33b9e218c4aa6a6d1393f8c17451414e2675361da26e5b82fe0e2f1ab24bfef9",
+      "passes_aggregate_gate": true,
+      "passenger_ids_lost": 1,
+      "passenger_ids_gained": 13
+    }
+  }
+}

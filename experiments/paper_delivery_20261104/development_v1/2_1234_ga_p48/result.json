@@ -1,0 +1,73 @@
+{
+  "task": {
+    "config": "ga_p48",
+    "population": 48,
+    "elite": 4,
+    "instance": 2,
+    "seed": 1234,
+    "label": "2_1234_ga_p48"
+  },
+  "status": "completed",
+  "evaluations": 960,
+  "budget_points": [
+    {
+      "budget": 96,
+      "objective": 12652.55859375,
+      "raw_cost": 12823.21484375,
+      "completed": 28,
+      "audit": {
+        "violations": [],
+        "completed": 28,
+        "rejected": 22,
+        "unfulfilled": 0,
+        "vehicles": 6,
+        "hard_valid": true
+      }
+    },
+    {
+      "budget": 288,
+      "objective": 9778.6025390625,
+      "raw_cost": 9967.12890625,
+      "completed": 33,
+      "audit": {
+        "violations": [],
+        "completed": 33,
+        "rejected": 17,
+        "unfulfilled": 0,
+        "vehicles": 6,
+        "hard_valid": true
+      }
+    },
+    {
+      "budget": 960,
+      "objective": 8627.609375,
+      "raw_cost": 8801.01171875,
+      "completed": 35,
+      "audit": {
+        "violations": [],
+        "completed": 35,
+        "rejected": 15,
+        "unfulfilled": 0,
+        "vehicles": 6,
+        "hard_valid": true
+      }
+    }
+  ],
+  "objective": 8627.609375,
+  "raw_cost": 8801.01171875,
+  "audit": {
+    "violations": [],
+    "completed": 35,
+    "rejected": 15,
+    "unfulfilled": 0,
+    "vehicles": 6,
+    "hard_valid": true
+  },
+  "cache_hits": 126,
+  "cache_misses": 834,
+  "guard_stats": {
+    "recoveries": 0,
+    "failed_recoveries": 0
+  },
+  "seconds": 237.87984812504146
+}

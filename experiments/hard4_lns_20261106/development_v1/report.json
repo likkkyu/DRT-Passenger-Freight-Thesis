@@ -1,0 +1,6 @@
+{
+  "status": "failed",
+  "rows": [],
+  "seconds": 3.8234168749768287,
+  "error": "TypeError(\"'NoneType' object is not subscriptable\")"
+}

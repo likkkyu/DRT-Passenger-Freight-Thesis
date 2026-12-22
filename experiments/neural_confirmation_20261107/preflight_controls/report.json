@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "scope": "OLD development integrated-pipeline preflight, not new confirmation",
+  "scenario_sha256": "30600463ef15a97b2c32ef71e724e8c99c01770cc0c56547d0cf328620a6b2f0",
+  "rows": [
+    {
+      "instance": 0,
+      "initial_completed": 50,
+      "short_completed": 50,
+      "strong_completed": 50
+    }
+  ],
+  "timing": "Actual pipeline includes fresh insertion initialization, fresh RouteEngine and complete search. Audits/replay separately; no summed historical timings.",
+  "seconds": 16.367205290938728
+}

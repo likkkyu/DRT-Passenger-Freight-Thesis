@@ -1,0 +1,16 @@
+method,policy,postprocess,plans,unique_instances,training_seeds,service_percent,mean_J,mean_seconds,time_definition
+fast_native,learned,none,24,8,3,96.91666666666667,890.531222730875,1.7762222377496073,measured algorithm
+fast_native,service_first,none,24,8,3,96.66666666666667,962.5006248354912,1.689659760532474,measured algorithm
+fast_service,learned,none,24,8,3,97.25,794.6223974724611,1.7857847607228905,measured algorithm
+fast_service,service_first,none,24,8,3,97.08333333333333,842.6935683588187,1.6655733315177106,measured algorithm
+fast_native,learned,repair,24,8,3,98.16666666666667,531.1616740213728,1.7840710814925842,"phase sums, NOT integrated latency"
+fast_native,learned,short_LNS,24,8,3,99.58333333333333,123.11260834547689,2.2762440502556274,"phase sums, NOT integrated latency"
+fast_native,service_first,repair,24,8,3,97.66666666666667,675.0098266608644,1.6986906893192402,"phase sums, NOT integrated latency"
+fast_native,service_first,short_LNS,24,8,3,99.75,75.28921043309164,2.1896779758438547,"phase sums, NOT integrated latency"
+fast_service,learned,repair,24,8,3,98.58333333333333,411.29295866104496,1.7932973857629502,"phase sums, NOT integrated latency"
+fast_service,learned,short_LNS,24,8,3,99.41666666666667,171.1064178519388,2.285803755517312,"phase sums, NOT integrated latency"
+fast_service,service_first,repair,24,8,3,97.58333333333333,698.9506174530136,1.6738379633364577,"phase sums, NOT integrated latency"
+fast_service,service_first,short_LNS,24,8,3,99.83333333333333,51.275298587008315,2.1656103142401357,"phase sums, NOT integrated latency"
+strict_insertion,,repair,8,8,0,97.75,649.8728364866727,2.7220572553633247,"phase sums, NOT integrated latency"
+strict_insertion,,short_LNS,8,8,0,99.0,290.54123125998063,3.2141739737417083,"phase sums, NOT integrated latency"
+strict_insertion,,none,8,8,0,97.75,649.8728364866727,2.714147994876839,measured algorithm

@@ -1,0 +1,8 @@
+{
+  "scope": "CPU plumbing preflight only; not research performance evidence",
+  "status": "failed",
+  "scenario_sha256": "c24dc68a205650982a25d40b231bb08434d03d39c492052d6a52e4ba04f95645",
+  "rows": [],
+  "error": "CalledProcessError(-6, ['/opt/anaconda3/bin/python', '/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/evaluation_alignment_20261103/cpu_entry.py', '/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/evaluation_alignment_20261103/snapshot/experiments/sensitivity_20261030/evaluate_v4_guarded.py', '--scenario', '/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/evaluation_alignment_20261103/scenarios/preflight_n50_seed617503.pt', '--output-dir', '/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/evaluation_alignment_20261103/results/learned_1234', '--checkpoint', '/Users/researcher/Downloads/project-vrp-v6-4-main/artifacts/ablation_final_20261103/raw/pair1234/formal_learned_1234/outputs/pomo_n50_optimized/model_best.pt', '--batch-size', '2', '--max-concurrent-open-orders', '6', '--enable-delivery-viability', '--no-cuda'])",
+  "elapsed_seconds": 0.3535270690917969
+}

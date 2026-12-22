@@ -1,0 +1,364 @@
+[
+  {
+    "path": "research_releases/hard4_20261107/snapshot/experiments/hard4_confirmation_20261106/confirmation_v1/common_n50_seed9416377.pt",
+    "sha256": "8796310dcbb67483a5ba7f1015fd171c8bee1b0ff70388c73f824ea092beb611",
+    "contents": {
+      "data": {
+        "length": 32,
+        "first": {
+          "depot": {
+            "shape": [
+              2
+            ],
+            "dtype": "torch.float32"
+          },
+          "loc": {
+            "shape": [
+              100,
+              2
+            ],
+            "dtype": "torch.float32"
+          },
+          "node_type": {
+            "shape": [
+              100
+            ],
+            "dtype": "torch.float32"
+          },
+          "demand_passenger": {
+            "shape": [
+              100
+            ],
+            "dtype": "torch.float32"
+          },
+          "demand_cargo": {
+            "shape": [
+              100
+            ],
+            "dtype": "torch.float32"
+          },
+          "time_windows": {
+            "shape": [
+              100,
+              2
+            ],
+            "dtype": "torch.float32"
+          },
+          "pickup_delivery_pairs": {
+            "shape": [
+              50
+            ],
+            "dtype": "torch.int64"
+          },
+          "pd_pair_mask": {
+            "shape": [
+              101,
+              101
+            ],
+            "dtype": "torch.bool"
+          },
+          "n_orders": "int"
+        }
+      },
+      "meta": {
+        "graph_size": "int",
+        "samples": "int",
+        "seed": "int",
+        "passenger_ratio": "NoneType",
+        "pickup_window_multiplier": "float",
+        "excess_multiplier": "float",
+        "excess_minutes": "float",
+        "total_ride_minutes": "float",
+        "pairing": "str",
+        "scope": "str"
+      }
+    }
+  },
+  {
+    "path": "research_releases/hard4_20261107/snapshot/experiments/hard4_exact_20261106/multitrip_v1/evidence/case.pt",
+    "sha256": "5abeafc898eade1fc0557809d79fd45843e266d38948e2c1813d50d028aeec39",
+    "contents": {
+      "depot": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "loc": {
+        "shape": [
+          16,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "time_windows": {
+        "shape": [
+          16,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_type": {
+        "shape": [
+          16
+        ],
+        "dtype": "torch.int64"
+      },
+      "demand_passenger": {
+        "shape": [
+          16
+        ],
+        "dtype": "torch.float32"
+      },
+      "demand_cargo": {
+        "shape": [
+          16
+        ],
+        "dtype": "torch.float32"
+      },
+      "n_orders": {
+        "shape": [],
+        "dtype": "torch.int64"
+      }
+    }
+  },
+  {
+    "path": "research_releases/hard4_20261107/snapshot/experiments/hard4_exact_20261106/reference_v1/cases.pt",
+    "sha256": "b264fe79f5f50b7585248667ac72c845f544dd4b8de2562dab5d04f2804243f1",
+    "contents": {
+      "cases": {
+        "length": 6,
+        "first": {
+          "length": 2,
+          "first": "str"
+        }
+      },
+      "scope": "str"
+    }
+  },
+  {
+    "path": "research_releases/hard4_20261107/snapshot/experiments/neural_confirmation_20261107/confirmation_v1/common_n50_seed20711369.pt",
+    "sha256": "837a278a776741a089374443cbb772f81addf48bdd183bc6318d44bcfa5975ba",
+    "contents": {
+      "data": {
+        "length": 32,
+        "first": {
+          "depot": {
+            "shape": [
+              2
+            ],
+            "dtype": "torch.float32"
+          },
+          "loc": {
+            "shape": [
+              100,
+              2
+            ],
+            "dtype": "torch.float32"
+          },
+          "node_type": {
+            "shape": [
+              100
+            ],
+            "dtype": "torch.float32"
+          },
+          "demand_passenger": {
+            "shape": [
+              100
+            ],
+            "dtype": "torch.float32"
+          },
+          "demand_cargo": {
+            "shape": [
+              100
+            ],
+            "dtype": "torch.float32"
+          },
+          "time_windows": {
+            "shape": [
+              100,
+              2
+            ],
+            "dtype": "torch.float32"
+          },
+          "pickup_delivery_pairs": {
+            "shape": [
+              50
+            ],
+            "dtype": "torch.int64"
+          },
+          "pd_pair_mask": {
+            "shape": [
+              101,
+              101
+            ],
+            "dtype": "torch.bool"
+          },
+          "n_orders": "int"
+        }
+      },
+      "meta": {
+        "graph_size": "int",
+        "samples": "int",
+        "seed": "int",
+        "passenger_ratio": "NoneType",
+        "pickup_window_multiplier": "float",
+        "excess_multiplier": "float",
+        "excess_minutes": "float",
+        "total_ride_minutes": "float",
+        "pairing": "str",
+        "scope": "str"
+      }
+    }
+  },
+  {
+    "path": "research_releases/hard4_20261107/snapshot/experiments/neural_sensitivity_20261107/window_v1/tw05.pt",
+    "sha256": "1806c2157583db76af898ffa015a87fb64da3cd49253297c47c8aa2787fc16ce",
+    "contents": {
+      "data": {
+        "length": 32,
+        "first": {
+          "depot": {
+            "shape": [
+              2
+            ],
+            "dtype": "torch.float32"
+          },
+          "loc": {
+            "shape": [
+              100,
+              2
+            ],
+            "dtype": "torch.float32"
+          },
+          "node_type": {
+            "shape": [
+              100
+            ],
+            "dtype": "torch.float32"
+          },
+          "demand_passenger": {
+            "shape": [
+              100
+            ],
+            "dtype": "torch.float32"
+          },
+          "demand_cargo": {
+            "shape": [
+              100
+            ],
+            "dtype": "torch.float32"
+          },
+          "time_windows": {
+            "shape": [
+              100,
+              2
+            ],
+            "dtype": "torch.float32"
+          },
+          "pickup_delivery_pairs": {
+            "shape": [
+              50
+            ],
+            "dtype": "torch.int64"
+          },
+          "pd_pair_mask": {
+            "shape": [
+              101,
+              101
+            ],
+            "dtype": "torch.bool"
+          },
+          "n_orders": "int"
+        }
+      },
+      "meta": {
+        "graph_size": "int",
+        "samples": "int",
+        "seed": "int",
+        "passenger_ratio": "NoneType",
+        "pickup_window_multiplier": "float",
+        "excess_multiplier": "float",
+        "excess_minutes": "float",
+        "total_ride_minutes": "float",
+        "pairing": "str",
+        "scope": "str"
+      }
+    }
+  },
+  {
+    "path": "research_releases/hard4_20261107/snapshot/experiments/neural_sensitivity_20261107/window_v1/tw15.pt",
+    "sha256": "a17c96a73e4e6e6f69f4c383274b21fcd9bf08b0c1ffd37c31fd5f3f5b59f190",
+    "contents": {
+      "data": {
+        "length": 32,
+        "first": {
+          "depot": {
+            "shape": [
+              2
+            ],
+            "dtype": "torch.float32"
+          },
+          "loc": {
+            "shape": [
+              100,
+              2
+            ],
+            "dtype": "torch.float32"
+          },
+          "node_type": {
+            "shape": [
+              100
+            ],
+            "dtype": "torch.float32"
+          },
+          "demand_passenger": {
+            "shape": [
+              100
+            ],
+            "dtype": "torch.float32"
+          },
+          "demand_cargo": {
+            "shape": [
+              100
+            ],
+            "dtype": "torch.float32"
+          },
+          "time_windows": {
+            "shape": [
+              100,
+              2
+            ],
+            "dtype": "torch.float32"
+          },
+          "pickup_delivery_pairs": {
+            "shape": [
+              50
+            ],
+            "dtype": "torch.int64"
+          },
+          "pd_pair_mask": {
+            "shape": [
+              101,
+              101
+            ],
+            "dtype": "torch.bool"
+          },
+          "n_orders": "int"
+        }
+      },
+      "meta": {
+        "graph_size": "int",
+        "samples": "int",
+        "seed": "int",
+        "passenger_ratio": "NoneType",
+        "pickup_window_multiplier": "float",
+        "excess_multiplier": "float",
+        "excess_minutes": "float",
+        "total_ride_minutes": "float",
+        "pairing": "str",
+        "scope": "str"
+      }
+    }
+  }
+]

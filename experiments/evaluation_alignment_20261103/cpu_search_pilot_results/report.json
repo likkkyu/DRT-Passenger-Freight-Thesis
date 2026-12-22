@@ -1,0 +1,18 @@
+{
+  "scope": "CPU pilot; development instances; no population inference or final paper ranking",
+  "status": "failed",
+  "scenario_sha256": "c24dc68a205650982a25d40b231bb08434d03d39c492052d6a52e4ba04f95645",
+  "cost_version": 4,
+  "guard_version": 1,
+  "search_seeds": [
+    1234,
+    4321
+  ],
+  "evaluations_per_run": 100,
+  "run_timeout_seconds": 90,
+  "total_timeout_seconds": 600,
+  "model_cost_replay": [],
+  "rows": [],
+  "error": "AttributeError(\"module 'sa_mcvrppdtw' has no attribute 'MCVRPPDTW'\")",
+  "elapsed_seconds": 0.0013626660220324993
+}

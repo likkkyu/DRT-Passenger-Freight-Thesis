@@ -1,0 +1,53 @@
+{
+  "status": "cpu_optimization_and_short_search_validation_passed",
+  "optimization_version": 3,
+  "search_budget_unchanged": 2000,
+  "full_mask_target_bit_checks": 6310,
+  "mask_bit_mismatches": 0,
+  "model_instance_exact_action_matches": 24,
+  "strict_model_audit_invalid": 0,
+  "unfulfilled": 0,
+  "paired_candidate_timings": {
+    "SA": {
+      "reference_seconds": 13.256328292074613,
+      "targeted_seconds": 9.247578041977249,
+      "reference_over_targeted": 1.4334919080326294
+    },
+    "GA": {
+      "reference_seconds": 12.309020125074312,
+      "targeted_seconds": 9.165999084012583,
+      "reference_over_targeted": 1.3428999951073326
+    }
+  },
+  "observed_model_reference_seconds": 204.692944874987,
+  "observed_model_optimized_seconds": 135.28874966700096,
+  "model_timing_scope": "single before/after engineering observation; not publication algorithm speedup",
+  "short_search": [
+    {
+      "method": "SA",
+      "evaluations": 8,
+      "cache_hits": 1,
+      "cache_misses": 7,
+      "completed": 35,
+      "seconds": 61.05097774998285
+    },
+    {
+      "method": "GA",
+      "evaluations": 8,
+      "cache_hits": 4,
+      "cache_misses": 4,
+      "completed": 39,
+      "seconds": 33.25229066691827
+    }
+  ],
+  "short_search_is_final_benchmark": false,
+  "weights_updated": false,
+  "gpu_used": false,
+  "automation_created": false,
+  "source_sha256": {
+    "admission_targeted.py": "a0c8c82fe7928e0321341497904f07d3d45d5076b0a28824c96841799b5b6e62",
+    "generated_target_mask_v3.py": "e60a17bee8ec583baf99ee44adf0019cff4591b9077888de3bd1b805fb1dfdf9",
+    "eval_optimized.py": "87ee24ffc1e69acbaf57b014e37a9dbda11a9a6a02db12ba5648981d1288e1a1",
+    "search_smoke.py": "cf761e3dbbb049856404c1a5ade0acc013ec572b5220e69f08994e9f21c69979"
+  }
+}

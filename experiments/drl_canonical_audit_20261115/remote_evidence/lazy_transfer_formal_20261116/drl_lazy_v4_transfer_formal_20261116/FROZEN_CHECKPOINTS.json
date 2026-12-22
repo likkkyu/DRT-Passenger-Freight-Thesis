@@ -1,0 +1,23 @@
+{
+  "status": "frozen_before_final_test",
+  "protocol_sha256": "e7c7efc0c41e27f42d4ba12b9b6f111a93983c46e52d4096f4bb185e5a9412cc",
+  "final_dataset_seed": 2026111901,
+  "final_instances": 100,
+  "checkpoints": [
+    {
+      "seed": 314159,
+      "path": "/root/autodl-tmp/drl_lazy_v4_transfer_formal_20261116/seed_314159/outputs/pomo_n100_optimized/model_best.pt",
+      "sha256": "55944fc4853f5d957a7bd47fe127cba2cf669675535fc4af8112b9c34a0fc188"
+    },
+    {
+      "seed": 271828,
+      "path": "/root/autodl-tmp/drl_lazy_v4_transfer_formal_20261116/seed_271828/outputs/pomo_n100_optimized/model_best.pt",
+      "sha256": "170ca0f3268ce8915c1cdf0bb2a9061143078d627fbbeb9c1eb767d30368ffd1"
+    },
+    {
+      "seed": 161803,
+      "path": "/root/autodl-tmp/drl_lazy_v4_transfer_formal_20261116/seed_161803/outputs/pomo_n100_optimized/model_best.pt",
+      "sha256": "085ec780623a092b4b1088e974eac66a50adda430e5daf8717a71716c0fdc9ea"
+    }
+  ]
+}

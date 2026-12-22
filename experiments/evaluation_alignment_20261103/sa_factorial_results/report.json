@@ -1,0 +1,183 @@
+{
+  "scope": "correctness preflight only; not paper performance evidence",
+  "status": "completed",
+  "scenario_sha256": "c24dc68a205650982a25d40b231bb08434d03d39c492052d6a52e4ba04f95645",
+  "source_unchanged": {
+    "ga_mcvrppdtw.py": true,
+    "sa_mcvrppdtw.py": true,
+    "baseline_utils.py": true
+  },
+  "iterations": 20,
+  "cost_version": 4,
+  "guard_version": 1,
+  "rows": [
+    {
+      "instance": 0,
+      "operator": "original",
+      "scoring": "pax_lex",
+      "evaluations": 21,
+      "seconds": 2.6877499170368537,
+      "objective": 8628.0283203125,
+      "audit": {
+        "violations": [
+          {
+            "kind": "min_dispatch",
+            "step": 92,
+            "value": 3
+          }
+        ],
+        "completed": 35,
+        "rejected": 15,
+        "unfulfilled": 0,
+        "vehicles": 7,
+        "hard_valid": true
+      },
+      "candidate_hard_failures": 0,
+      "candidate_residual_cases": 0
+    },
+    {
+      "instance": 0,
+      "operator": "original",
+      "scoring": "objective",
+      "evaluations": 21,
+      "seconds": 2.6655849169474095,
+      "objective": 8628.0283203125,
+      "audit": {
+        "violations": [
+          {
+            "kind": "min_dispatch",
+            "step": 92,
+            "value": 3
+          }
+        ],
+        "completed": 35,
+        "rejected": 15,
+        "unfulfilled": 0,
+        "vehicles": 7,
+        "hard_valid": true
+      },
+      "candidate_hard_failures": 0,
+      "candidate_residual_cases": 0
+    },
+    {
+      "instance": 0,
+      "operator": "fixed",
+      "scoring": "pax_lex",
+      "evaluations": 21,
+      "seconds": 2.7492541660321876,
+      "objective": 8628.0283203125,
+      "audit": {
+        "violations": [
+          {
+            "kind": "min_dispatch",
+            "step": 92,
+            "value": 3
+          }
+        ],
+        "completed": 35,
+        "rejected": 15,
+        "unfulfilled": 0,
+        "vehicles": 7,
+        "hard_valid": true
+      },
+      "candidate_hard_failures": 0,
+      "candidate_residual_cases": 0
+    },
+    {
+      "instance": 0,
+      "operator": "fixed",
+      "scoring": "objective",
+      "evaluations": 21,
+      "seconds": 2.6601700419560075,
+      "objective": 8628.0283203125,
+      "audit": {
+        "violations": [
+          {
+            "kind": "min_dispatch",
+            "step": 92,
+            "value": 3
+          }
+        ],
+        "completed": 35,
+        "rejected": 15,
+        "unfulfilled": 0,
+        "vehicles": 7,
+        "hard_valid": true
+      },
+      "candidate_hard_failures": 0,
+      "candidate_residual_cases": 0
+    },
+    {
+      "instance": 1,
+      "operator": "original",
+      "scoring": "pax_lex",
+      "evaluations": 21,
+      "seconds": 1.694421041989699,
+      "objective": 15527.193359375,
+      "audit": {
+        "violations": [],
+        "completed": 23,
+        "rejected": 27,
+        "unfulfilled": 0,
+        "vehicles": 5,
+        "hard_valid": true
+      },
+      "candidate_hard_failures": 0,
+      "candidate_residual_cases": 0
+    },
+    {
+      "instance": 1,
+      "operator": "original",
+      "scoring": "objective",
+      "evaluations": 21,
+      "seconds": 1.7451082080369815,
+      "objective": 15527.193359375,
+      "audit": {
+        "violations": [],
+        "completed": 23,
+        "rejected": 27,
+        "unfulfilled": 0,
+        "vehicles": 5,
+        "hard_valid": true
+      },
+      "candidate_hard_failures": 0,
+      "candidate_residual_cases": 0
+    },
+    {
+      "instance": 1,
+      "operator": "fixed",
+      "scoring": "pax_lex",
+      "evaluations": 21,
+      "seconds": 1.6931423329515383,
+      "objective": 15527.193359375,
+      "audit": {
+        "violations": [],
+        "completed": 23,
+        "rejected": 27,
+        "unfulfilled": 0,
+        "vehicles": 5,
+        "hard_valid": true
+      },
+      "candidate_hard_failures": 0,
+      "candidate_residual_cases": 0
+    },
+    {
+      "instance": 1,
+      "operator": "fixed",
+      "scoring": "objective",
+      "evaluations": 21,
+      "seconds": 1.6968878329498693,
+      "objective": 15527.193359375,
+      "audit": {
+        "violations": [],
+        "completed": 23,
+        "rejected": 27,
+        "unfulfilled": 0,
+        "vehicles": 5,
+        "hard_valid": true
+      },
+      "candidate_hard_failures": 0,
+      "candidate_residual_cases": 0
+    }
+  ]
+}

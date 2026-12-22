@@ -1,0 +1,219 @@
+{
+  "status": "completed",
+  "scope": "hard-four certified construction development diagnostic; unchanged six weights; distinct from clock-only environment; not formal test or training",
+  "mode": "admission",
+  "clock_patch_version": 1,
+  "admission_version": 3,
+  "cost_version": 4,
+  "guard_version": 1,
+  "scenario": "/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/paper_delivery_20261104/development_n50_seed614729.pt",
+  "scenario_sha256": "30600463ef15a97b2c32ef71e724e8c99c01770cc0c56547d0cf328620a6b2f0",
+  "samples": 4,
+  "batch_size": 4,
+  "profile": {
+    "graph_size": 50,
+    "energy_cost_raw": 98.93025535345078,
+    "passenger_delivery_delay_cost_raw": 576.4865581989288,
+    "cargo_delay_cost_raw": 42.86428897175938,
+    "vehicle_cost_norm": 180.0,
+    "num_samples": 256,
+    "seed": 1234,
+    "num_vehicles": 9
+  },
+  "state_kwargs": {
+    "max_concurrent_open_orders": 6,
+    "min_orders_per_dispatch": 4,
+    "enable_delivery_viability": true,
+    "enable_viability_fallback": false,
+    "relax_pickup_commitment_trip_time": false
+  },
+  "models": [
+    {
+      "model": "learned_1234",
+      "seed": 1234,
+      "policy": "learned",
+      "checkpoint_sha256": "116e9b67cdd8cc5c1464d54b466693ddbfe7f4475625ca4350744201be8125f1",
+      "samples": 4,
+      "service_rate": 0.975,
+      "objective": 722.665875852108,
+      "raw_cost": 977.1491012573242,
+      "hard_invalid": 0,
+      "unfulfilled": 0,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      },
+      "admission_stats": {
+        "calls": 109,
+        "candidates": 2678,
+        "certified": 2529,
+        "uncertified": 149,
+        "search_nodes": 280711,
+        "verification_failures": 0,
+        "cache_hits": 349,
+        "fails_closed": 0,
+        "target_queries": 12849,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      },
+      "seconds": 20.816112749977037
+    },
+    {
+      "model": "service_first_1234",
+      "seed": 1234,
+      "policy": "service_first",
+      "checkpoint_sha256": "39e5f97dc9038b75eab258d5a92a3c75082e2a6dbf869205250e5d5f5b588701",
+      "samples": 4,
+      "service_rate": 0.955,
+      "objective": 1298.34326171875,
+      "raw_cost": 1557.1892547607422,
+      "hard_invalid": 0,
+      "unfulfilled": 0,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      },
+      "admission_stats": {
+        "calls": 108,
+        "candidates": 2616,
+        "certified": 2492,
+        "uncertified": 124,
+        "search_nodes": 271815,
+        "verification_failures": 0,
+        "cache_hits": 341,
+        "fails_closed": 0,
+        "target_queries": 12553,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      },
+      "seconds": 20.27856324997265
+    },
+    {
+      "model": "learned_4321",
+      "seed": 4321,
+      "policy": "learned",
+      "checkpoint_sha256": "a87c248c4fd4b9933c690da4c3edbd1bd9208822e5ca101da04091b99e075a01",
+      "samples": 4,
+      "service_rate": 0.95,
+      "objective": 1441.6371154785156,
+      "raw_cost": 1688.2764282226562,
+      "hard_invalid": 0,
+      "unfulfilled": 0,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      },
+      "admission_stats": {
+        "calls": 106,
+        "candidates": 3172,
+        "certified": 2973,
+        "uncertified": 199,
+        "search_nodes": 348691,
+        "verification_failures": 0,
+        "cache_hits": 341,
+        "fails_closed": 0,
+        "target_queries": 15297,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      },
+      "seconds": 25.150019749999046
+    },
+    {
+      "model": "service_first_4321",
+      "seed": 4321,
+      "policy": "service_first",
+      "checkpoint_sha256": "347c8fea88d1e7f2be62e084f1ff62253c3a7b259a82cf3b110eaeb0380be227",
+      "samples": 4,
+      "service_rate": 0.975,
+      "objective": 722.4939366579056,
+      "raw_cost": 973.377685546875,
+      "hard_invalid": 0,
+      "unfulfilled": 0,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      },
+      "admission_stats": {
+        "calls": 109,
+        "candidates": 3266,
+        "certified": 3033,
+        "uncertified": 233,
+        "search_nodes": 335657,
+        "verification_failures": 0,
+        "cache_hits": 337,
+        "fails_closed": 0,
+        "target_queries": 14890,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      },
+      "seconds": 23.975206207949668
+    },
+    {
+      "model": "learned_8765",
+      "seed": 8765,
+      "policy": "learned",
+      "checkpoint_sha256": "99f83d2410aa6c305796cc3b712bbc8c60050a24c3a39ea8eb9464948e1b1472",
+      "samples": 4,
+      "service_rate": 0.985,
+      "objective": 435.1121164560318,
+      "raw_cost": 691.0015869140625,
+      "hard_invalid": 0,
+      "unfulfilled": 0,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      },
+      "admission_stats": {
+        "calls": 109,
+        "candidates": 2861,
+        "certified": 2699,
+        "uncertified": 162,
+        "search_nodes": 310745,
+        "verification_failures": 0,
+        "cache_hits": 340,
+        "fails_closed": 0,
+        "target_queries": 13150,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      },
+      "seconds": 21.128671125043184
+    },
+    {
+      "model": "service_first_8765",
+      "seed": 8765,
+      "policy": "service_first",
+      "checkpoint_sha256": "36d5dcb15c3f500322986b437f9263f9af5f95715e4f881b5a1fa609bf911f1c",
+      "samples": 4,
+      "service_rate": 0.97,
+      "objective": 866.6152038574219,
+      "raw_cost": 1116.0396423339844,
+      "hard_invalid": 0,
+      "unfulfilled": 0,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      },
+      "admission_stats": {
+        "calls": 108,
+        "candidates": 2945,
+        "certified": 2767,
+        "uncertified": 178,
+        "search_nodes": 349174,
+        "verification_failures": 0,
+        "cache_hits": 348,
+        "fails_closed": 0,
+        "target_queries": 13720,
+        "target_full_fallbacks": 0,
+        "target_verified": 0
+      },
+      "seconds": 22.832593874889426
+    }
+  ],
+  "source_hashes": {
+    "experiments/evaluation_alignment_20261103/snapshot/state_mcvrptw_v2.py": "bb5668b2aa65c70558293b61fe9d596f942fd827207c023a15e8f57b00f90e96",
+    "experiments/dispatch_clock_fix_20261106/clock_patch.py": "9b9fa308db5068523c3e011945d56c46eca1f623c7c51432fd170b14bd859297",
+    "experiments/hard4_speed_20261106/admission_targeted.py": "a0c8c82fe7928e0321341497904f07d3d45d5076b0a28824c96841799b5b6e62",
+    "experiments/hard4_speed_20261106/eval_optimized.py": "87ee24ffc1e69acbaf57b014e37a9dbda11a9a6a02db12ba5648981d1288e1a1"
+  },
+  "seconds": 135.28874966700096
+}

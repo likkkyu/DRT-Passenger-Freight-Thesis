@@ -1,0 +1,293 @@
+{
+  "status": "prepared",
+  "pilot": false,
+  "scope": "anonymous aggregate-derived passenger OD/time marginals; synthetic road nodes, cargo, party size, time windows and releases; date and source coordinate datum unverified; no actual request replay",
+  "seed": 2026112612,
+  "base_indices": [
+    4,
+    8,
+    9,
+    11,
+    18,
+    19,
+    23,
+    25,
+    32,
+    36,
+    39,
+    45,
+    48,
+    49,
+    53,
+    57,
+    58,
+    60,
+    63,
+    65,
+    71,
+    72,
+    76,
+    81,
+    90,
+    91,
+    96,
+    100,
+    101,
+    121,
+    123,
+    125
+  ],
+  "n": 32,
+  "source_sha256": "ffd85f2de7c9f483b954058270ecab006912bf3465ec6be775a0126c00e8c7e4",
+  "graph_sha256": "572f667e850d1c352768315e37da09d9f20f8a2bc7cff3f7e24187e16cf4331f",
+  "base_pool_sha256": "600e11131f8de7c0c3d6a356c6ff5438e59075e1955dc23884a76ab188ca7711",
+  "model_lock_sha256": "32c815445a9de1697aa159d83c4190edd0cbb677bab4082097cc732736bac62e",
+  "case_sha256": "16b0c68c09dc3770c2c43406a549c59b2b1ffdf88789d5a6f75f4ce3e2b76913",
+  "generator_sha256": "05941b283c42326f07643b4fcab0031010eebf221ad0e5d2bc1760ca5ec66d65",
+  "observed_proxy_trips": 344,
+  "grid_degrees": 0.03,
+  "retained_aggregate_od_pairs": 28,
+  "retained_od_trips": 266,
+  "pickup_halfhour_counts": [
+    35,
+    33,
+    26,
+    22,
+    26,
+    21,
+    35,
+    35,
+    32,
+    34,
+    33,
+    12
+  ],
+  "od_aggregation_threshold": 5,
+  "unmapped_pairs": 0,
+  "cases": [
+    {
+      "instance": 0,
+      "base_instance": 4,
+      "passenger_count": 24,
+      "passenger_road_distance_mean": 3.4785828428683883,
+      "passenger_road_distance_max": 7.5343435674674915
+    },
+    {
+      "instance": 1,
+      "base_instance": 8,
+      "passenger_count": 31,
+      "passenger_road_distance_mean": 4.173616030184773,
+      "passenger_road_distance_max": 9.168015698353562
+    },
+    {
+      "instance": 2,
+      "base_instance": 9,
+      "passenger_count": 29,
+      "passenger_road_distance_mean": 4.140875447653405,
+      "passenger_road_distance_max": 8.316112116802218
+    },
+    {
+      "instance": 3,
+      "base_instance": 11,
+      "passenger_count": 27,
+      "passenger_road_distance_mean": 4.04688473675586,
+      "passenger_road_distance_max": 9.074253213918839
+    },
+    {
+      "instance": 4,
+      "base_instance": 18,
+      "passenger_count": 33,
+      "passenger_road_distance_mean": 4.123134532443684,
+      "passenger_road_distance_max": 7.857729598298937
+    },
+    {
+      "instance": 5,
+      "base_instance": 19,
+      "passenger_count": 27,
+      "passenger_road_distance_mean": 4.355175138503914,
+      "passenger_road_distance_max": 8.358172939163952
+    },
+    {
+      "instance": 6,
+      "base_instance": 23,
+      "passenger_count": 29,
+      "passenger_road_distance_mean": 4.1858364947843985,
+      "passenger_road_distance_max": 7.560114765223566
+    },
+    {
+      "instance": 7,
+      "base_instance": 25,
+      "passenger_count": 29,
+      "passenger_road_distance_mean": 4.216850673110055,
+      "passenger_road_distance_max": 7.492404874442384
+    },
+    {
+      "instance": 8,
+      "base_instance": 32,
+      "passenger_count": 31,
+      "passenger_road_distance_mean": 3.904855468555694,
+      "passenger_road_distance_max": 8.20930364687009
+    },
+    {
+      "instance": 9,
+      "base_instance": 36,
+      "passenger_count": 29,
+      "passenger_road_distance_mean": 4.256458561448608,
+      "passenger_road_distance_max": 9.52072412132835
+    },
+    {
+      "instance": 10,
+      "base_instance": 39,
+      "passenger_count": 32,
+      "passenger_road_distance_mean": 3.9337608537776005,
+      "passenger_road_distance_max": 8.57424686592434
+    },
+    {
+      "instance": 11,
+      "base_instance": 45,
+      "passenger_count": 27,
+      "passenger_road_distance_mean": 3.6194975503113085,
+      "passenger_road_distance_max": 7.786755060430364
+    },
+    {
+      "instance": 12,
+      "base_instance": 48,
+      "passenger_count": 23,
+      "passenger_road_distance_mean": 4.470127299158355,
+      "passenger_road_distance_max": 10.75525732186971
+    },
+    {
+      "instance": 13,
+      "base_instance": 49,
+      "passenger_count": 29,
+      "passenger_road_distance_mean": 4.274871299571578,
+      "passenger_road_distance_max": 8.981414968978212
+    },
+    {
+      "instance": 14,
+      "base_instance": 53,
+      "passenger_count": 34,
+      "passenger_road_distance_mean": 3.8055297682809632,
+      "passenger_road_distance_max": 8.654719575349922
+    },
+    {
+      "instance": 15,
+      "base_instance": 57,
+      "passenger_count": 30,
+      "passenger_road_distance_mean": 3.881442441703816,
+      "passenger_road_distance_max": 9.12186633482695
+    },
+    {
+      "instance": 16,
+      "base_instance": 58,
+      "passenger_count": 29,
+      "passenger_road_distance_mean": 4.168799424265814,
+      "passenger_road_distance_max": 7.99287656298203
+    },
+    {
+      "instance": 17,
+      "base_instance": 60,
+      "passenger_count": 37,
+      "passenger_road_distance_mean": 3.924766407181395,
+      "passenger_road_distance_max": 8.765939366590436
+    },
+    {
+      "instance": 18,
+      "base_instance": 63,
+      "passenger_count": 30,
+      "passenger_road_distance_mean": 3.85656430231267,
+      "passenger_road_distance_max": 9.488224159141131
+    },
+    {
+      "instance": 19,
+      "base_instance": 65,
+      "passenger_count": 30,
+      "passenger_road_distance_mean": 3.6400376170129873,
+      "passenger_road_distance_max": 7.022412086188114
+    },
+    {
+      "instance": 20,
+      "base_instance": 71,
+      "passenger_count": 31,
+      "passenger_road_distance_mean": 4.11050433282818,
+      "passenger_road_distance_max": 7.809802165314135
+    },
+    {
+      "instance": 21,
+      "base_instance": 72,
+      "passenger_count": 31,
+      "passenger_road_distance_mean": 4.578256691165031,
+      "passenger_road_distance_max": 7.879162343834251
+    },
+    {
+      "instance": 22,
+      "base_instance": 76,
+      "passenger_count": 30,
+      "passenger_road_distance_mean": 4.18493814971427,
+      "passenger_road_distance_max": 7.990068077312815
+    },
+    {
+      "instance": 23,
+      "base_instance": 81,
+      "passenger_count": 27,
+      "passenger_road_distance_mean": 4.38625991591362,
+      "passenger_road_distance_max": 9.858523324929617
+    },
+    {
+      "instance": 24,
+      "base_instance": 90,
+      "passenger_count": 31,
+      "passenger_road_distance_mean": 4.0551000972781,
+      "passenger_road_distance_max": 9.701185123909548
+    },
+    {
+      "instance": 25,
+      "base_instance": 91,
+      "passenger_count": 31,
+      "passenger_road_distance_mean": 3.812083411774147,
+      "passenger_road_distance_max": 8.865068458968343
+    },
+    {
+      "instance": 26,
+      "base_instance": 96,
+      "passenger_count": 30,
+      "passenger_road_distance_mean": 4.4055741934067205,
+      "passenger_road_distance_max": 7.977121257876297
+    },
+    {
+      "instance": 27,
+      "base_instance": 100,
+      "passenger_count": 30,
+      "passenger_road_distance_mean": 4.919415291553645,
+      "passenger_road_distance_max": 9.781652537773901
+    },
+    {
+      "instance": 28,
+      "base_instance": 101,
+      "passenger_count": 33,
+      "passenger_road_distance_mean": 3.7438375432601756,
+      "passenger_road_distance_max": 8.973227235550452
+    },
+    {
+      "instance": 29,
+      "base_instance": 121,
+      "passenger_count": 31,
+      "passenger_road_distance_mean": 4.07588490885358,
+      "passenger_road_distance_max": 8.109825168414758
+    },
+    {
+      "instance": 30,
+      "base_instance": 123,
+      "passenger_count": 32,
+      "passenger_road_distance_mean": 3.9820747762105704,
+      "passenger_road_distance_max": 9.266322517533569
+    },
+    {
+      "instance": 31,
+      "base_instance": 125,
+      "passenger_count": 29,
+      "passenger_road_distance_mean": 3.620433128393046,
+      "passenger_road_distance_max": 8.968352259053413
+    }
+  ]
+}

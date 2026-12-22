@@ -1,0 +1,206 @@
+{
+  "version": 5,
+  "status": "passed",
+  "scope": "physical-certificate prototype, six structural boundary cases and two-row initial mask, no arbitrary-input completeness claim",
+  "rows": [
+    {
+      "case": "tight_four",
+      "actions": [
+        4,
+        3,
+        2,
+        1,
+        8,
+        7,
+        6,
+        5,
+        0
+      ],
+      "audit": {
+        "violations": [],
+        "completed": 4,
+        "rejected": 0,
+        "unfulfilled": 0,
+        "vehicles": 1
+      },
+      "stats": {
+        "calls": 9,
+        "candidates": 26,
+        "certified": 20,
+        "uncertified": 6,
+        "cache_hits": 7,
+        "verification_steps": 72,
+        "verification_failures": 0,
+        "actual_transition_checks": 8,
+        "transition_mismatches": 0,
+        "shadow_masks": 9,
+        "fails_closed": 0
+      }
+    },
+    {
+      "case": "late_four",
+      "actions": [
+        4,
+        3,
+        2,
+        1,
+        8,
+        7,
+        6,
+        5,
+        0
+      ],
+      "audit": {
+        "violations": [],
+        "completed": 4,
+        "rejected": 0,
+        "unfulfilled": 0,
+        "vehicles": 1
+      },
+      "stats": {
+        "calls": 9,
+        "candidates": 26,
+        "certified": 20,
+        "uncertified": 6,
+        "cache_hits": 7,
+        "verification_steps": 72,
+        "verification_failures": 0,
+        "actual_transition_checks": 8,
+        "transition_mismatches": 0,
+        "shadow_masks": 9,
+        "fails_closed": 0
+      }
+    },
+    {
+      "case": "only_three_decline",
+      "actions": [
+        7,
+        7,
+        7
+      ],
+      "audit": {
+        "violations": [],
+        "completed": 0,
+        "rejected": 3,
+        "unfulfilled": 0,
+        "vehicles": 0
+      },
+      "stats": {
+        "calls": 3,
+        "candidates": 0,
+        "certified": 0,
+        "uncertified": 0,
+        "cache_hits": 0,
+        "verification_steps": 0,
+        "verification_failures": 0,
+        "actual_transition_checks": 0,
+        "transition_mismatches": 0,
+        "shadow_masks": 3,
+        "fails_closed": 0
+      }
+    },
+    {
+      "case": "two_plus_two_cannot_dispatch",
+      "actions": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "audit": {
+        "violations": [],
+        "completed": 0,
+        "rejected": 4,
+        "unfulfilled": 0,
+        "vehicles": 0
+      },
+      "stats": {
+        "calls": 4,
+        "candidates": 4,
+        "certified": 0,
+        "uncertified": 4,
+        "cache_hits": 0,
+        "verification_steps": 0,
+        "verification_failures": 0,
+        "actual_transition_checks": 0,
+        "transition_mismatches": 0,
+        "shadow_masks": 4,
+        "fails_closed": 0
+      }
+    },
+    {
+      "case": "eight_two_trips",
+      "actions": [
+        8,
+        7,
+        6,
+        5,
+        16,
+        15,
+        14,
+        13,
+        0,
+        4,
+        3,
+        2,
+        1,
+        12,
+        11,
+        10,
+        9,
+        0
+      ],
+      "audit": {
+        "violations": [],
+        "completed": 8,
+        "rejected": 0,
+        "unfulfilled": 0,
+        "vehicles": 2
+      },
+      "stats": {
+        "calls": 18,
+        "candidates": 56,
+        "certified": 44,
+        "uncertified": 12,
+        "cache_hits": 14,
+        "verification_steps": 176,
+        "verification_failures": 0,
+        "actual_transition_checks": 16,
+        "transition_mismatches": 0,
+        "shadow_masks": 18,
+        "fails_closed": 0
+      }
+    },
+    {
+      "case": "capacity_impossible",
+      "actions": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "audit": {
+        "violations": [],
+        "completed": 0,
+        "rejected": 4,
+        "unfulfilled": 0,
+        "vehicles": 0
+      },
+      "stats": {
+        "calls": 4,
+        "candidates": 0,
+        "certified": 0,
+        "uncertified": 0,
+        "cache_hits": 0,
+        "verification_steps": 0,
+        "verification_failures": 0,
+        "actual_transition_checks": 0,
+        "transition_mismatches": 0,
+        "shadow_masks": 4,
+        "fails_closed": 0
+      }
+    }
+  ],
+  "mixed_rows": true,
+  "seconds": 0.26042691606562585
+}

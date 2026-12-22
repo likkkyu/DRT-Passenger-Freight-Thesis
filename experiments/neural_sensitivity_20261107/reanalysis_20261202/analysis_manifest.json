@@ -1,0 +1,37 @@
+{
+  "analysis_type": "follow-up reanalysis of archived outcomes",
+  "orders": 50,
+  "n_scenarios": 32,
+  "cells": 13,
+  "archived_plans": 3328,
+  "bootstrap_draws": 100000,
+  "bootstrap_seed": 20261202,
+  "resampling": "32 paired scenarios, fixed checkpoints averaged within scenario",
+  "primary_family": "neural + 0.5s LNS total-service change: cap6->9, cap9->12, ratio30->90",
+  "multiplicity": "95% pointwise percentile intervals; additional 98.333% Bonferroni marginal percentile intervals for 3 designated follow-up primary contrasts; bootstrap coverage is approximate",
+  "pairing": "cap slice has identical input files; ratio slice shares seeds but type-dependent demand fields change",
+  "source_files": {
+    "experiments/neural_sensitivity_20261107/grid_formal_20261123/analysis/instance_results.csv": "dfe3433860f2e77b49047d8f9847ed17c419145057e5d01c656902097ed9c33f",
+    "experiments/neural_sensitivity_20261107/grid_formal_20261123/protocol.json": "d81f638b58b281625ed5b47d9e316ff77ea3b0e48255bb74e30f1c97d404a69f"
+  },
+  "software": {
+    "python": "3.12.9",
+    "numpy": "1.26.4",
+    "matplotlib": "3.10.0"
+  },
+  "source_integrity": "archived input hashes and summary means verified; 3328 plan records checked for internal count/dispatch consistency",
+  "inferential_scope": "conditional on frozen checkpoints and single archived LNS run per start",
+  "output_sha256": {
+    "scenario_aggregates.csv": "3d9b4b8d3790c319f300855d0b9387778d141e7a489a8fde7d9cf47864c634a5",
+    "cell_summary.csv": "75b400fa70293662d749edf3c1628fedecbd009280c9aa16ecf77b3aab6e0dc4",
+    "lns_gain_contrasts.csv": "6408903ca4740dc3c4b9ddf9be3dc4f7e4aad4c52d7bad24c0d049b34011eb2b",
+    "scenario_paired_differences.csv": "90268ff4e30f02a02a468c0d96d58137a9e627442423302e66268c70bd1a74be",
+    "lns_improvements.csv": "94442c1cc331a623b5abf6f3986fd584c3e41650548dd618945881ddd0c66055",
+    "paired_contrasts.csv": "80e0d68cfa43869b6eca51d44d31f0d07a6bb463ed9059f291207113067abbdf"
+  },
+  "script_sha256": {
+    "analyze.py": "cc0ba3029f527551f52e7c7298b96725aae9f409216a3144e404cf527eb5971e",
+    "plot.py": "b6f9f9e78e0c76a70231a025d061d57870d3b0412223b55d7c69e9a63be5bd76",
+    "write_report.py": "c43a0127fa8d8f043b4670b8805b28db2e2d5989537464e88a1e037cf1f02663"
+  }
+}

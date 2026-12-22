@@ -1,0 +1,53 @@
+{
+  "status": "prepared",
+  "pilot": true,
+  "scope": "anonymous aggregate-derived passenger OD/time marginals; synthetic road nodes, cargo, party size, time windows and releases; date and source coordinate datum unverified; no actual request replay",
+  "seed": 2026112611,
+  "base_indices": [
+    0,
+    1
+  ],
+  "n": 2,
+  "source_sha256": "ffd85f2de7c9f483b954058270ecab006912bf3465ec6be775a0126c00e8c7e4",
+  "graph_sha256": "572f667e850d1c352768315e37da09d9f20f8a2bc7cff3f7e24187e16cf4331f",
+  "base_pool_sha256": "600e11131f8de7c0c3d6a356c6ff5438e59075e1955dc23884a76ab188ca7711",
+  "model_lock_sha256": "32c815445a9de1697aa159d83c4190edd0cbb677bab4082097cc732736bac62e",
+  "case_sha256": "335083a6d6ee406a580d0a2d7768e36f2d8eb5fa8b17279f2f39d18daca7ebd7",
+  "generator_sha256": "05941b283c42326f07643b4fcab0031010eebf221ad0e5d2bc1760ca5ec66d65",
+  "observed_proxy_trips": 344,
+  "grid_degrees": 0.03,
+  "retained_aggregate_od_pairs": 28,
+  "retained_od_trips": 266,
+  "pickup_halfhour_counts": [
+    35,
+    33,
+    26,
+    22,
+    26,
+    21,
+    35,
+    35,
+    32,
+    34,
+    33,
+    12
+  ],
+  "od_aggregation_threshold": 5,
+  "unmapped_pairs": 0,
+  "cases": [
+    {
+      "instance": 0,
+      "base_instance": 0,
+      "passenger_count": 26,
+      "passenger_road_distance_mean": 3.951447618996443,
+      "passenger_road_distance_max": 8.885783185975132
+    },
+    {
+      "instance": 1,
+      "base_instance": 1,
+      "passenger_count": 35,
+      "passenger_road_distance_mean": 4.279944102183636,
+      "passenger_road_distance_max": 8.742909445311573
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+﻿编号,Zotero键,题名,DOI,附件数,域题名一致,域DOI一致含双空,书目包含原题名,书目含DOI或无DOI,校核稿段落索引从零起
+1,46KSDVXG,考虑需求不确定的响应式接驳公交自适应发车策略优化,10.19961/j.cnki.1672-4747.2024.02.001,0,True,True,True,True,"[103, 125]"
+2,GNQEFAWG,关于加快推进农村客货邮融合发展的指导意见,,1,True,True,True,True,[105]
+3,ZEV5EZEN,Flexible-route integrated passenger–freight transport in rural areas,10.1016/j.tra.2023.103604,0,True,True,True,True,[105]
+4,9PRFCFMP,Optimization of a rural bus service integrated with e-commerce deliveries guided by a new sustainable policy in China,10.1016/j.tre.2023.103069,1,True,True,True,True,"[105, 129, 259, 753]"
+5,Z97RI7R4,The dial-a-ride problem: models and algorithms,10.1007/s10479-007-0170-8,1,True,True,True,True,"[124, 152]"
+6,EYVKJZRK,A survey of dial-a-ride problems: Literature review and recent developments,10.1016/j.trb.2018.02.001,1,True,True,True,True,[124]
+7,DIJSEQSV,需求响应式公交关键技术综述、挑战与发展路径,10.16511/j.cnki.qhdxxb.2026.26.045,0,True,True,True,True,[125]
+8,KGKYHG6C,Demand responsive transit scheduling method considering passenger travel choice,10.3724/sp.j.1249.2025.02192,0,True,True,True,True,[125]
+9,VI9HEKGT,Integrated people-and-goods transportation systems: from a literature review to a general framework for future research,10.1080/01441647.2023.2189322,0,True,True,True,True,[128]
+10,FFYT56JD,Optimization of a city logistics transportation system with mixed passengers and goods,10.1007/s13676-015-0085-5,1,True,True,True,True,[128]
+11,6JIHZHH4,The Share-a-Ride Problem: People and parcels sharing taxis,10.1016/j.ejor.2014.03.003,1,True,True,True,True,"[129, 152, 259, 279, 753]"
+12,NTMKLCXB,Integrating parcel deliveries into a ride-pooling service—An agent-based simulation study,10.1016/j.tra.2022.103580,0,True,True,True,True,[130]
+13,49YBPS8J,Integrating Passenger and Freight Transport in Demand-Responsive Systems: A Novel Agent-Based Modelling Approach,10.1016/j.trpro.2026.02.095,0,True,True,True,True,[130]
+14,X2GMGKZN,Optimizing integrated passenger-freight transport in demand-responsive services: System efficiency and policy insights,10.1016/j.tra.2026.105275,0,True,True,True,True,[130]
+15,2WXI3FYT,An Adaptive Large Neighborhood Search Heuristic for the Pickup and Delivery Problem with Time Windows,10.1287/trsc.1050.0135,0,True,True,True,True,"[133, 205]"
+16,PCVTLTX6,"Attention, Learn to Solve Routing Problems!",,1,True,True,True,True,"[133, 204]"
+17,IS69YF4A,Guidelines for the computational testing of machine learning approaches to vehicle routing problems,10.1016/j.orl.2022.01.018,1,True,True,True,True,"[133, 218]"
+18,XD6ZWZPX,Solving the Dynamic Dial-a-Ride Problem Using a Rolling-Horizon Event-Based Graph,10.4230/OASIcs.ATMOS.2021.8,1,True,True,True,True,"[134, 357, 392]"
+19,TVHHJ6YY,Multiple plan approach for a dynamic dial-a-ride problem,10.1007/s00291-025-00809-y,1,True,True,True,True,"[134, 388]"
+20,F3NLPZ3L,Efficient insertion and reoptimization algorithms for a customer-oriented dynamic dial-a-ride problem,10.1007/s00291-026-00847-0,1,True,True,True,True,"[134, 357]"
+21,A6D6TJGK,Dynamic priority rules for combining on-demand passenger transportation and transportation of goods,10.1016/j.ejor.2023.01.010,0,True,True,True,True,"[135, 357]"
+22,SQJDNQ5J,"Dynamic Confirmation, Compensation and Routing for Combined Urban Transportation of Passengers and Parcels",10.1287/trsc.2024.0827,1,True,True,True,True,"[135, 357]"
+23,NJ3JE9GG,Integrated flexible transport service for passenger and freight under stochastic demand and service time,10.1016/j.trb.2025.103313,0,True,True,True,True,[139]
+24,KLSC2YJZ,Optimizing robust routes of demand-responsive freight–passenger bus trailers with a cyclic drop-and-pull strategy,10.1080/0305215x.2026.2657412,0,True,True,True,True,[139]
+25,KP2XFT9Y,The Share-a-Ride problem with stochastic travel times and stochastic delivery locations,10.1016/j.trc.2016.01.014,1,True,True,True,True,"[140, 479, 556]"
+26,I8EP9J3P,"On the stochastic vehicle routing problem with time windows, correlated travel times, and time dependency",10.1007/s10288-021-00476-z,1,True,True,True,True,"[140, 479, 556]"
+27,4CR3QZML,OpenStreetMap road network data,,0,True,True,True,True,"[229, 266, 414]"
+28,4683NHJJ,"TransBigData: A Python package for transportation spatio-temporal big data processing, analysis and visualization",10.21105/joss.04021,1,True,True,True,True,"[230, 414]"
+29,4SQLGYBM,A Data-Driven Method for Energy Consumption Prediction and Energy-Efficient Routing of Electric Vehicles in Real-World Conditions,10.3390/en10050608,1,True,True,True,True,"[241, 305]"
+30,X8P4F6C9,A matheuristic for the electric vehicle routing problem with time windows and a realistic energy consumption model,10.1016/j.cor.2023.106261,0,True,True,True,True,"[241, 305]"
+31,AYTBSLKF,What Teachers Should Know About the Bootstrap: Resampling in the Undergraduate Statistics Curriculum,10.1080/00031305.2015.1089789,1,True,True,True,True,"[303, 392]"
+32,8TK7AS9P,Electrification of Public Transport: A Case Study of the Shenzhen Bus Group,,0,True,True,True,True,[698]
+33,PN8EUE4P,县区动态 | 邹城市着力提升巩固“快递进村”工作成果,,0,True,True,True,True,[703]
+34,5INRHBUT,T-GCN: A Temporal Graph Convolutional Network for Traffic Prediction,10.1109/tits.2019.2935152,0,True,True,True,True,[706]
+35,89Q4RBDD,T-GCN: SZ-taxi (sz_speed.csv),,0,True,True,True,True,[706]

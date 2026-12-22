@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-15",
+  "trigger": "First remote Stage-A attempt printed a fallback all-ones N100 normalization profile because the trainer searched the project-root output directory instead of the frozen snapshot directory.",
+  "disposition": "The attempt was paused during epoch 1 and is invalid for scientific use.",
+  "correction": {
+    "profile_path_is_required": true,
+    "profile_sha256": "51313f12ca85cb402419ff3c15454457fc0884b96fde50b338dad54d66163316",
+    "training_manifest_check": true,
+    "training_log_check": true,
+    "checkpoint_metadata_and_value_check": true,
+    "independent_evaluator_check": true
+  },
+  "local_regression": {
+    "graph_size": 100,
+    "training_instances": 1,
+    "validation_instances": 1,
+    "device": "cpu",
+    "reduced_network": "32-dimensional, one encoder layer; plumbing only",
+    "elapsed_seconds": 48.77192282676697,
+    "manifest_profile_exact": true,
+    "training_log_profile_exact": true,
+    "checkpoint_profile_exact": true,
+    "checkpoint_profile_hash_exact": true,
+    "energy_cost_raw": 195.56175100803375
+  },
+  "interpretation": "This regression verifies normalization plumbing only and is not model-performance evidence."
+}

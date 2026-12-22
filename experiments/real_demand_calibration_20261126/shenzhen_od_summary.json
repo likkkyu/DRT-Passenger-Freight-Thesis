@@ -1,0 +1,242 @@
+{
+  "source": "https://github.com/ni1o1/transbigdata/blob/main/docs/source/gallery/data/TaxiData-Sample.csv",
+  "sha256": "ffd85f2de7c9f483b954058270ecab006912bf3465ec6be775a0126c00e8c7e4",
+  "input": {
+    "input_rows": 544999,
+    "invalid_rows": 207,
+    "unique_valid_vehicles": 180
+  },
+  "primary_gap_seconds": 120,
+  "coarse_grid_degrees": 0.02,
+  "bbox_as_reported_coordinates": [
+    114.02,
+    22.5,
+    114.117,
+    22.59
+  ],
+  "reference_datum_unverified": true,
+  "date_unverified": true,
+  "filter": "complete in-window occupied episodes; transition bracketing <= max_gap; break at ambiguities/missing samples; duration 2\u201370 min, straight line 0.5\u201340 km, speed <=100 km/h",
+  "sensitivity": {
+    "60": {
+      "transition_audit": {
+        "duplicate_rows": 0,
+        "pickup_transition": 5042,
+        "paired_transition": 3110,
+        "physical_proxy_trips": 2782,
+        "gap_breaks": 21061,
+        "conflicting_timestamps": 452,
+        "filtered_duration_distance": 328
+      },
+      "margin_0": {
+        "trips": 260,
+        "vehicles_with_retained_trips": 66,
+        "pickup_halfhour_counts": [
+          21,
+          26,
+          22,
+          16,
+          22,
+          14,
+          23,
+          28,
+          22,
+          28,
+          29,
+          9
+        ],
+        "distance_km_p10_p50_p90": [
+          0.907302242481252,
+          2.0030678603609307,
+          4.8127237617861445
+        ],
+        "duration_min_p10_p50_p90": [
+          4.111666666666666,
+          8.4,
+          15.881666666666666
+        ],
+        "distinct_coarse_od_pairs": 124,
+        "od_groups_ge5": 11,
+        "trips_in_od_groups_ge5": 82
+      },
+      "margin_0.007": {
+        "trips": 199,
+        "vehicles_with_retained_trips": 60,
+        "pickup_halfhour_counts": [
+          17,
+          21,
+          19,
+          12,
+          17,
+          9,
+          17,
+          22,
+          17,
+          22,
+          20,
+          6
+        ],
+        "distance_km_p10_p50_p90": [
+          0.9401092700008321,
+          1.9386294126579413,
+          4.44456904744023
+        ],
+        "duration_min_p10_p50_p90": [
+          3.88,
+          8.2,
+          14.813333333333338
+        ],
+        "distinct_coarse_od_pairs": 104,
+        "od_groups_ge5": 7,
+        "trips_in_od_groups_ge5": 53
+      }
+    },
+    "120": {
+      "transition_audit": {
+        "duplicate_rows": 0,
+        "pickup_transition": 5314,
+        "paired_transition": 4222,
+        "physical_proxy_trips": 3855,
+        "gap_breaks": 8330,
+        "conflicting_timestamps": 452,
+        "filtered_duration_distance": 367
+      },
+      "margin_0": {
+        "trips": 344,
+        "vehicles_with_retained_trips": 72,
+        "pickup_halfhour_counts": [
+          35,
+          33,
+          26,
+          22,
+          26,
+          21,
+          35,
+          35,
+          32,
+          34,
+          33,
+          12
+        ],
+        "distance_km_p10_p50_p90": [
+          0.9149458668359454,
+          2.13398999284893,
+          5.240262253447736
+        ],
+        "duration_min_p10_p50_p90": [
+          4.331666666666667,
+          8.791666666666668,
+          16.115
+        ],
+        "distinct_coarse_od_pairs": 147,
+        "od_groups_ge5": 18,
+        "trips_in_od_groups_ge5": 135
+      },
+      "margin_0.007": {
+        "trips": 258,
+        "vehicles_with_retained_trips": 67,
+        "pickup_halfhour_counts": [
+          29,
+          27,
+          22,
+          14,
+          20,
+          16,
+          26,
+          26,
+          23,
+          24,
+          23,
+          8
+        ],
+        "distance_km_p10_p50_p90": [
+          0.953543750152871,
+          2.0030678603609307,
+          4.681596428053354
+        ],
+        "duration_min_p10_p50_p90": [
+          3.93,
+          8.316666666666666,
+          15.071666666666667
+        ],
+        "distinct_coarse_od_pairs": 123,
+        "od_groups_ge5": 9,
+        "trips_in_od_groups_ge5": 71
+      }
+    },
+    "180": {
+      "transition_audit": {
+        "duplicate_rows": 0,
+        "pickup_transition": 5411,
+        "paired_transition": 4686,
+        "physical_proxy_trips": 4306,
+        "gap_breaks": 5653,
+        "conflicting_timestamps": 452,
+        "filtered_duration_distance": 380
+      },
+      "margin_0": {
+        "trips": 382,
+        "vehicles_with_retained_trips": 74,
+        "pickup_halfhour_counts": [
+          36,
+          36,
+          26,
+          23,
+          31,
+          25,
+          36,
+          39,
+          37,
+          38,
+          40,
+          15
+        ],
+        "distance_km_p10_p50_p90": [
+          0.897357790843997,
+          2.1786896042606974,
+          5.320516855941587
+        ],
+        "duration_min_p10_p50_p90": [
+          4.501666666666667,
+          8.983333333333333,
+          16.845000000000002
+        ],
+        "distinct_coarse_od_pairs": 154,
+        "od_groups_ge5": 19,
+        "trips_in_od_groups_ge5": 153
+      },
+      "margin_0.007": {
+        "trips": 283,
+        "vehicles_with_retained_trips": 69,
+        "pickup_halfhour_counts": [
+          30,
+          30,
+          22,
+          15,
+          24,
+          20,
+          26,
+          27,
+          25,
+          27,
+          26,
+          11
+        ],
+        "distance_km_p10_p50_p90": [
+          0.8897308807971978,
+          2.022243543157241,
+          4.711722087315596
+        ],
+        "duration_min_p10_p50_p90": [
+          4.126666666666667,
+          8.35,
+          15.156666666666666
+        ],
+        "distinct_coarse_od_pairs": 128,
+        "od_groups_ge5": 13,
+        "trips_in_od_groups_ge5": 96
+      }
+    }
+  },
+  "privacy": "no individual coordinates or IDs emitted; OD count cells below five suppressed"
+}

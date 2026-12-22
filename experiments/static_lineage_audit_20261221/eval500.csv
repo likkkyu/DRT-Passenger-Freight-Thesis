@@ -1,0 +1,3 @@
+﻿n,seed,epoch,file,completed_orders,rejected_orders,unfulfilled_orders,untouched_unrejected_orders,pickup_only_orders,started_not_completed_orders,passenger_pickup_hard_violations,passenger_total_ride_time_violations,passenger_excess_ride_time_violations,service_pct,avg_trip_overtime_penalty,J
+100,99999,10,outputs_cmp/n100_ours_rw1_fixed_eval500.json,42296,7704,0,0,0,0,0,0,4,84.592,293.7680083007813,10223.19648828125
+200,99999,6,outputs_cmp/n200_phaseC_rw1_e10_eval500.json,86354,10661,2985,2984,1,1,0,0,3,86.354,109.56264514160156,16850.86290600586

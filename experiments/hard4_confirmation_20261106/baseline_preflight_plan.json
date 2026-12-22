@@ -1,0 +1,21 @@
+{
+  "scope": "single existing development instance, shortened baseline-entry preflight; not performance evidence",
+  "scenario": "/Users/researcher/Downloads/project-vrp-v6-4-main/experiments/paper_delivery_20261104/development_n50_seed614729.pt",
+  "scenario_sha256": "30600463ef15a97b2c32ef71e724e8c99c01770cc0c56547d0cf328620a6b2f0",
+  "samples": 1,
+  "search_seeds": [
+    1234
+  ],
+  "lns_seconds": 1.0,
+  "lns_max_iterations": 1000,
+  "scip_seconds": 1.0,
+  "scip_seed": 1234,
+  "baseline_timeout_seconds": 90,
+  "source_sha256": {
+    "experiments/hard4_confirmation_20261106/evaluate_baselines.py": "7b4224aaa1cab52cf66d009d3bf5b5ce7f0d1737f7b1c1cbd0c82d92f0a0722b",
+    "experiments/hard4_confirmation_20261106/scip_boundary_v2.py": "6dc85f712a3161f2ab59d5f14431c6344bc5e00d74cb83c2877693c41029aa0c",
+    "experiments/hard4_confirmation_20261106/common.py": "c844f8259218c55ea3698f53d9716ef73762ab88fa87fb0a9e8ca1b4e5530832",
+    "experiments/hard4_lns_20261106/route_engine.py": "0a9d1977f19dbc4bfad7c2a0eb83eba4a00e00ee01f066335c521dcc39bc034f",
+    "experiments/hard4_lns_20261106/search.py": "ae50a644aba55b0b9d78a790ec6cbd9cef5d9f0226171e62636c9c4b427a75a7"
+  }
+}

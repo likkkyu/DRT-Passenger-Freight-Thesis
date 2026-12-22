@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "checked_pair_precedence_permutations": 2520,
+  "valid_permutations": 1260,
+  "best_objective": 0.3406300193492072,
+  "waiting_deletion_counterexample": {
+    "original": [
+      2,
+      1,
+      5,
+      6,
+      3,
+      7,
+      4,
+      8
+    ],
+    "removed_pair": 2,
+    "audit": {
+      "violations": [
+        {
+          "kind": "passenger_excess",
+          "step": 1,
+          "value": 1.0699998080730428
+        },
+        {
+          "kind": "min_dispatch",
+          "step": 6,
+          "value": 3
+        }
+      ],
+      "completed": 3,
+      "rejected": 1,
+      "unfulfilled": 0,
+      "vehicles": 1
+    }
+  },
+  "seconds": 0.11657445796299726,
+  "scope": "tiny exhaustive implementation check; no general optimality claim"
+}

@@ -1,0 +1,5 @@
+﻿n,model,pax_only_trips,mixed_trips,cargo_only_trips,overlap_cargo,overlap_ontime,sequential_cargo,sequential_ontime,pure_cargo,pure_ontime
+100,e10,85,438,16,753,653,248,244,82,78
+100,e9,58,477,9,846,750,193,192,45,38
+200,e6,163,793,76,1586,837,556,526,364,318
+200,e7,269,641,139,1320,794,561,529,622,532

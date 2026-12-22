@@ -1,0 +1,16 @@
+{
+  "previous_goal_turn": "no progress: same author public-scope choice pending",
+  "current_goal_turn": "blocked threshold satisfied: third consecutive unresolved public-scope decision; no independent action remains",
+  "consecutive_same_blocking_goal_turns": 3,
+  "blocking_condition": "Author choice for publishing the newly prepared code/results/checkpoints to a public repository is still pending; advisor/coauthor approval and submission are author actions",
+  "goal_complete": false,
+  "goal_status_remains": "blocked",
+  "not_performed": [
+    "New GPU/CPU experiment",
+    "Public upload",
+    "Automatic submission",
+    "New recurring task"
+  ],
+  "available_action_after_reply": "Execute chosen release scope from the reviewed candidate, verify uploaded identities and update availability statement",
+  "resumption": "Resume after author selects public scope or provides substantive manuscript/experiment direction; re-audit on resume"
+}

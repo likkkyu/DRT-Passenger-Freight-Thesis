@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "under_four_final_return_prevented": true,
+  "four_order_return_allowed": true,
+  "all_declined_without_dispatch_allowed": true,
+  "scope": "failure detection only; does not prove decoder can construct every feasible >=4 plan"
+}

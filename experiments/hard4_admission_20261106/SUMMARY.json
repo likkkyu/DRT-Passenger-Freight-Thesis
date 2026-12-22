@@ -1,0 +1,40 @@
+{
+  "status": "prototype_development_validation_passed",
+  "independent_base_instances": 8,
+  "frozen_checkpoints": 6,
+  "model_instance_evaluations": 48,
+  "all_dispatched_trips_minimum_four": true,
+  "dispatched_trip_count": 407,
+  "minimum_observed_completed_per_trip": 4,
+  "hard_invalid": 0,
+  "unfulfilled": 0,
+  "groups": [
+    {
+      "policy": "learned",
+      "mean_service_pct": 96.91666666666667,
+      "training_seed_means_pct": [
+        97.25,
+        96.0,
+        97.5
+      ],
+      "training_seed_sample_sd_pp": 0.8036375634160796
+    },
+    {
+      "policy": "service_first",
+      "mean_service_pct": 96.66666666666667,
+      "training_seed_means_pct": [
+        96.75,
+        96.75,
+        96.5
+      ],
+      "training_seed_sample_sd_pp": 0.14433756729740643
+    }
+  ],
+  "total_six_model_evaluation_wall_seconds": 409.20522041700315,
+  "median_model_seconds_per_instance": 7.997340260379133,
+  "verification_failures": 0,
+  "weights_updated": false,
+  "production_source_changed": false,
+  "formal_comparison_complete": false,
+  "interpretation": "bounded development evidence only; common admission heuristic added, not a clock-only patch; search non-completeness and CPU overhead remain"
+}

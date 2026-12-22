@@ -1,0 +1,50 @@
+{
+  "status": "completed",
+  "scope": "membership sensitivity only; does not change original solve tolerances or results",
+  "rows": [
+    {
+      "instance": 26,
+      "model": "learned_1234",
+      "checks": [
+        {
+          "feastol": 1e-08,
+          "mip_membership": false
+        },
+        {
+          "feastol": 1e-07,
+          "mip_membership": false
+        },
+        {
+          "feastol": 1e-06,
+          "mip_membership": true
+        },
+        {
+          "feastol": 1e-05,
+          "mip_membership": true
+        }
+      ]
+    },
+    {
+      "instance": 26,
+      "model": "learned_8765",
+      "checks": [
+        {
+          "feastol": 1e-08,
+          "mip_membership": false
+        },
+        {
+          "feastol": 1e-07,
+          "mip_membership": false
+        },
+        {
+          "feastol": 1e-06,
+          "mip_membership": true
+        },
+        {
+          "feastol": 1e-05,
+          "mip_membership": true
+        }
+      ]
+    }
+  ]
+}

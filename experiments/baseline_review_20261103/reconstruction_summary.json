@@ -1,0 +1,66 @@
+[
+  {
+    "file": "ga_results_50_aligned_strict_500.json",
+    "samples": 500,
+    "assumed_seed": 99999,
+    "max_distance_reconstruction_error_km": 5.254734219306556e-05,
+    "distance_alignment_within_0_001km": true,
+    "hard_valid_reconstructed": 500,
+    "reconstructed_unfulfilled_total": 0,
+    "saved_unfulfilled_total": 0.0,
+    "limitations": [
+      "sample regenerated, original raw sample hashes absent",
+      "synthetic rejection actions moved to end; original rejected identities unavailable",
+      "depot endpoints inferred from stored route lists; original full action trace absent",
+      "not a certificate of original full decoder trace"
+    ]
+  },
+  {
+    "file": "sa_results_50_aligned_strict_500.json",
+    "samples": 500,
+    "assumed_seed": 99999,
+    "max_distance_reconstruction_error_km": 5.563315937706648e-05,
+    "distance_alignment_within_0_001km": true,
+    "hard_valid_reconstructed": 500,
+    "reconstructed_unfulfilled_total": 27,
+    "saved_unfulfilled_total": 27.0,
+    "limitations": [
+      "sample regenerated, original raw sample hashes absent",
+      "synthetic rejection actions moved to end; original rejected identities unavailable",
+      "depot endpoints inferred from stored route lists; original full action trace absent",
+      "not a certificate of original full decoder trace"
+    ]
+  },
+  {
+    "file": "ga_results_100_aligned_strict_500.json",
+    "samples": 500,
+    "assumed_seed": 99999,
+    "max_distance_reconstruction_error_km": 0.00012381968576846702,
+    "distance_alignment_within_0_001km": true,
+    "hard_valid_reconstructed": 500,
+    "reconstructed_unfulfilled_total": 0,
+    "saved_unfulfilled_total": 0.0,
+    "limitations": [
+      "sample regenerated, original raw sample hashes absent",
+      "synthetic rejection actions moved to end; original rejected identities unavailable",
+      "depot endpoints inferred from stored route lists; original full action trace absent",
+      "not a certificate of original full decoder trace"
+    ]
+  },
+  {
+    "file": "sa_results_200_aligned_strict_500.json",
+    "samples": 500,
+    "assumed_seed": 99999,
+    "max_distance_reconstruction_error_km": 0.0001959245309990365,
+    "distance_alignment_within_0_001km": true,
+    "hard_valid_reconstructed": 500,
+    "reconstructed_unfulfilled_total": 23,
+    "saved_unfulfilled_total": 23.0,
+    "limitations": [
+      "sample regenerated, original raw sample hashes absent",
+      "synthetic rejection actions moved to end; original rejected identities unavailable",
+      "depot endpoints inferred from stored route lists; original full action trace absent",
+      "not a certificate of original full decoder trace"
+    ]
+  }
+]

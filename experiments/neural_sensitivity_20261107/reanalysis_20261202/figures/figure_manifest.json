@@ -1,0 +1,42 @@
+{
+  "01_construction_and_improvement": {
+    "description": "三条管线的总服务率随派遣预算和乘客生成概率变化，区间按32个场景配对重采样。",
+    "files": [
+      "figures/01_construction_and_improvement.png",
+      "figures/01_construction_and_improvement.pdf",
+      "figures/01_construction_and_improvement.svg"
+    ],
+    "n_scenarios": 32,
+    "estimator": "fixed-model means within scenario, then scenario aggregation",
+    "intervals": "95% paired-scenario percentile bootstrap; 100000 draws",
+    "line_meaning": "straight segments connecting evaluated parameter settings",
+    "smoothing": "none"
+  },
+  "02_dispatch_and_cap_hit": {
+    "description": "预算增加时允许派遣与实际派遣的关系，以及各档方案触顶率。两行各自使用统一纵轴。",
+    "files": [
+      "figures/02_dispatch_and_cap_hit.png",
+      "figures/02_dispatch_and_cap_hit.pdf",
+      "figures/02_dispatch_and_cap_hit.svg"
+    ],
+    "n_scenarios": 32,
+    "estimator": "fixed-model means within scenario, then scenario aggregation",
+    "intervals": "95% paired-scenario percentile bootstrap; 100000 draws",
+    "line_meaning": "straight segments connecting evaluated parameter settings",
+    "smoothing": "none"
+  },
+  "03_paired_effects": {
+    "description": "三个参数变化的配对总服务率差，展示各管线95%区间及神经组合三项比较的Bonferroni区间。",
+    "files": [
+      "figures/03_paired_effects.png",
+      "figures/03_paired_effects.pdf",
+      "figures/03_paired_effects.svg"
+    ],
+    "n_scenarios": 32,
+    "estimator": "fixed-model means within scenario, then scenario aggregation",
+    "intervals": "95% paired-scenario percentile bootstrap; 100000 draws",
+    "line_meaning": "straight segments connecting evaluated parameter settings",
+    "smoothing": "none",
+    "primary_interval": "Bonferroni 98.333% marginal percentile intervals for three follow-up neural-hybrid contrasts; approximate family coverage"
+  }
+}

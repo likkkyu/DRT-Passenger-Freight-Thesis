@@ -1,0 +1,457 @@
+{
+  "scope": "CPU pilot; development instances; no population inference or final paper ranking",
+  "status": "completed",
+  "scenario_sha256": "c24dc68a205650982a25d40b231bb08434d03d39c492052d6a52e4ba04f95645",
+  "cost_version": 4,
+  "guard_version": 1,
+  "search_seeds": [
+    1234,
+    4321
+  ],
+  "evaluations_per_run": 100,
+  "run_timeout_seconds": 90,
+  "total_timeout_seconds": 600,
+  "model_cost_replay": [
+    {
+      "model": "learned_1234",
+      "samples": 2,
+      "reported_unit_profile_objective_mean": 2858.5396728515625,
+      "canonical_objective_mean": 2303.4605712890625,
+      "canonical_objectives": [
+        2878.47265625,
+        1728.448486328125
+      ],
+      "raw_costs": [
+        3114.739013671875,
+        1962.34033203125
+      ],
+      "unit_profile_reproduction_error": 0.0,
+      "canonical_vs_reported_difference": 555.0791015625,
+      "raw_cost_mean_error": 0.0
+    },
+    {
+      "model": "service_first_1234",
+      "samples": 2,
+      "reported_unit_profile_objective_mean": 2906.28125,
+      "canonical_objective_mean": 2304.0106201171875,
+      "canonical_objectives": [
+        2878.673828125,
+        1729.347412109375
+      ],
+      "raw_costs": [
+        3117.286376953125,
+        1996.756591796875
+      ],
+      "unit_profile_reproduction_error": 0.0,
+      "canonical_vs_reported_difference": 602.2706298828125,
+      "raw_cost_mean_error": 0.0
+    },
+    {
+      "model": "learned_4321",
+      "samples": 2,
+      "reported_unit_profile_objective_mean": 3539.372802734375,
+      "canonical_objective_mean": 2880.41357421875,
+      "canonical_objectives": [
+        1732.229736328125,
+        4028.597412109375
+      ],
+      "raw_costs": [
+        2045.6519775390625,
+        4260.53662109375
+      ],
+      "unit_profile_reproduction_error": 0.0,
+      "canonical_vs_reported_difference": 658.959228515625,
+      "raw_cost_mean_error": 0.0
+    },
+    {
+      "model": "service_first_4321",
+      "samples": 2,
+      "reported_unit_profile_objective_mean": 2347.4197998046875,
+      "canonical_objective_mean": 1728.8502197265625,
+      "canonical_objectives": [
+        1153.819580078125,
+        2303.880859375
+      ],
+      "raw_costs": [
+        1411.08056640625,
+        2562.202392578125
+      ],
+      "unit_profile_reproduction_error": 0.0,
+      "canonical_vs_reported_difference": 618.569580078125,
+      "raw_cost_mean_error": 0.0
+    },
+    {
+      "model": "learned_8765",
+      "samples": 2,
+      "reported_unit_profile_objective_mean": 2865.6776123046875,
+      "canonical_objective_mean": 2303.7125854492188,
+      "canonical_objectives": [
+        1729.0882568359375,
+        2878.3369140625
+      ],
+      "raw_costs": [
+        1973.732666015625,
+        3101.301513671875
+      ],
+      "unit_profile_reproduction_error": 0.0,
+      "canonical_vs_reported_difference": 561.9650268554688,
+      "raw_cost_mean_error": 0.0
+    },
+    {
+      "model": "service_first_8765",
+      "samples": 2,
+      "reported_unit_profile_objective_mean": 2581.8292236328125,
+      "canonical_objective_mean": 2016.2551879882812,
+      "canonical_objectives": [
+        579.0487060546875,
+        3453.461669921875
+      ],
+      "raw_costs": [
+        826.1187133789062,
+        3680.698486328125
+      ],
+      "unit_profile_reproduction_error": 0.0,
+      "canonical_vs_reported_difference": 565.5740356445312,
+      "raw_cost_mean_error": 0.0
+    }
+  ],
+  "rows": [
+    {
+      "instance": 0,
+      "search_seed": 1234,
+      "method": "sa_fixed_objective",
+      "evaluations": 100,
+      "seconds": 15.317592666950077,
+      "objective": 8628.0205078125,
+      "raw_cost": 8825.8662109375,
+      "audit": {
+        "violations": [],
+        "completed": 35,
+        "rejected": 15,
+        "unfulfilled": 0,
+        "vehicles": 7,
+        "hard_valid": true
+      },
+      "initial_objective": 27025.400390625,
+      "unique_proposals": 80,
+      "unique_actions": 57,
+      "unique_objectives": 47,
+      "minimum_candidate_objective": 8628.0205078125,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      }
+    },
+    {
+      "instance": 0,
+      "search_seed": 1234,
+      "method": "sa_fixed_pax_lex",
+      "evaluations": 100,
+      "seconds": 15.160746125038713,
+      "objective": 8628.0283203125,
+      "raw_cost": 8826.6552734375,
+      "audit": {
+        "violations": [
+          {
+            "kind": "min_dispatch",
+            "step": 92,
+            "value": 3
+          }
+        ],
+        "completed": 35,
+        "rejected": 15,
+        "unfulfilled": 0,
+        "vehicles": 7,
+        "hard_valid": true
+      },
+      "initial_objective": 27025.400390625,
+      "unique_proposals": 83,
+      "unique_actions": 55,
+      "unique_objectives": 43,
+      "minimum_candidate_objective": 8628.0283203125,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      }
+    },
+    {
+      "instance": 0,
+      "search_seed": 1234,
+      "method": "ga_objective",
+      "evaluations": 100,
+      "seconds": 16.396514083025977,
+      "objective": 5753.9541015625,
+      "raw_cost": 6006.6064453125,
+      "audit": {
+        "violations": [
+          {
+            "kind": "min_dispatch",
+            "step": 100,
+            "value": 2
+          }
+        ],
+        "completed": 40,
+        "rejected": 10,
+        "unfulfilled": 0,
+        "vehicles": 9,
+        "hard_valid": true
+      },
+      "initial_objective": 16102.103515625,
+      "unique_proposals": 55,
+      "unique_actions": 49,
+      "unique_objectives": 48,
+      "minimum_candidate_objective": 5753.9541015625,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      }
+    },
+    {
+      "instance": 0,
+      "search_seed": 4321,
+      "method": "sa_fixed_objective",
+      "evaluations": 100,
+      "seconds": 14.142141457996331,
+      "objective": 9202.6025390625,
+      "raw_cost": 9379.6318359375,
+      "audit": {
+        "violations": [],
+        "completed": 34,
+        "rejected": 16,
+        "unfulfilled": 0,
+        "vehicles": 6,
+        "hard_valid": true
+      },
+      "initial_objective": 20126.271484375,
+      "unique_proposals": 92,
+      "unique_actions": 68,
+      "unique_objectives": 62,
+      "minimum_candidate_objective": 9202.6025390625,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      }
+    },
+    {
+      "instance": 0,
+      "search_seed": 4321,
+      "method": "sa_fixed_pax_lex",
+      "evaluations": 100,
+      "seconds": 14.628620875068009,
+      "objective": 9202.5849609375,
+      "raw_cost": 9377.9111328125,
+      "audit": {
+        "violations": [],
+        "completed": 34,
+        "rejected": 16,
+        "unfulfilled": 0,
+        "vehicles": 6,
+        "hard_valid": true
+      },
+      "initial_objective": 20126.271484375,
+      "unique_proposals": 93,
+      "unique_actions": 65,
+      "unique_objectives": 57,
+      "minimum_candidate_objective": 9202.5849609375,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      }
+    },
+    {
+      "instance": 0,
+      "search_seed": 4321,
+      "method": "ga_objective",
+      "evaluations": 100,
+      "seconds": 19.83335845801048,
+      "objective": 9777.943359375,
+      "raw_cost": 9974.376953125,
+      "audit": {
+        "violations": [
+          {
+            "kind": "min_dispatch",
+            "step": 92,
+            "value": 3
+          }
+        ],
+        "completed": 33,
+        "rejected": 17,
+        "unfulfilled": 0,
+        "vehicles": 7,
+        "hard_valid": true
+      },
+      "initial_objective": 14377.189453125,
+      "unique_proposals": 51,
+      "unique_actions": 47,
+      "unique_objectives": 47,
+      "minimum_candidate_objective": 9777.943359375,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      }
+    },
+    {
+      "instance": 1,
+      "search_seed": 1234,
+      "method": "sa_fixed_objective",
+      "evaluations": 100,
+      "seconds": 12.49581433297135,
+      "objective": 13227.115234375,
+      "raw_cost": 13367.9169921875,
+      "audit": {
+        "violations": [],
+        "completed": 27,
+        "rejected": 23,
+        "unfulfilled": 0,
+        "vehicles": 5,
+        "hard_valid": true
+      },
+      "initial_objective": 27025.384765625,
+      "unique_proposals": 85,
+      "unique_actions": 36,
+      "unique_objectives": 32,
+      "minimum_candidate_objective": 13227.115234375,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      }
+    },
+    {
+      "instance": 1,
+      "search_seed": 1234,
+      "method": "sa_fixed_pax_lex",
+      "evaluations": 100,
+      "seconds": 12.53096283308696,
+      "objective": 13227.115234375,
+      "raw_cost": 13367.9169921875,
+      "audit": {
+        "violations": [],
+        "completed": 27,
+        "rejected": 23,
+        "unfulfilled": 0,
+        "vehicles": 5,
+        "hard_valid": true
+      },
+      "initial_objective": 27025.384765625,
+      "unique_proposals": 85,
+      "unique_actions": 36,
+      "unique_objectives": 32,
+      "minimum_candidate_objective": 13227.115234375,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      }
+    },
+    {
+      "instance": 1,
+      "search_seed": 1234,
+      "method": "ga_objective",
+      "evaluations": 100,
+      "seconds": 12.373756167013198,
+      "objective": 12652.4990234375,
+      "raw_cost": 12819.396484375,
+      "audit": {
+        "violations": [
+          {
+            "kind": "min_dispatch",
+            "step": 85,
+            "value": 3
+          }
+        ],
+        "completed": 28,
+        "rejected": 22,
+        "unfulfilled": 0,
+        "vehicles": 6,
+        "hard_valid": true
+      },
+      "initial_objective": 27025.384765625,
+      "unique_proposals": 54,
+      "unique_actions": 39,
+      "unique_objectives": 34,
+      "minimum_candidate_objective": 12652.4990234375,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      }
+    },
+    {
+      "instance": 1,
+      "search_seed": 4321,
+      "method": "sa_fixed_objective",
+      "evaluations": 100,
+      "seconds": 10.49710774992127,
+      "objective": 15527.12109375,
+      "raw_cost": 15668.2724609375,
+      "audit": {
+        "violations": [],
+        "completed": 23,
+        "rejected": 27,
+        "unfulfilled": 0,
+        "vehicles": 5,
+        "hard_valid": true
+      },
+      "initial_objective": 24725.794921875,
+      "unique_proposals": 92,
+      "unique_actions": 38,
+      "unique_objectives": 27,
+      "minimum_candidate_objective": 15527.12109375,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      }
+    },
+    {
+      "instance": 1,
+      "search_seed": 4321,
+      "method": "sa_fixed_pax_lex",
+      "evaluations": 100,
+      "seconds": 10.532154124928638,
+      "objective": 15527.12109375,
+      "raw_cost": 15668.2724609375,
+      "audit": {
+        "violations": [],
+        "completed": 23,
+        "rejected": 27,
+        "unfulfilled": 0,
+        "vehicles": 5,
+        "hard_valid": true
+      },
+      "initial_objective": 24725.794921875,
+      "unique_proposals": 92,
+      "unique_actions": 38,
+      "unique_objectives": 27,
+      "minimum_candidate_objective": 15527.12109375,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      }
+    },
+    {
+      "instance": 1,
+      "search_seed": 4321,
+      "method": "ga_objective",
+      "evaluations": 100,
+      "seconds": 13.406297166948207,
+      "objective": 9203.595703125,
+      "raw_cost": 9416.0439453125,
+      "audit": {
+        "violations": [],
+        "completed": 34,
+        "rejected": 16,
+        "unfulfilled": 0,
+        "vehicles": 7,
+        "hard_valid": true
+      },
+      "initial_objective": 16677.080078125,
+      "unique_proposals": 63,
+      "unique_actions": 53,
+      "unique_objectives": 53,
+      "minimum_candidate_objective": 9203.595703125,
+      "guard_stats": {
+        "recoveries": 0,
+        "failed_recoveries": 0
+      }
+    }
+  ],
+  "elapsed_seconds": 168.03693008294795
+}

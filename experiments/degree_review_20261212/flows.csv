@@ -1,0 +1,5 @@
+from,to,pax,count,before,gained,lost,after,net
+locked,insertion,0.0,314,121,70,14,177,56
+locked,insertion,1.0,486,169,97,20,246,77
+insertion,resequence,0.0,314,177,17,12,182,5
+insertion,resequence,1.0,486,246,29,10,265,19

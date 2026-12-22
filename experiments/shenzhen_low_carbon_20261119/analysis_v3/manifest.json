@@ -1,0 +1,24 @@
+{
+  "files": {
+    "RESULTS.md": "0cb591ed36f8fa09438ae6baf19b7bcc33ddd008cd2c620673adfa6204b3ec40",
+    "algorithm_energy_service.csv": "96b6a065abed3f12e56b412faf6176e5686cb326ce359e78b91023a0a4f7dcb8",
+    "analysis.json": "67e797f933ae9596c5fe41d615046617dc46302cf19f50a6dd0eed67d1c5a041",
+    "figures/fig_algorithm_energy_service_v1.pdf": "632ef5b9de591abd5154be4de789a9b03db4e676579e5e1d206b5c354dbd61b0",
+    "figures/fig_algorithm_energy_service_v1.png": "d5be8905f06e1671cbfedee40f827b3b6574e68ffb85c7f77ac189f08241c4b3",
+    "figures/fig_algorithm_energy_service_v1.svg": "8260573f0866e2846a035879fbaaa2c9cb40d2fbef5bbdb4c9a0d4d73aeb3d1e",
+    "figures/fig_low_carbon_counterfactual_v1.pdf": "a74c81b00b4374f51e22b9794fe2e9cb2dee291c40c90227c388d934d1e8b05a",
+    "figures/fig_low_carbon_counterfactual_v1.png": "2850b9c0d52b1b3334e6bdb9655b1b2798db8011c5edf975284b5979e0a5e22d",
+    "figures/fig_low_carbon_counterfactual_v1.svg": "d84b794a796e519667f06f0de870eea735cb84b037b2b5f282b70ae52e692e78",
+    "figures/fig_low_carbon_sensitivity_v1.pdf": "706354a4bc8bcfe62e8d092218a3c09e182e5acad75b8bfac0663aafff802417",
+    "figures/fig_low_carbon_sensitivity_v1.png": "106ad2ee902ac3403fadac1784a71fc07b0258628c18175977419aed15519a00",
+    "figures/fig_low_carbon_sensitivity_v1.svg": "71826394d37b5d4a2d844d6615a586516d110eb6fde42c71c02d8a81db21e7d2",
+    "instance_metrics.csv": "0dd035fc3c24e7616ff1e18c9bb6da0b43ef3dafe37a291573849a50a1e6f1e7",
+    "sensitivity_fixed_route.csv": "33c7a4db79f96bdb7c1b54ee917678b3efa16e81c926492bfe9e3741d2b7132a",
+    "summary_bootstrap.csv": "a8659d167954e0cabe65ae7d7660eaa92ebf831991bb005fe7ca6ca2bd3d70a6"
+  },
+  "alt_text": {
+    "fig_low_carbon_counterfactual_v1": "Three panels compare separated passenger and freight operations with shared operations in mean VKT, traction electricity and CO2, service rate, and dispatches across 128 Shenzhen road scenarios.",
+    "fig_low_carbon_sensitivity_v1": "Heatmap of mean avoided operational CO2 under five cargo-van energy intensities and four official electricity emission factors.",
+    "fig_algorithm_energy_service_v1": "Scatter plot with bootstrap confidence intervals showing service-rate and electricity-use trade-offs for four construction and LNS methods."
+  }
+}
