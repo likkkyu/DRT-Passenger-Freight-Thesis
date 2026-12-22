@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "source": "threshold_confirmation_v1",
+  "rows": 256,
+  "plans": 512,
+  "routes": 3395,
+  "mid_arc_cuts": 47178,
+  "maximum_start_error": 5.684341886080802e-14,
+  "maximum_return_error": 5.684341886080802e-14,
+  "semantics": "At each cut the next destination and its arrival are frozen; only the later suffix remains flexible."
+}

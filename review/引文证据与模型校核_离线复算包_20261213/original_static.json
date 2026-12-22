@@ -1,0 +1,29 @@
+{
+  "permutations": 40320,
+  "feasible": 1992,
+  "depart": "10:00",
+  "return_time": "11:00",
+  "next_available": "11:05",
+  "route": [
+    1,
+    5,
+    2,
+    6,
+    3,
+    7,
+    4,
+    8
+  ],
+  "cost": {
+    "objective": 0.36066531575205335,
+    "raw_cost": 22.70396,
+    "energy": 2.70396,
+    "distance": 14.999999999999998,
+    "passenger_delay_cost": 0.0,
+    "cargo_delay_cost": 0.0,
+    "vehicle_cost": 20.0,
+    "reject_penalty": 0.0,
+    "completed": 4,
+    "vehicles": 1
+  }
+}

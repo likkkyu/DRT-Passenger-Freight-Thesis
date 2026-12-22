@@ -1,0 +1,14 @@
+{
+  "thesis_research_20261107/dynamic_local_exact_coverage_v1/cases.pt": "2a9fd9b7c86bce5b450b6ccfe3fc43c60beae07dd9e2cc3123c54fa9bb0c0493",
+  "thesis_research_20261107/dynamic_local_exact_coverage_v1/local_rows.jsonl": "40b272f3a3591cc6e24945c583df951b9a00c7fb0f70d1e55067d0451e598ba0",
+  "thesis_research_20261107/dynamic_local_exact_coverage_v1/trajectories.jsonl": "81a567973c16df31af3a9ffdd40d53b16dd48f8ed7760e2786acf4b65675e04d",
+  "thesis_research_20261107/dynamic_local_exact_coverage_v1/protocol.json": "15ee2fa08a81b033911ed9f8372f625f63f1136506126d148f44d8166a4af7ad",
+  "thesis_research_20261107/dynamic_local_exact_primary_20261204.json": "f9b192556e3c2716473553cb8cca0b8b3867693f6522b134d01d9bf662ec3615",
+  "thesis_research_20261107/dynamic_local_exact_coverage_v1/summary.json": "bf83493144e025fdfa4b67e229a5498c7163cea5cbea8c0be742dcff76e277cf",
+  "thesis_research_20261107/dynamic_suffix.py": "e0267da7978e7c2a157bb397859e3e2a6953a034546e31d2b1e117ace54e95c0",
+  "thesis_research_20261107/dynamic_travel.py": "06c28ddac3b80c9846438b2a83966b3b982310e6ebe2da088ed5b865a4e00a87",
+  "thesis_research_20261107/threshold_model.py": "8472c9275365659194108e4fc0fba74a5787edb33e8791a18df0008cc7c5cb5b",
+  "thesis_research_20261107/paired_fleet_study.py": "da2a6a207477a15a4a27e430b5a7e3ed6ba14ff4d7d2b7cd4a35e069ff613664",
+  "thesis_research_20261107/verify_dynamic_local_exact_coverage.py": "5e7ae7711779b21a8df7fe6fd218a89711726682c8fd58e0db81da25d5b2712a",
+  "thesis_research_20261107/verify_paired_fleet.py": "08a338ef663c57862e94f32512007a331307c5580861596908a5c7d797932761"
+}

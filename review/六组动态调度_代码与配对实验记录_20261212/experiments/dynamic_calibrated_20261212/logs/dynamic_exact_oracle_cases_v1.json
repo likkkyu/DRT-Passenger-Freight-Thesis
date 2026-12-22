@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "cases": 3,
+  "exact_options": 36,
+  "bounded_options": 2,
+  "best_exact": {
+    "new_vehicle": 0,
+    "vehicle_a_orders": [
+      8,
+      9
+    ],
+    "vehicle_b_orders": [
+      4
+    ],
+    "vehicle_a_suffix": [
+      8,
+      9,
+      18,
+      17
+    ],
+    "vehicle_b_suffix": [
+      4,
+      13
+    ]
+  },
+  "bounded_subset_of_exact": true,
+  "onboard_original_vehicle": true,
+  "max_total_nodes": 6
+}

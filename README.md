@@ -33,3 +33,20 @@
 - 历史 Word 和幻灯片提取正文并按内容去重，保留旧稿用于追溯。图片、公式布局、批注、引文域和讲者备注不保证可从文本恢复。当前两份 Word 是审阅副本，编辑仍以原作者保留的文件为准。
 - 收录研究代码、分章结果与核验数据。排除原始出租车轨迹、私人配置、运维连接、原始日志、完整训练缓存、无关项目和原仓库历史。部分路径及身份字段已处理，旧目录内的校验表可能指向未公开文件。部分实验依赖外部数据、求解器许可或原计算环境，未做端到端重跑。
 - [环境配置](environment.yml) · [项目结构](ARCHITECTURE.md) · [上游代码许可](LICENSE)。文稿尚未定稿，引用前请核实正式版本。
+
+## 模型与文件校验
+
+以下为静态模型与开发样本。100 和 200 单的 model_best_service 为复评参照，model_best 为候选。25 和 50 单按冻结输入清单定位。
+
+- [artifacts/cloud_audit_20261029/n50_short_train_candidate_v3_rw0_cleanrepair_plus8_lr1e5/pomo_n50_optimized/model_best_service.pt](artifacts/cloud_audit_20261029/n50_short_train_candidate_v3_rw0_cleanrepair_plus8_lr1e5/pomo_n50_optimized/model_best_service.pt)
+- [experiments/thesis_pair_20261221/n100_samples.pt](experiments/thesis_pair_20261221/n100_samples.pt)
+- [experiments/thesis_pair_20261221/n200_samples.pt](experiments/thesis_pair_20261221/n200_samples.pt)
+- [outputs_cloud/n25_sr_s1_warmup0_20260724_201223/pomo_n25_optimized/model_best_service.pt](outputs_cloud/n25_sr_s1_warmup0_20260724_201223/pomo_n25_optimized/model_best_service.pt)
+- [outputs_cmp/n100_ours_rw1_fixed/pomo_n100_optimized/model_best.pt](outputs_cmp/n100_ours_rw1_fixed/pomo_n100_optimized/model_best.pt)
+- [outputs_cmp/n100_ours_rw1_fixed/pomo_n100_optimized/model_best_service.pt](outputs_cmp/n100_ours_rw1_fixed/pomo_n100_optimized/model_best_service.pt)
+- [outputs_n200_phaseC_rw1_e10/pomo_n200_optimized/model_best.pt](outputs_n200_phaseC_rw1_e10/pomo_n200_optimized/model_best.pt)
+- [outputs_n200_phaseC_rw1_e10/pomo_n200_optimized/model_best_service.pt](outputs_n200_phaseC_rw1_e10/pomo_n200_optimized/model_best_service.pt)
+
+[全部文件 SHA-256](SHA256SUMS) 覆盖主分支本次导出的全部文件，清单自身除外。在仓库根目录执行 `shasum -a 256 -c SHA256SUMS`。校验一致仅说明文件内容与本次发布吻合。
+
+[17 份离线实验复核包的补充文件和来源校验值](review/README.md)按原包分组，便于回查第三至六章。

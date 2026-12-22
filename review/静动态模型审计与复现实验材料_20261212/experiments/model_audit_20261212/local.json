@@ -1,0 +1,654 @@
+{
+  "status": "verified",
+  "hashes_verified": true,
+  "archived_sources_verified": true,
+  "current_workspace_matches_run_sources": false,
+  "primary_only": {
+    "denominator": 71,
+    "d1": 57,
+    "d2": 67,
+    "witnesses": [
+      {
+        "instance": 0,
+        "snapshot": 140,
+        "new_order": 29,
+        "time": 54.24095595372994,
+        "vehicle": 4,
+        "state": {
+          "node": 48,
+          "ready_time": 92.91250991821289,
+          "trip_departure": 24.240684006118798,
+          "passenger_load": 0.06666667014360428,
+          "cargo_load": 0.0,
+          "onboard": [
+            {
+              "order": 48,
+              "pickup_finish": 92.91250991821289
+            }
+          ],
+          "completed": [
+            17
+          ],
+          "required": [
+            9,
+            17,
+            26,
+            48
+          ],
+          "primary_flexible": [
+            26,
+            76,
+            98,
+            9,
+            59
+          ],
+          "alternatives": [
+            [
+              26,
+              98,
+              76,
+              9,
+              59
+            ]
+          ]
+        },
+        "suffix": [
+          26,
+          29,
+          98,
+          76,
+          79,
+          9,
+          59
+        ]
+      },
+      {
+        "instance": 0,
+        "snapshot": 145,
+        "new_order": 38,
+        "time": 57.07878528971442,
+        "vehicle": 4,
+        "state": {
+          "node": 48,
+          "ready_time": 92.91250991821289,
+          "trip_departure": 24.240684006118798,
+          "passenger_load": 0.06666667014360428,
+          "cargo_load": 0.0,
+          "onboard": [
+            {
+              "order": 48,
+              "pickup_finish": 92.91250991821289
+            }
+          ],
+          "completed": [
+            17
+          ],
+          "required": [
+            9,
+            17,
+            26,
+            48
+          ],
+          "primary_flexible": [
+            26,
+            76,
+            98,
+            9,
+            59
+          ],
+          "alternatives": [
+            [
+              26,
+              98,
+              76,
+              9,
+              59
+            ]
+          ]
+        },
+        "suffix": [
+          26,
+          38,
+          98,
+          76,
+          88,
+          9,
+          59
+        ]
+      },
+      {
+        "instance": 0,
+        "snapshot": 148,
+        "new_order": 5,
+        "time": 57.58498214078976,
+        "vehicle": 4,
+        "state": {
+          "node": 48,
+          "ready_time": 92.91250991821289,
+          "trip_departure": 24.240684006118798,
+          "passenger_load": 0.06666667014360428,
+          "cargo_load": 0.0,
+          "onboard": [
+            {
+              "order": 48,
+              "pickup_finish": 92.91250991821289
+            }
+          ],
+          "completed": [
+            17
+          ],
+          "required": [
+            9,
+            17,
+            26,
+            48
+          ],
+          "primary_flexible": [
+            26,
+            76,
+            98,
+            9,
+            59
+          ],
+          "alternatives": [
+            [
+              26,
+              98,
+              76,
+              9,
+              59
+            ]
+          ]
+        },
+        "suffix": [
+          26,
+          5,
+          98,
+          76,
+          55,
+          9,
+          59
+        ]
+      },
+      {
+        "instance": 1,
+        "snapshot": 430,
+        "new_order": 44,
+        "time": 188.37131205999026,
+        "vehicle": 2,
+        "state": {
+          "node": 16,
+          "ready_time": 192.2052112505824,
+          "trip_departure": 163.74957423162044,
+          "passenger_load": 0.13333334028720856,
+          "cargo_load": 0.15000000596046448,
+          "onboard": [
+            {
+              "order": 7,
+              "pickup_finish": 177.51142264140535
+            },
+            {
+              "order": 16,
+              "pickup_finish": 192.2052112505824
+            }
+          ],
+          "completed": [],
+          "required": [
+            7,
+            13,
+            14,
+            16
+          ],
+          "primary_flexible": [
+            14,
+            57,
+            66,
+            64,
+            13,
+            63
+          ],
+          "alternatives": [
+            [
+              14,
+              66,
+              57,
+              64,
+              13,
+              63
+            ],
+            [
+              66,
+              57,
+              14,
+              64,
+              13,
+              63
+            ],
+            [
+              57,
+              14,
+              66,
+              64,
+              13,
+              63
+            ]
+          ]
+        },
+        "suffix": [
+          14,
+          57,
+          66,
+          44,
+          13,
+          94,
+          63,
+          64
+        ]
+      },
+      {
+        "instance": 2,
+        "snapshot": 460,
+        "new_order": 11,
+        "time": 45.65759097189746,
+        "vehicle": 3,
+        "state": {
+          "node": 5,
+          "ready_time": 57.40430082239149,
+          "trip_departure": 7.203430669462563,
+          "passenger_load": 0.06666667014360428,
+          "cargo_load": 0.0,
+          "onboard": [
+            {
+              "order": 5,
+              "pickup_finish": 57.40430082239149
+            }
+          ],
+          "completed": [
+            10
+          ],
+          "required": [
+            5,
+            10,
+            23,
+            43
+          ],
+          "primary_flexible": [
+            43,
+            23,
+            93,
+            55,
+            73
+          ],
+          "alternatives": [
+            [
+              23,
+              43,
+              93,
+              55,
+              73
+            ],
+            [
+              43,
+              93,
+              23,
+              55,
+              73
+            ],
+            [
+              55,
+              23,
+              43,
+              93,
+              73
+            ]
+          ]
+        },
+        "suffix": [
+          43,
+          93,
+          55,
+          11,
+          23,
+          61,
+          73
+        ]
+      },
+      {
+        "instance": 2,
+        "snapshot": 473,
+        "new_order": 30,
+        "time": 92.0787370653548,
+        "vehicle": 3,
+        "state": {
+          "node": 93,
+          "ready_time": 99.25461261077564,
+          "trip_departure": 7.203430669462563,
+          "passenger_load": 0.13333334028720856,
+          "cargo_load": 0.0,
+          "onboard": [
+            {
+              "order": 41,
+              "pickup_finish": 89.75141789145715
+            }
+          ],
+          "completed": [
+            5,
+            10,
+            43
+          ],
+          "required": [
+            5,
+            10,
+            12,
+            23,
+            41,
+            43
+          ],
+          "primary_flexible": [
+            91,
+            23,
+            12,
+            62,
+            73
+          ],
+          "alternatives": [
+            [
+              91,
+              12,
+              23,
+              62,
+              73
+            ],
+            [
+              91,
+              23,
+              73,
+              12,
+              62
+            ]
+          ]
+        },
+        "suffix": [
+          91,
+          12,
+          23,
+          30,
+          62,
+          80,
+          73
+        ]
+      },
+      {
+        "instance": 3,
+        "snapshot": 152,
+        "new_order": 50,
+        "time": 48.08959670289305,
+        "vehicle": 3,
+        "state": {
+          "node": 87,
+          "ready_time": 51.37663989392147,
+          "trip_departure": 14.27101111774509,
+          "passenger_load": 0.0,
+          "cargo_load": 0.10000000149011612,
+          "onboard": [
+            {
+              "order": 42,
+              "pickup_finish": 26.409771333358247
+            }
+          ],
+          "completed": [
+            37
+          ],
+          "required": [
+            24,
+            37,
+            42,
+            43
+          ],
+          "primary_flexible": [
+            43,
+            92,
+            93,
+            24,
+            74
+          ],
+          "alternatives": [
+            [
+              43,
+              93,
+              92,
+              24,
+              74
+            ]
+          ]
+        },
+        "suffix": [
+          43,
+          93,
+          50,
+          100,
+          92,
+          24,
+          74
+        ]
+      },
+      {
+        "instance": 4,
+        "snapshot": 131,
+        "new_order": 18,
+        "time": 56.72181984610222,
+        "vehicle": 3,
+        "state": {
+          "node": 1,
+          "ready_time": 72.54214895725042,
+          "trip_departure": 8.212011809215795,
+          "passenger_load": 0.0,
+          "cargo_load": 0.15000000596046448,
+          "onboard": [
+            {
+              "order": 1,
+              "pickup_finish": 72.54214895725042
+            }
+          ],
+          "completed": [
+            4,
+            49
+          ],
+          "required": [
+            1,
+            4,
+            43,
+            49
+          ],
+          "primary_flexible": [
+            51,
+            43,
+            93
+          ],
+          "alternatives": [
+            [
+              43,
+              51,
+              93
+            ],
+            [
+              43,
+              93,
+              51
+            ]
+          ]
+        },
+        "suffix": [
+          43,
+          51,
+          18,
+          93,
+          68
+        ]
+      },
+      {
+        "instance": 6,
+        "snapshot": 414,
+        "new_order": 46,
+        "time": 48.10996001782486,
+        "vehicle": 2,
+        "state": {
+          "node": 91,
+          "ready_time": 48.67188262939453,
+          "trip_departure": 0.0,
+          "passenger_load": 0.0,
+          "cargo_load": 0.0,
+          "onboard": [],
+          "completed": [
+            41
+          ],
+          "required": [
+            39,
+            41,
+            44,
+            45
+          ],
+          "primary_flexible": [
+            39,
+            89,
+            44,
+            45,
+            95,
+            94
+          ],
+          "alternatives": [
+            [
+              39,
+              89,
+              44,
+              45,
+              94,
+              95
+            ],
+            [
+              44,
+              94,
+              39,
+              89,
+              45,
+              95
+            ],
+            [
+              44,
+              39,
+              94,
+              89,
+              45,
+              95
+            ]
+          ]
+        },
+        "suffix": [
+          46,
+          44,
+          39,
+          96,
+          89,
+          45,
+          95,
+          94
+        ]
+      },
+      {
+        "instance": 7,
+        "snapshot": 172,
+        "new_order": 44,
+        "time": 44.69722140570575,
+        "vehicle": 3,
+        "state": {
+          "node": 30,
+          "ready_time": 49.45873565576129,
+          "trip_departure": 3.633923569793751,
+          "passenger_load": 0.06666667014360428,
+          "cargo_load": 0.0,
+          "onboard": [
+            {
+              "order": 30,
+              "pickup_finish": 49.45873565576129
+            }
+          ],
+          "completed": [
+            24
+          ],
+          "required": [
+            7,
+            24,
+            30,
+            47
+          ],
+          "primary_flexible": [
+            7,
+            80,
+            57,
+            47,
+            97
+          ],
+          "alternatives": [
+            [
+              80,
+              7,
+              47,
+              57,
+              97
+            ],
+            [
+              7,
+              80,
+              47,
+              57,
+              97
+            ],
+            [
+              80,
+              7,
+              57,
+              47,
+              97
+            ]
+          ]
+        },
+        "suffix": [
+          80,
+          7,
+          44,
+          57,
+          47,
+          94,
+          97
+        ]
+      }
+    ]
+  },
+  "trajectories_reaudited": 8,
+  "local_projections_exactly_replayed": 5997,
+  "prior_trip_ledger_projections_normalized": 11,
+  "raw_projection_results": {
+    "total": 5997,
+    "exact_feasible": 74,
+    "d1_covered": 65,
+    "d2_covered": 68,
+    "d1_coverage": 0.8783783783783784,
+    "d2_coverage": 0.918918918918919
+  },
+  "exact_structural_state_sensitivity": {
+    "unique_projections": 1123,
+    "unique_exact_feasible": 71,
+    "d1_covered": 65,
+    "d2_covered": 68,
+    "d1_coverage": 0.9154929577464789,
+    "d2_coverage": 0.9577464788732394,
+    "d2_incremental": 3,
+    "d2_missed": 3
+  },
+  "nesting_verified": {
+    "d1_subset_exact": true,
+    "d2_subset_exact": true,
+    "d1_feasible_implies_d2_feasible": true,
+    "d2_best_return_no_worse_than_d1": true
+  }
+}

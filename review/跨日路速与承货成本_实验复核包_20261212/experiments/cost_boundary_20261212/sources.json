@@ -1,0 +1,159 @@
+[
+  {
+    "id": 1045,
+    "key": "8TK7AS9P",
+    "itemData": {
+      "id": "1045",
+      "type": "report",
+      "language": "en",
+      "publisher": "World Bank",
+      "publisher-place": "Washington, DC",
+      "title": "Electrification of Public Transport: A Case Study of the Shenzhen Bus Group",
+      "URL": "https://documents1.worldbank.org/curated/en/708531625052490238/pdf/Electrification-of-Public-Transport-A-Case-Study-of-the-Shenzhen-Bus-Group.pdf",
+      "author": [
+        {
+          "literal": "World Bank"
+        }
+      ],
+      "accessed": {
+        "date-parts": [
+          [
+            "2026",
+            12,
+            12
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            "2021"
+          ]
+        ]
+      }
+    },
+    "bib": "[32] WORLD BANK. Electrification of Public Transport: A Case Study of the Shenzhen Bus Group[R/OL]. Washington, DC: World Bank, 2021[2026-12-12]. https://documents1.worldbank.org/curated/en/708531625052490238/pdf/Electrification-of-Public-Transport-A-Case-Study-of-the-Shenzhen-Bus-Group.pdf."
+  },
+  {
+    "id": 1046,
+    "key": "PN8EUE4P",
+    "itemData": {
+      "id": "1046",
+      "type": "webpage",
+      "container-title": "济宁市交通运输局",
+      "language": "zh-CN",
+      "title": "县区动态 | 邹城市着力提升巩固“快递进村”工作成果",
+      "URL": "https://jnjt.jining.gov.cn/art/2024/9/3/art_6297_2706072.html",
+      "author": [
+        {
+          "literal": "济宁市交通运输局"
+        }
+      ],
+      "accessed": {
+        "date-parts": [
+          [
+            "2026",
+            12,
+            12
+          ]
+        ]
+      },
+      "issued": {
+        "date-parts": [
+          [
+            "2024",
+            9,
+            3
+          ]
+        ]
+      }
+    },
+    "bib": "[33] 济宁市交通运输局. 县区动态 | 邹城市着力提升巩固“快递进村”工作成果[EB/OL]. (2024-09-03)[2026-12-12]. https://jnjt.jining.gov.cn/art/2024/9/3/art_6297_2706072.html."
+  },
+  {
+    "id": 1047,
+    "key": "5INRHBUT",
+    "itemData": {
+      "id": "1047",
+      "type": "article-journal",
+      "container-title": "IEEE Transactions on Intelligent Transportation Systems",
+      "DOI": "10.1109/tits.2019.2935152",
+      "issue": "9",
+      "language": "en",
+      "page": "3848-3858",
+      "title": "T-GCN: A Temporal Graph Convolutional Network for Traffic Prediction",
+      "URL": "https://doi.org/10.1109/tits.2019.2935152",
+      "volume": "21",
+      "author": [
+        {
+          "family": "Zhao",
+          "given": "Ling"
+        },
+        {
+          "family": "Song",
+          "given": "Yujiao"
+        },
+        {
+          "family": "Zhang",
+          "given": "Chao"
+        },
+        {
+          "family": "Liu",
+          "given": "Yu"
+        },
+        {
+          "family": "Wang",
+          "given": "Pu"
+        },
+        {
+          "family": "Lin",
+          "given": "Tao"
+        },
+        {
+          "family": "Deng",
+          "given": "Min"
+        },
+        {
+          "family": "Li",
+          "given": "Haifeng"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            "2020",
+            9
+          ]
+        ]
+      }
+    },
+    "bib": "[34] ZHAO L, SONG Y, ZHANG C, 等. T-GCN: A Temporal Graph Convolutional Network for Traffic Prediction[J/OL]. IEEE Transactions on Intelligent Transportation Systems, 2020, 21(9): 3848-3858. DOI:10.1109/tits.2019.2935152."
+  },
+  {
+    "id": 1048,
+    "key": "89Q4RBDD",
+    "itemData": {
+      "id": "1048",
+      "type": "webpage",
+      "container-title": "GitHub",
+      "language": "en",
+      "title": "T-GCN: SZ-taxi (sz_speed.csv)",
+      "URL": "https://github.com/lehaifeng/T-GCN/blob/master/data/sz_speed.csv",
+      "author": [
+        {
+          "literal": "lehaifeng"
+        }
+      ],
+      "accessed": {
+        "date-parts": [
+          [
+            "2026",
+            12,
+            12
+          ]
+        ]
+      }
+    },
+    "bib": "[35] LEHAIFENG. T-GCN: SZ-taxi (sz_speed.csv)[EB/OL]. [2026-12-12]. https://github.com/lehaifeng/T-GCN/blob/master/data/sz_speed.csv."
+  }
+]

@@ -1,0 +1,1307 @@
+{
+  "status": "passed",
+  "scenario": "One legal four-order trip; order 5 releases mid-arc at minute 1.5.",
+  "event_order": "Operational completions, releases, decisions, then departures at equal timestamps.",
+  "locked": {
+    "audit": {
+      "events": 30,
+      "delivered": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rejected": [
+        5
+      ],
+      "vehicles": 1,
+      "passed": true
+    },
+    "events": [
+      {
+        "sequence": 0,
+        "time": 0.0,
+        "event": "release",
+        "order": 1
+      },
+      {
+        "sequence": 1,
+        "time": 0.0,
+        "event": "release",
+        "order": 2
+      },
+      {
+        "sequence": 2,
+        "time": 0.0,
+        "event": "release",
+        "order": 3
+      },
+      {
+        "sequence": 3,
+        "time": 0.0,
+        "event": "release",
+        "order": 4
+      },
+      {
+        "sequence": 4,
+        "time": 0.0,
+        "event": "accept",
+        "order": 1,
+        "vehicle": 0,
+        "trip": 0,
+        "initial": true
+      },
+      {
+        "sequence": 5,
+        "time": 0.0,
+        "event": "accept",
+        "order": 2,
+        "vehicle": 0,
+        "trip": 0,
+        "initial": true
+      },
+      {
+        "sequence": 6,
+        "time": 0.0,
+        "event": "accept",
+        "order": 3,
+        "vehicle": 0,
+        "trip": 0,
+        "initial": true
+      },
+      {
+        "sequence": 7,
+        "time": 0.0,
+        "event": "accept",
+        "order": 4,
+        "vehicle": 0,
+        "trip": 0,
+        "initial": true
+      },
+      {
+        "sequence": 8,
+        "time": 0.0,
+        "event": "trip_start",
+        "vehicle": 0,
+        "trip": 0
+      },
+      {
+        "sequence": 9,
+        "time": 0.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 0,
+        "target": 1,
+        "arrival": 1.0
+      },
+      {
+        "sequence": 10,
+        "time": 1.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 1,
+        "arrival": 1.0,
+        "start": 1.0,
+        "finish": 1.0
+      },
+      {
+        "sequence": 11,
+        "time": 1.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 1,
+        "target": 6,
+        "arrival": 2.0
+      },
+      {
+        "sequence": 12,
+        "time": 1.5,
+        "event": "release",
+        "order": 5
+      },
+      {
+        "sequence": 13,
+        "time": 1.5,
+        "event": "reject",
+        "order": 5,
+        "reason": "answer_deadline"
+      },
+      {
+        "sequence": 14,
+        "time": 2.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 6,
+        "arrival": 2.0,
+        "start": 2.0,
+        "finish": 2.0
+      },
+      {
+        "sequence": 15,
+        "time": 2.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 6,
+        "target": 2,
+        "arrival": 3.0
+      },
+      {
+        "sequence": 16,
+        "time": 3.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 2,
+        "arrival": 3.0,
+        "start": 3.0,
+        "finish": 3.0
+      },
+      {
+        "sequence": 17,
+        "time": 3.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 2,
+        "target": 7,
+        "arrival": 4.0
+      },
+      {
+        "sequence": 18,
+        "time": 4.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 7,
+        "arrival": 4.0,
+        "start": 4.0,
+        "finish": 4.0
+      },
+      {
+        "sequence": 19,
+        "time": 4.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 7,
+        "target": 3,
+        "arrival": 5.0
+      },
+      {
+        "sequence": 20,
+        "time": 5.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 3,
+        "arrival": 5.0,
+        "start": 5.0,
+        "finish": 5.0
+      },
+      {
+        "sequence": 21,
+        "time": 5.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 3,
+        "target": 8,
+        "arrival": 6.0
+      },
+      {
+        "sequence": 22,
+        "time": 6.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 8,
+        "arrival": 6.0,
+        "start": 6.0,
+        "finish": 6.0
+      },
+      {
+        "sequence": 23,
+        "time": 6.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 8,
+        "target": 4,
+        "arrival": 7.0
+      },
+      {
+        "sequence": 24,
+        "time": 7.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 4,
+        "arrival": 7.0,
+        "start": 7.0,
+        "finish": 7.0
+      },
+      {
+        "sequence": 25,
+        "time": 7.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 4,
+        "target": 9,
+        "arrival": 8.0
+      },
+      {
+        "sequence": 26,
+        "time": 8.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 9,
+        "arrival": 8.0,
+        "start": 8.0,
+        "finish": 8.0
+      },
+      {
+        "sequence": 27,
+        "time": 8.0,
+        "event": "return_leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 9,
+        "returned": 16.0
+      },
+      {
+        "sequence": 28,
+        "time": 16.0,
+        "event": "return",
+        "vehicle": 0,
+        "trip": 0
+      },
+      {
+        "sequence": 29,
+        "time": 21.0,
+        "event": "turnaround_complete",
+        "vehicle": 0,
+        "trip": 0
+      }
+    ]
+  },
+  "insertion": {
+    "audit": {
+      "events": 34,
+      "delivered": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rejected": [],
+      "vehicles": 1,
+      "passed": true
+    },
+    "frozen_target_at_release": 6,
+    "first_service_after_release": 6,
+    "events": [
+      {
+        "sequence": 0,
+        "time": 0.0,
+        "event": "release",
+        "order": 1
+      },
+      {
+        "sequence": 1,
+        "time": 0.0,
+        "event": "release",
+        "order": 2
+      },
+      {
+        "sequence": 2,
+        "time": 0.0,
+        "event": "release",
+        "order": 3
+      },
+      {
+        "sequence": 3,
+        "time": 0.0,
+        "event": "release",
+        "order": 4
+      },
+      {
+        "sequence": 4,
+        "time": 0.0,
+        "event": "accept",
+        "order": 1,
+        "vehicle": 0,
+        "trip": 0,
+        "initial": true
+      },
+      {
+        "sequence": 5,
+        "time": 0.0,
+        "event": "accept",
+        "order": 2,
+        "vehicle": 0,
+        "trip": 0,
+        "initial": true
+      },
+      {
+        "sequence": 6,
+        "time": 0.0,
+        "event": "accept",
+        "order": 3,
+        "vehicle": 0,
+        "trip": 0,
+        "initial": true
+      },
+      {
+        "sequence": 7,
+        "time": 0.0,
+        "event": "accept",
+        "order": 4,
+        "vehicle": 0,
+        "trip": 0,
+        "initial": true
+      },
+      {
+        "sequence": 8,
+        "time": 0.0,
+        "event": "trip_start",
+        "vehicle": 0,
+        "trip": 0
+      },
+      {
+        "sequence": 9,
+        "time": 0.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 0,
+        "target": 1,
+        "arrival": 1.0
+      },
+      {
+        "sequence": 10,
+        "time": 1.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 1,
+        "arrival": 1.0,
+        "start": 1.0,
+        "finish": 1.0
+      },
+      {
+        "sequence": 11,
+        "time": 1.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 1,
+        "target": 6,
+        "arrival": 2.0
+      },
+      {
+        "sequence": 12,
+        "time": 1.5,
+        "event": "release",
+        "order": 5
+      },
+      {
+        "sequence": 13,
+        "time": 1.5,
+        "event": "accept",
+        "order": 5,
+        "vehicle": 0,
+        "trip": 0,
+        "initial": false,
+        "plan_pool": 1
+      },
+      {
+        "sequence": 14,
+        "time": 2.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 6,
+        "arrival": 2.0,
+        "start": 2.0,
+        "finish": 2.0
+      },
+      {
+        "sequence": 15,
+        "time": 2.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 6,
+        "target": 2,
+        "arrival": 3.0
+      },
+      {
+        "sequence": 16,
+        "time": 3.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 2,
+        "arrival": 3.0,
+        "start": 3.0,
+        "finish": 3.0
+      },
+      {
+        "sequence": 17,
+        "time": 3.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 2,
+        "target": 7,
+        "arrival": 4.0
+      },
+      {
+        "sequence": 18,
+        "time": 4.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 7,
+        "arrival": 4.0,
+        "start": 4.0,
+        "finish": 4.0
+      },
+      {
+        "sequence": 19,
+        "time": 4.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 7,
+        "target": 3,
+        "arrival": 5.0
+      },
+      {
+        "sequence": 20,
+        "time": 5.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 3,
+        "arrival": 5.0,
+        "start": 5.0,
+        "finish": 5.0
+      },
+      {
+        "sequence": 21,
+        "time": 5.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 3,
+        "target": 8,
+        "arrival": 6.0
+      },
+      {
+        "sequence": 22,
+        "time": 6.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 8,
+        "arrival": 6.0,
+        "start": 6.0,
+        "finish": 6.0
+      },
+      {
+        "sequence": 23,
+        "time": 6.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 8,
+        "target": 4,
+        "arrival": 7.0
+      },
+      {
+        "sequence": 24,
+        "time": 7.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 4,
+        "arrival": 7.0,
+        "start": 7.0,
+        "finish": 7.0
+      },
+      {
+        "sequence": 25,
+        "time": 7.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 4,
+        "target": 5,
+        "arrival": 9.0
+      },
+      {
+        "sequence": 26,
+        "time": 9.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 5,
+        "arrival": 9.0,
+        "start": 9.0,
+        "finish": 9.0
+      },
+      {
+        "sequence": 27,
+        "time": 9.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 5,
+        "target": 10,
+        "arrival": 10.0
+      },
+      {
+        "sequence": 28,
+        "time": 10.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 10,
+        "arrival": 10.0,
+        "start": 10.0,
+        "finish": 10.0
+      },
+      {
+        "sequence": 29,
+        "time": 10.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 10,
+        "target": 9,
+        "arrival": 12.0
+      },
+      {
+        "sequence": 30,
+        "time": 12.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 9,
+        "arrival": 12.0,
+        "start": 12.0,
+        "finish": 12.0
+      },
+      {
+        "sequence": 31,
+        "time": 12.0,
+        "event": "return_leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 9,
+        "returned": 20.0
+      },
+      {
+        "sequence": 32,
+        "time": 20.0,
+        "event": "return",
+        "vehicle": 0,
+        "trip": 0
+      },
+      {
+        "sequence": 33,
+        "time": 25.0,
+        "event": "turnaround_complete",
+        "vehicle": 0,
+        "trip": 0
+      }
+    ]
+  },
+  "simultaneous_event_case": {
+    "audit": {
+      "events": 34,
+      "delivered": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rejected": [],
+      "vehicles": 1,
+      "passed": true
+    },
+    "events_at_minute_2": [
+      "service",
+      "release",
+      "accept",
+      "leg_start"
+    ]
+  },
+  "release_during_service": {
+    "audit": {
+      "events": 34,
+      "delivered": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rejected": [],
+      "vehicles": 1,
+      "passed": true
+    },
+    "release_time": 2.0,
+    "locked_service_node": 1,
+    "locked_service_finish": 4.0
+  },
+  "depot_batch_and_second_trip": {
+    "audit": {
+      "events": 56,
+      "delivered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "rejected": [],
+      "vehicles": 1,
+      "passed": true
+    },
+    "release_time": 20.0,
+    "answer_deadline": 22.0,
+    "trip_starts": [
+      0.0,
+      21.0
+    ],
+    "events": [
+      {
+        "sequence": 0,
+        "time": 0.0,
+        "event": "release",
+        "order": 1
+      },
+      {
+        "sequence": 1,
+        "time": 0.0,
+        "event": "release",
+        "order": 2
+      },
+      {
+        "sequence": 2,
+        "time": 0.0,
+        "event": "release",
+        "order": 3
+      },
+      {
+        "sequence": 3,
+        "time": 0.0,
+        "event": "release",
+        "order": 4
+      },
+      {
+        "sequence": 4,
+        "time": 0.0,
+        "event": "accept",
+        "order": 1,
+        "vehicle": 0,
+        "trip": 0,
+        "initial": true
+      },
+      {
+        "sequence": 5,
+        "time": 0.0,
+        "event": "accept",
+        "order": 2,
+        "vehicle": 0,
+        "trip": 0,
+        "initial": true
+      },
+      {
+        "sequence": 6,
+        "time": 0.0,
+        "event": "accept",
+        "order": 3,
+        "vehicle": 0,
+        "trip": 0,
+        "initial": true
+      },
+      {
+        "sequence": 7,
+        "time": 0.0,
+        "event": "accept",
+        "order": 4,
+        "vehicle": 0,
+        "trip": 0,
+        "initial": true
+      },
+      {
+        "sequence": 8,
+        "time": 0.0,
+        "event": "trip_start",
+        "vehicle": 0,
+        "trip": 0
+      },
+      {
+        "sequence": 9,
+        "time": 0.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 0,
+        "target": 1,
+        "arrival": 1.0
+      },
+      {
+        "sequence": 10,
+        "time": 1.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 1,
+        "arrival": 1.0,
+        "start": 1.0,
+        "finish": 1.0
+      },
+      {
+        "sequence": 11,
+        "time": 1.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 1,
+        "target": 9,
+        "arrival": 2.0
+      },
+      {
+        "sequence": 12,
+        "time": 2.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 9,
+        "arrival": 2.0,
+        "start": 2.0,
+        "finish": 2.0
+      },
+      {
+        "sequence": 13,
+        "time": 2.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 9,
+        "target": 2,
+        "arrival": 3.0
+      },
+      {
+        "sequence": 14,
+        "time": 3.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 2,
+        "arrival": 3.0,
+        "start": 3.0,
+        "finish": 3.0
+      },
+      {
+        "sequence": 15,
+        "time": 3.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 2,
+        "target": 10,
+        "arrival": 4.0
+      },
+      {
+        "sequence": 16,
+        "time": 4.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 10,
+        "arrival": 4.0,
+        "start": 4.0,
+        "finish": 4.0
+      },
+      {
+        "sequence": 17,
+        "time": 4.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 10,
+        "target": 3,
+        "arrival": 5.0
+      },
+      {
+        "sequence": 18,
+        "time": 5.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 3,
+        "arrival": 5.0,
+        "start": 5.0,
+        "finish": 5.0
+      },
+      {
+        "sequence": 19,
+        "time": 5.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 3,
+        "target": 11,
+        "arrival": 6.0
+      },
+      {
+        "sequence": 20,
+        "time": 6.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 11,
+        "arrival": 6.0,
+        "start": 6.0,
+        "finish": 6.0
+      },
+      {
+        "sequence": 21,
+        "time": 6.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 11,
+        "target": 4,
+        "arrival": 7.0
+      },
+      {
+        "sequence": 22,
+        "time": 7.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 4,
+        "arrival": 7.0,
+        "start": 7.0,
+        "finish": 7.0
+      },
+      {
+        "sequence": 23,
+        "time": 7.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 4,
+        "target": 12,
+        "arrival": 8.0
+      },
+      {
+        "sequence": 24,
+        "time": 8.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 0,
+        "node": 12,
+        "arrival": 8.0,
+        "start": 8.0,
+        "finish": 8.0
+      },
+      {
+        "sequence": 25,
+        "time": 8.0,
+        "event": "return_leg_start",
+        "vehicle": 0,
+        "trip": 0,
+        "source": 12,
+        "returned": 16.0
+      },
+      {
+        "sequence": 26,
+        "time": 16.0,
+        "event": "return",
+        "vehicle": 0,
+        "trip": 0
+      },
+      {
+        "sequence": 27,
+        "time": 20.0,
+        "event": "release",
+        "order": 5
+      },
+      {
+        "sequence": 28,
+        "time": 20.0,
+        "event": "release",
+        "order": 6
+      },
+      {
+        "sequence": 29,
+        "time": 20.0,
+        "event": "release",
+        "order": 7
+      },
+      {
+        "sequence": 30,
+        "time": 20.0,
+        "event": "release",
+        "order": 8
+      },
+      {
+        "sequence": 31,
+        "time": 21.0,
+        "event": "turnaround_complete",
+        "vehicle": 0,
+        "trip": 0
+      },
+      {
+        "sequence": 32,
+        "time": 21.0,
+        "event": "accept",
+        "order": 5,
+        "vehicle": 0,
+        "trip": 1,
+        "initial": false
+      },
+      {
+        "sequence": 33,
+        "time": 21.0,
+        "event": "accept",
+        "order": 6,
+        "vehicle": 0,
+        "trip": 1,
+        "initial": false
+      },
+      {
+        "sequence": 34,
+        "time": 21.0,
+        "event": "accept",
+        "order": 7,
+        "vehicle": 0,
+        "trip": 1,
+        "initial": false
+      },
+      {
+        "sequence": 35,
+        "time": 21.0,
+        "event": "accept",
+        "order": 8,
+        "vehicle": 0,
+        "trip": 1,
+        "initial": false
+      },
+      {
+        "sequence": 36,
+        "time": 21.0,
+        "event": "trip_start",
+        "vehicle": 0,
+        "trip": 1
+      },
+      {
+        "sequence": 37,
+        "time": 21.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 1,
+        "source": 0,
+        "target": 5,
+        "arrival": 30.0
+      },
+      {
+        "sequence": 38,
+        "time": 30.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 1,
+        "node": 5,
+        "arrival": 30.0,
+        "start": 30.0,
+        "finish": 30.0
+      },
+      {
+        "sequence": 39,
+        "time": 30.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 1,
+        "source": 5,
+        "target": 6,
+        "arrival": 32.0
+      },
+      {
+        "sequence": 40,
+        "time": 32.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 1,
+        "node": 6,
+        "arrival": 32.0,
+        "start": 32.0,
+        "finish": 32.0
+      },
+      {
+        "sequence": 41,
+        "time": 32.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 1,
+        "source": 6,
+        "target": 7,
+        "arrival": 34.0
+      },
+      {
+        "sequence": 42,
+        "time": 34.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 1,
+        "node": 7,
+        "arrival": 34.0,
+        "start": 34.0,
+        "finish": 34.0
+      },
+      {
+        "sequence": 43,
+        "time": 34.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 1,
+        "source": 7,
+        "target": 8,
+        "arrival": 36.0
+      },
+      {
+        "sequence": 44,
+        "time": 36.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 1,
+        "node": 8,
+        "arrival": 36.0,
+        "start": 36.0,
+        "finish": 36.0
+      },
+      {
+        "sequence": 45,
+        "time": 36.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 1,
+        "source": 8,
+        "target": 16,
+        "arrival": 37.0
+      },
+      {
+        "sequence": 46,
+        "time": 37.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 1,
+        "node": 16,
+        "arrival": 37.0,
+        "start": 37.0,
+        "finish": 37.0
+      },
+      {
+        "sequence": 47,
+        "time": 37.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 1,
+        "source": 16,
+        "target": 15,
+        "arrival": 39.0
+      },
+      {
+        "sequence": 48,
+        "time": 39.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 1,
+        "node": 15,
+        "arrival": 39.0,
+        "start": 39.0,
+        "finish": 39.0
+      },
+      {
+        "sequence": 49,
+        "time": 39.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 1,
+        "source": 15,
+        "target": 14,
+        "arrival": 41.0
+      },
+      {
+        "sequence": 50,
+        "time": 41.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 1,
+        "node": 14,
+        "arrival": 41.0,
+        "start": 41.0,
+        "finish": 41.0
+      },
+      {
+        "sequence": 51,
+        "time": 41.0,
+        "event": "leg_start",
+        "vehicle": 0,
+        "trip": 1,
+        "source": 14,
+        "target": 13,
+        "arrival": 43.0
+      },
+      {
+        "sequence": 52,
+        "time": 43.0,
+        "event": "service",
+        "vehicle": 0,
+        "trip": 1,
+        "node": 13,
+        "arrival": 43.0,
+        "start": 43.0,
+        "finish": 43.0
+      },
+      {
+        "sequence": 53,
+        "time": 43.0,
+        "event": "return_leg_start",
+        "vehicle": 0,
+        "trip": 1,
+        "source": 13,
+        "returned": 53.0
+      },
+      {
+        "sequence": 54,
+        "time": 53.0,
+        "event": "return",
+        "vehicle": 0,
+        "trip": 1
+      },
+      {
+        "sequence": 55,
+        "time": 58.0,
+        "event": "turnaround_complete",
+        "vehicle": 0,
+        "trip": 1
+      }
+    ]
+  },
+  "admission_layer_assignments": {
+    "immediate": {
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0
+    },
+    "batch_first": {
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1
+    },
+    "deadline_hold": {
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1
+    }
+  },
+  "fractional_hold_accept_times": {
+    "immediate": 1.5,
+    "hold_50": 3.5,
+    "deadline_hold": 5.5
+  },
+  "multiple_plan_case": {
+    "retained_at_acceptance": 4,
+    "audit": {
+      "events": 34,
+      "delivered": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rejected": [],
+      "vehicles": 1,
+      "passed": true
+    }
+  },
+  "modified_dynamic_wait": {
+    "earliest": {
+      "first_leg": 1,
+      "first_service_after_release": 1,
+      "intentional_wait": 0.0,
+      "audit": {
+        "events": 34,
+        "delivered": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rejected": [],
+        "vehicles": 1,
+        "passed": true
+      }
+    },
+    "mdw": {
+      "first_leg": 5,
+      "first_service_after_release": 5,
+      "intentional_wait": 59.0,
+      "audit": {
+        "events": 34,
+        "delivered": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rejected": [],
+        "vehicles": 1,
+        "passed": true
+      }
+    }
+  },
+  "tamper_checks": [
+    "changed locked service node",
+    "changed turnaround completion",
+    "removed dynamic-order delivery",
+    "accepted after answer deadline",
+    "nonfinite release.time: nan",
+    "nonfinite release.time: inf",
+    "nonfinite release.time: -inf",
+    "nonfinite leg_start.arrival: nan",
+    "nonfinite leg_start.arrival: inf",
+    "nonfinite leg_start.arrival: -inf",
+    "nonfinite service.start: nan",
+    "nonfinite service.start: inf",
+    "nonfinite service.start: -inf",
+    "nonfinite return_leg_start.returned: nan",
+    "nonfinite return_leg_start.returned: inf",
+    "nonfinite return_leg_start.returned: -inf"
+  ]
+}
